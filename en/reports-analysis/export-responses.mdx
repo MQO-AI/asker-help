@@ -10,14 +10,31 @@ Export responses to obtain data for analysis outside the survey workspace.
 {/* Available with */}
 {/* Let Q-bit do it */}
 
-<img src="/images/review/reports-export-dialog-en-desktop.png" alt={"Export Responses dialog with CSV and multi-select formats, response statuses, optional campaign sample fields, and Download."} width={450} />
-
 Analysts with export access can download data from a survey's **Responses** tab. Choose the format and statuses for the intended analysis, and review the privacy options before downloading. Response-list search and date filters are not passed to the export; set the scope in the export dialog. Use a chart download for one report visual or a shared report for a prepared stakeholder view.
 
 1. Select **Export** and choose **File format**. CSV is the initial format for an ordinary survey; SPSS (.sav) is also available. If the survey contains a Record Collection, use **Complete Record Collection package (.zip)**.
 2. Choose **Multi-select data format**. **Binary Categorical** creates a 0/1 column for each option. **Normal Categories** uses a column per selection.
 3. Under **Include statuses**, choose the statuses to export. **Complete** is selected initially, and at least one status must remain selected.
-4. Under **Campaign sample data**, optionally include imported fields or recipient email and name. Both options start unchecked. Identifiable campaign responses include a sample ID; anonymous responses have no attached contact details or sample fields.
-5. Optionally select **Include preview responses**. This uses the draft survey structure. Choose **Download** and store the file according to your organisation's data-handling rules.
+4. To add rehearsal records, select **Include test responses**. To add saved-draft Preview records, select **Include preview responses**. Both options start unchecked. Select either or both alongside the statuses you need.
+5. Under **Campaign sample data**, optionally include imported fields or recipient email and name. Both options start unchecked. Identifiable campaign responses include a sample ID. Anonymous responses have no attached contact details or sample fields.
+6. Select **Download** and store the file according to your organization's data-handling rules.
+
+<img src="/images/review/test-sessions-export-en-desktop.png" alt={"The Export Responses dialog shows separate unchecked Include preview responses and Include test responses boxes."} width={450} />
+
+### Export Test and Preview responses
+
+**Include test responses** is available for supported surveys in CSV, SPSS, and the Record Collection package. When Test records are included, the response data identifies each row as **Live**, **Test**, or **Preview**. The field is usually named `response_classification`. If that name is already in use, the export gives the classification field a suffix. Selecting **Include preview responses** uses the draft survey structure.
+
+To export one Test record, open its row in **Responses**, select **Export this response**, and choose CSV or Excel (.xlsx). The individual Test export is unweighted. Use the bulk export to include Preview responses.
 
 A Record Collection package includes responses, records, field values, choices, schemas, and a manifest. Join the files using their IDs. Standalone CSV and SPSS cannot include the related records. If a download fails, review the error and retry. The export choices are made in the export dialog, so check the selected statuses and privacy options before every download.
+
+### Read volunteered-only labels
+
+When a download includes choice labels, Asker appends an asterisk to a label marked [VOL (Volunteered Only)](../fieldwork/run-an-interviewer-led-survey#record-a-volunteered-answer). The marker describes how the choice was configured. Use the recorded value to see what the respondent selected.
+
+- In **SPSS**, a response with numeric code `3` can have the value label `Somewhere else*`. For exports with one binary or rank variable per option, look for the asterisk in the variable's description.
+- In a **Record Collection** ZIP, `record_selections.csv` can show `option_value` as `20` and `option_label` as `Life*`.
+- Standard response CSV and individual response CSV or Excel files keep the usual codes for single- and multiple-choice answers. Raw MaxDiff exports can mark the item label while preserving its ID.
+
+SPSS uses the published survey's labels, or the draft's labels when Preview responses are included. Record Collection exports use the saved record's definition.

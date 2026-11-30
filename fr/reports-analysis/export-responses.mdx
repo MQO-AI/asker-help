@@ -1,0 +1,33 @@
+---
+title: "Exporter les réponses au sondage"
+description: "Choisissez les états, les données et le format des réponses à télécharger."
+sidebarTitle: "Exporter les réponses"
+keywords: ["exportation", "CSV", "SPSS", "réponses", "test", "VOL"]
+---
+
+Le personnel ayant accès aux exportations peut télécharger les données depuis l’onglet **Responses** du sondage. Les filtres de recherche et de date de la liste ne s’appliquent pas à l’exportation. Choisissez la portée dans la fenêtre d’exportation.
+
+## Télécharger les données
+
+1. Choisissez **Export**, puis le **File format** : CSV, SPSS (.sav) ou, pour un sondage avec Record Collection, **Complete Record Collection package (.zip)**.
+2. Choisissez **Multi-select data format**. **Binary Categorical** produit une colonne 0 ou 1 par option; **Normal Categories** utilise une colonne par sélection.
+3. Sous **Include statuses**, choisissez les états à inclure. **Complete** est sélectionné au départ et au moins un état doit rester sélectionné.
+4. Pour ajouter des séances d’essai, cochez **Include test responses**. Pour ajouter des aperçus du brouillon enregistré, cochez **Include preview responses**. Ces options sont indépendantes et décochées au départ.
+5. Sous **Campaign sample data**, choisissez au besoin d’inclure les champs importés ou le nom et le courriel du destinataire. Ces options sont décochées au départ. Les réponses anonymes ne comportent pas ces coordonnées ni les champs d’échantillon.
+6. Choisissez **Download** et conservez le fichier selon les règles de votre organisation.
+
+<img src="/images/review/test-session-export-en-ca.png" alt={"La fenêtre Export Responses présente deux cases distinctes, Include preview responses et Include test responses, toutes deux décochées."} width={450} />
+
+## Lire les données de test et d’aperçu
+
+L’option **Include test responses** est offerte dans les exportations CSV, SPSS et Record Collection prises en charge. Lorsque les tests sont inclus, les lignes portent la classification **Live**, **Test** ou **Preview** dans un champ généralement nommé `response_classification`. Si ce nom est déjà utilisé, le nouveau champ reçoit un suffixe.
+
+Pour exporter une seule réponse de test, ouvrez sa ligne dans **Responses**, puis choisissez **Export this response** et CSV ou Excel (.xlsx). Cette exportation individuelle n’est pas pondérée. Utilisez l’exportation groupée pour inclure les aperçus. L’option d’aperçu utilise la structure du brouillon.
+
+Un ensemble Record Collection comprend les réponses, les enregistrements, les valeurs, les choix, les schémas et un manifeste. Reliez les fichiers au moyen de leurs identifiants. Les exportations CSV et SPSS autonomes ne contiennent pas ces enregistrements liés.
+
+## Reconnaître les choix VOL
+
+Lorsqu’un fichier contient les libellés des choix, un astérisque peut suivre le libellé d’une option configurée [VOL](../fieldwork/run-an-interviewer-led-survey). Ce marqueur indique la configuration de l’option. Utilisez la valeur enregistrée pour déterminer ce qui a été sélectionné.
+
+Dans SPSS, le code numérique `3` peut par exemple porter le libellé `Somewhere else*`. Dans un ensemble Record Collection, `record_selections.csv` peut afficher la valeur `20` et le libellé `Life*`. Les fichiers CSV ordinaires et les exportations individuelles conservent les codes habituels des réponses à choix.

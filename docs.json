@@ -97,6 +97,7 @@
                 "group": "Open and manage responses",
                 "pages": [
                   "en/fieldwork/activate-distribution",
+                  "en/fieldwork/run-an-interviewer-led-survey",
                   "en/fieldwork/manage-direct-links",
                   "en/fieldwork/screen-and-route-respondents",
                   "en/fieldwork/set-and-monitor-quotas",
@@ -328,6 +329,46 @@
                   "en/participant-help/registration/answer-an-information-request"
                 ]
               }
+            ]
+          }
+        ]
+      },
+      {
+        "language": "fr",
+        "groups": [
+          {
+            "group": "Accueil",
+            "pages": [
+              "fr/index"
+            ]
+          },
+          {
+            "group": "Sondages",
+            "pages": [
+              "fr/surveys/create-and-find-a-survey",
+              "fr/surveys/add-content-and-media",
+              "fr/surveys/reuse-survey-setups"
+            ]
+          },
+          {
+            "group": "Collecte",
+            "pages": [
+              "fr/fieldwork/run-an-interviewer-led-survey",
+              "fr/fieldwork/test-a-published-distribution"
+            ]
+          },
+          {
+            "group": "Réponses et exportation",
+            "pages": [
+              "fr/reports-analysis/review-survey-responses",
+              "fr/reports-analysis/export-responses"
+            ]
+          },
+          {
+            "group": "Groupes de discussion",
+            "pages": [
+              "fr/sessions/focus-groups/assign-people",
+              "fr/sessions/focus-groups/set-shared-defaults"
             ]
           }
         ]
