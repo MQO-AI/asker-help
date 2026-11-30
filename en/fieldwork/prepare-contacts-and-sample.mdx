@@ -1,6 +1,6 @@
 ---
 title: "Prepare contacts, lists, and a campaign sample"
-description: "Add contacts, download organisation email opt-outs, and select a campaign sample."
+description: "Maintain contact lists, download email opt-outs, and select a campaign sample."
 sidebarTitle: "Contacts and sample"
 keywords: ["contacts", "sample", "recipients", "CSV", "list", "attributes", "email opt-outs"]
 ---
@@ -18,15 +18,17 @@ A campaign sample is the group of people selected to receive a survey invitation
 
 Deleting a list does not delete its contacts. Deleting a contact removes it from the address book and all lists; sent campaigns are unaffected.
 
-## Download organisation email opt-outs
+<span id="download-organisation-email-opt-outs" />
 
-![The Contacts toolbar includes Download organisation email opt-outs.](/images/review/contacts-email-opt-outs-en-desktop.png)
+## Download your organization's email opt-outs
 
-In **Contacts**, open **All contacts** and choose **Download organisation email opt-outs**. Any member authorised to use Asker can download the CSV for their active organisation.
+Use this export to review retained campaign email opt-outs across your current organization. You need access to **Contacts** in that organization.
 
-The file has one row per email address with retained campaign unsubscribe evidence or a recorded campaign opt-out time. It includes the earliest retained event time, its campaign ID when available, and whether the address is currently suppressed. An address can appear with current suppression marked `no` if it was reactivated. The file does not include general do-not-contact requests without an explicit email choice, or addresses included only because of bounces, complaints, staff suppression, or SMS opt-outs.
+1. Open **Contacts** from the sidebar and go to **All contacts**.
+2. Select **Download organization email opt-outs** at the top of the page.
+3. Open `email-opt-outs.csv` from your browser downloads.
 
-This organisation-wide file is separate from a campaign's **Download unsubscribed** export. Handle either file as contact information and share it only with people authorised to receive it.
+Each email address appears once. The file shows the earliest retained campaign opt-out for the address, its date and time in UTC, and the campaign ID when available. The **Currently suppressed** column shows whether the address is still blocked from receiving campaign emails. If your organization has no retained email opt-outs, the file contains only column headers.
 
 ## Add the campaign sample
 
@@ -47,4 +49,8 @@ Search by email, sample ID, or field, and use **Filter sample fields** to inspec
 
 For example, add a list of synthetic contacts and use an attribute condition to select one region. Check the match count before adding the recipients. The sample appears immediately. A response is created when a recipient starts the survey. The sample ID can connect sample records with response exports. Removing a recipient stops further campaign emails to that person.
 
-To download the current filtered view, choose **Download matching sample**. To get all opt-outs recorded through this campaign, choose **Download unsubscribed**; it ignores the current filters and selection. If an import fails, check the required email column and review the reported rows before retrying.
+To download the current filtered view, choose **Download matching sample**. If an import fails, check the required email column and review the reported rows before retrying.
+
+## Download a campaign's email opt-outs
+
+Open the campaign, go to **Sample / recipients**, and choose **Download unsubscribed**. The CSV includes the email opt-outs recorded through that campaign. It includes all of those opt-outs regardless of your search, filters, or selected rows. Share either export only with people authorized to receive the contact information.
