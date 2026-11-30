@@ -1,0 +1,64 @@
+---
+title: "Mener un sondage avec un intervieweur"
+description: "Préparez un lien d’entrevue, consignez les réponses et révisez-les avant l’envoi."
+sidebarTitle: "Mode intervieweur"
+keywords: ["mode intervieweur", "CATI", "entrevue", "VOL", "rappel", "notes"]
+---
+
+Le mode intervieweur permet de lire les questions à une personne et de consigner ses réponses, par téléphone ou en personne. Les questions apparaissent à côté des notes, de l’identifiant du répondant et des commandes d’appel. Un lien ordinaire permet toujours de répondre au sondage sans intervieweur.
+
+## Préparer le sondage
+
+1. Dans **Survey settings → General**, utilisez **Survey Notes** sous **Interviewer settings** pour ajouter des consignes valables pendant toute l’entrevue.
+2. Sous **Respondent ID source**, choisissez **Respondent #** ou une question dont la réponse servira d’identifiant. Pour un identifiant de liste d’appels, ajoutez une question à réponse courte au début. L’identifiant s’affiche après sa saisie et conserve les zéros initiaux.
+3. Pour ajouter des consignes propres à une page, ouvrez-la dans **Survey Builder**, choisissez **Edit page**, puis **Page settings → Page instructions**. Cochez **Interviewer Notes**, saisissez les consignes, puis choisissez **Save** et **Save Draft**.
+4. Dans une question à choix, cochez **VOL** pour chaque réponse à consigner seulement si la personne la mentionne spontanément. Dans un ensemble de suivi, la sélection d’un choix et son réglage **VOL** sont distincts. **Select all** et **Select none** modifient la sélection sans effacer les réglages VOL.
+5. Choisissez **Apply settings** pour enregistrer les paramètres du sondage, puis enregistrez le brouillon. Dans **Preview**, vérifiez les vues **Interviewer** et **Self-completion**, les consignes, l’identifiant et les choix. Publiez la version lorsqu’elle est prête.
+
+Une nouvelle page commence avec **Interviewer Notes** décoché. Une page qui contient déjà des notes s’ouvre avec la case cochée. Pour masquer temporairement les notes, décochez la case et enregistrez. Le texte est conservé pour une réactivation ultérieure. Les personnes qui répondent seules ne voient pas ces notes.
+
+<img src="/images/review/test-sessions-page-notes-on-fr-desktop.png" alt={"Dans Page instructions, Interviewer Notes est coché et les consignes rédigées en français sont visibles."} width={760} />
+
+## Activer le mode intervieweur sur un lien
+
+Dans **Distributions**, ouvrez le lien destiné aux intervieweurs et vérifiez **Interviewer Mode**. Ce réglage est activé par défaut pour un lien CATI et désactivé pour les autres liens. Vous pouvez le modifier pour le lien. Pour un fournisseur lié, vérifiez aussi le réglage effectif dans sa connexion.
+
+La modification s’applique aux nouvelles entrevues. Une entrevue reprise conserve son mode initial. Ouvrez la distribution et transmettez le lien aux intervieweurs. Utilisez un lien ordinaire distinct pour les réponses autoadministrées. Consultez [Create and manage direct respondent links](/en/fieldwork/manage-direct-links) (en anglais).
+
+Avant de saisir des réponses, vérifiez le titre du panneau :
+
+- **ENTREVUE RÉELLE** indique une entrevue de collecte réelle.
+- **ENTREVUE TEST** indique une [séance de test](./test-a-published-distribution) utilisant la version publiée.
+- **APERÇU DE L’ENTREVUE** indique l’aperçu du brouillon enregistré.
+
+<img src="/images/review/interviewer-test-session-fr-desktop.png" alt={"La mention ENTREVUE TEST apparaît au-dessus des notes de l’intervieweur."} width={390} />
+
+## Consigner une réponse spontanée
+
+L’étiquette **VOL** apparaît avant la sélection, à côté d’un choix réservé aux réponses spontanées. Ne lisez pas ce choix à voix haute. Sélectionnez-le si la personne le mentionne d’elle-même. La vue autoadministrée omet ce choix.
+
+Quand une option VOL est présentée sur la page, les notes de l’intervieweur affichent une fois le rappel suivant, même si aucune autre note n’a été rédigée :
+
+> [VOL] = Sélectionnez ce choix seulement si la personne le mentionne spontanément. Ne lisez pas ce choix à voix haute.
+
+<img src="/images/review/vol-fr-desktop-notes.png" alt={"Le choix Un autre espace communautaire porte l’étiquette VOL avant toute sélection. Les notes expliquent quand le choisir."} width={760} />
+
+<img src="/images/review/vol-fr-desktop-ordinary.png" alt={"La personne qui répond seule voit les choix ordinaires, sans le choix réservé à l’entrevue."} width={760} />
+
+## Interrompre ou reprendre une entrevue
+
+Choisissez **Terminer plus tard**, ajoutez au besoin une **Note de rappel**, puis sélectionnez **Enregistrer**. Utilisez le lien de reprise pour revenir au point enregistré avec l’identifiant et la note.
+
+Sur un appareil partagé, choisissez **Recommencer** et confirmez pour commencer une nouvelle séance. L’entrevue précédente demeure accessible par son lien de reprise. Un nouveau passage par un lien réutilisable commence sans les réponses, l’identifiant et les notes précédents. Pour une invitation individuelle ou un lien de fournisseur, utilisez les renseignements d’entrée de la personne suivante. Si l’enregistrement échoue, gardez l’entrevue ouverte et réessayez.
+
+<img src="/images/review/interviewer-finish-later-fr.png" alt={"La fenêtre Enregistrer votre progression contient une note de rappel facultative et le bouton Enregistrer."} width={760} />
+
+## Réviser et envoyer
+
+À la fin de l’entrevue, **Vérifier les réponses** présente les réponses recueillies. Choisissez **Modifier** pour corriger une réponse ouverte admissible, puis **Enregistrer les modifications**. Les choix, les réponses structurées, les réponses d’expérience et le texte ayant déjà déterminé un cheminement, un quota ou un suivi restent en lecture seule.
+
+Ajoutez au besoin des **Notes après l’appel**, distinctes de la note de rappel et des réponses. Choisissez **Envoyer l’entrevue** pour terminer. Sur un lien réutilisable, vous pouvez ensuite commencer l’entrevue suivante. Le personnel autorisé peut consulter les notes après l’appel dans les [détails de la réponse](../reports-analysis/review-survey-responses).
+
+<img src="/images/review/interviewer-final-review-fr.png" alt={"La révision présente une réponse corrigée, les notes après l’appel et le bouton Envoyer l’entrevue."} width={760} />
+
+Si le sondage atteint une sortie pour non-admissibilité ou nettoyage, vérifiez le résultat. **Revenir (modifier la réponse)** ouvre la page qui a déclenché la sortie avec ses réponses. Continuez pour vérifier le résultat de nouveau. Si le résultat est correct, choisissez **Envoyer la réponse**. Une entrevue interrompue à cette étape reprend à la décision en attente.

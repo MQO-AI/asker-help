@@ -40,10 +40,31 @@ Selecting **Insert** adds a separate item with a new question ID to the destinat
 
 1. In the source survey, select **Save Draft**. Open **More actions** and choose **Export setup file**.
 2. Review the reusable JSON file before sharing it. It excludes responses, fieldwork, distribution, translations, uploaded media bindings, and tracking-set links. Image references are cleared, including external image URLs and rich-text images.
-3. On the Surveys page, select **Import setup**. The **Example**, **Authoring guide**, and **File structure** downloads describe the expected package.
-4. Choose the project association and a JSON setup file up to 2 MB, then select **Review import**. Read the contents, effects, and warnings.
-5. Select **Create draft**. Open the draft, restore or configure any excluded material, save, and test before publication.
+3. On the **Surveys** page, select **Import setup**. If you’re creating a setup file, use the downloads under **Prepare your file**.
+   - **Example** gives you a complete sample JSON file to work from.
+   - **Authoring guide** explains how to write a setup file.
+   - **File structure** is the JSON schema for `content.draft`, the survey design inside the package. Upload the complete package shown in **Example**.
+4. Choose the project association and a JSON setup file up to 2 MB, then select **Review import**. Check the destination, survey contents, and any warnings.
+5. Select **Create draft**. Open the new draft, restore any settings or material it needs, and save and preview it before publishing.
 
-If an import response is interrupted, use **Retry this import** to recover the same result. A setup file is not a response export or a published survey.
+If an import response is interrupted, use **Retry this import** to recover the same result.
 
-Restore the images, media, tracking-set links, translations, and other excluded material the new study needs. Test the restored content and its respondent presentation before publishing.
+### Try the Community priorities example
+
+Download **Example** under **Prepare your file** and import it into a practice draft. Open **Survey Builder** to see how the case ID, notes, and choice settings are configured.
+
+1. Open **Survey settings → General → Interviewer settings**. The example uses the case code question as the **Respondent ID source**. The survey-wide **Survey Notes** apply throughout the interview. In Builder, select **Edit page** on the community spaces page to see its **Interviewer Notes**. To show the case code in a later note, insert the case code answer using a pipe. Enter a code in **Interviewer** Preview and check the note on the later page.
+2. Open the **Which community spaces do you use?** question. **Somewhere else** appears in Interviewer Mode with **VOL** set. Record it only if the respondent volunteers it. **Community hall** is excluded and keeps its VOL setting in case you include it later. Use [Preview](./preview-and-test) to compare **Interviewer** and **Self-completion**.
+3. In Preview, select **Library** or **Park** to see one follow-up. Leave the question unanswered to see the other follow-up. In **Interviewer** Preview, selecting only **Somewhere else** also shows the second follow-up.
+
+If you edit the JSON, use `in` and `not_in` with a comma-separated string of stable option IDs. With a multi-select question, any listed selection satisfies `in`. A blank answer satisfies `not_in`. Add an answered condition if the second branch should appear only after the person answers.
+
+### Restore hidden interviewer notes
+
+A setup file can keep page notes with their display turned off. To show them again in the imported survey, open **Survey Builder**, choose **Edit page**, and open **Page settings → Page instructions**. Select **Interviewer Notes**, then select **Save** and save the draft. Open **Interviewer** Preview to check the restored wording. If the note uses a pipe, enter a case code on the earlier page and check that the saved note shows it.
+
+### Reconnect a Tracking Set after import
+
+Exported Tracking Set choices become local choices on the imported question. Their labels, codes, inclusion, and VOL settings travel with them. The imported question can use those choices immediately. To keep it synchronized with a library, select the destination organization’s set in Survey Builder and test any rules that use those choices.
+
+Restore any images, media, translations, and other material the new study needs. Set up its distribution and Interviewer Mode link settings separately before fieldwork.

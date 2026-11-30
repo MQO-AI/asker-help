@@ -1,0 +1,24 @@
+---
+title: "Réutiliser la configuration d’un sondage"
+description: "Exporter ou importer un sondage, puis vérifier les questions et le déroulement dans le nouveau brouillon."
+sidebarTitle: "Importer et exporter une configuration"
+keywords: ["configuration", "importer", "exporter", "JSON", "sondage"]
+---
+
+Un fichier de configuration vous permet de réutiliser la structure et la logique d’un sondage dans un nouveau brouillon.
+
+## Exporter et importer une configuration
+
+1. Dans le sondage source, sélectionnez **Save Draft**, puis **More actions → Export setup file**.
+2. Dans **Surveys**, sélectionnez **Import setup**. Sous **Prepare your file**, **Example** donne un fichier JSON complet. **Authoring guide** explique comment le rédiger. **File structure** décrit le schéma de `content.draft`, la partie du fichier qui contient le sondage.
+3. Choisissez le projet et un fichier JSON d’au plus 2 Mo, puis sélectionnez **Review import**. Vérifiez la destination, le contenu et les avertissements.
+4. Sélectionnez **Create draft**. Ouvrez le brouillon et vérifiez les choix, les codes et les règles d’affichage dans l’aperçu avant de publier.
+
+Si l’importation s’interrompt, choisissez **Retry this import**. Les fichiers de configuration servent à transférer le sondage. Configurez la distribution et restaurez les médias et les traductions nécessaires dans le nouveau brouillon.
+
+## Vérifier les notes et les choix après l’importation
+
+- L’exemple **Community priorities** comprend une question qui sert de source à l’identifiant du répondant, des notes d’entrevue et une option **VOL** à noter si la personne la mentionne spontanément. Si une note de page est désactivée, le fichier peut conserver son texte. Dans le nouveau sondage, choisissez **Edit page**, puis cochez **Interviewer Notes** sous **Page settings → Page instructions** pour l’afficher à nouveau.
+- Les choix d’un **Tracking Set** deviennent des choix locaux dans le sondage importé. Les libellés, les codes et les réglages d’inclusion et **VOL** sont conservés. Pour continuer à synchroniser ces choix avec une bibliothèque, liez la question au **Tracking Set** de l’organisation de destination, puis vérifiez les règles qui utilisent ces choix.
+
+Consultez l’[exemple d’importation détaillé](/en/surveys/reuse-survey-setups#try-the-community-priorities-example) dans le guide en anglais.

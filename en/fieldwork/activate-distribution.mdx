@@ -23,16 +23,30 @@ Choose how respondents will enter the survey.
 3. Set up the entry method you chose.
 4. Enter a **Default closed message**. This is shown when the survey is inactive or a link is closed, unless that link has its own message.
 5. Leave the message field to request a save. Check that the message is retained.
-6. When the published survey and entry method are ready, choose **Live** under **Distribution status**. Check that the status shows **Live**.
-7. For a direct link, expand its row under **Live survey URLs**. If the link is closed, choose **Reopen**. The survey must also be **Live** for a respondent to enter.
-8. Test the respondent URL on an approved controlled link with a synthetic survey. Verify the published version and entry settings. Keep test responses separate from customer data.
+6. When the published survey and entry method are ready, choose **Live** under **Survey status**. Check that the status shows **Live**.
+7. For a direct link, expand its row under **Live survey URLs**. If the link is closed, choose **Reopen link**. The survey must also be **Live** for a respondent to enter.
+8. [Open a Test session](#test-a-published-distribution) on an eligible distribution to check the published survey.
 9. Share the intended URL with the approved audience, or follow the campaign or supplier instructions.
 
-A preview link tests the saved draft and routing. It does not verify the published respondent entry. A respondent URL can create a real response, so use fictional answers and follow your organisation's testing process.
+If someone will guide the calls, configure the [interviewer link](./run-an-interviewer-led-survey#enable-interviewer-mode-for-a-link) before sharing it.
 
-<img src="/images/review/distribution-status-live.png" alt={"Survey distribution status is set to Live, with the default closed message below."} width={760} />
+## Test a published distribution
 
-Choose **Inactive** to stop accepting new responses across the survey. To stop just one direct link, open it and choose **Close**. Choose **Reopen** to open that link again. The survey must also be **Live** for a respondent to enter. Distribution controls are separate from the survey draft and publication. A closed or inactive survey can also prevent someone from reopening a saved continuation link. Do not rely on closing a link alone to interrupt a session already open in a respondent's browser.
+Use a Test session to practise with the published survey and its distribution settings. Publish a version, set **Survey status** to **Live**, and look for **Test session** on an eligible open direct link, campaign, or third-party panel connection.
+
+1. In **Distributions**, find the entry you want to test. Eligible campaigns also offer **Test session** in Campaign **Overview**.
+2. Choose **Test session** to open the test, or choose **Copy test link** to share it with a tester. For a direct link, use **Copy respondent link** when sharing it for fieldwork. Follow the campaign or supplier instructions for those entry methods.
+3. Complete the survey and confirm the record is marked **Test** in [Responses](../reports-analysis/review-survey-responses#find-and-inspect-a-response). In Interviewer Mode, look for **TEST INTERVIEW** at the top of the interviewer panel.
+
+<img src="/images/review/test-sessions-distribution-en-desktop.png" alt={"Distributions shows a Live survey with an open direct link and the Preview, Test session, and Copy test link controls."} width={760} />
+
+Test responses stay out of live fieldwork totals and do not fill quotas. A test can still reach an over-quota outcome if live capacity is full. Test sessions do not mark campaign contacts as complete or call a panel supplier's return URL. If the survey uses an external end redirect, the Test session shows the end message. Verify the intended external destination separately.
+
+Use [Preview](../surveys/preview-and-test) to check the saved draft before publishing. The ordinary respondent link records live responses.
+
+## Pause or reopen distribution
+
+Choose **Inactive** to stop accepting new responses across the survey. To stop just one direct link, open it and choose **Close link**. Choose **Reopen link** to open that link again. The survey must also be **Live** for a respondent to enter. Distribution controls are separate from the survey draft and publication. A closed or inactive survey can also prevent someone from reopening a saved continuation link. Do not rely on closing a link alone to interrupt a session already open in a respondent's browser.
 
 If a respondent sees a closed message, check both the survey distribution status and the individual link. A link-specific message takes precedence over the default. If the survey content is not the version you expect, review the published version before changing distribution status. If a change fails, read the error and retry before sharing the link.
 

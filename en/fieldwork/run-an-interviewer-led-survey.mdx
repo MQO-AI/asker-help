@@ -1,0 +1,188 @@
+---
+title: "Run an interviewer-led survey"
+description: "Set up an interview link, guide the call, and review the response before you submit it."
+sidebarTitle: "Interviewer Mode"
+keywords: ["interviewer mode", "CATI", "telephone", "VOL", "callback", "post-call notes", "respondent ID"]
+---
+
+Interviewer Mode gives you a survey workspace for conducting an interview. It puts the questions on the left and keeps your notes, the respondent ID, and call controls on the right.
+
+{/* Available with */}
+{/* Let Q-bit do it */}
+
+## When to use it
+
+Use Interviewer Mode when an interviewer reads questions and records someone's answers by phone or in person. You can give the interviewer instructions and choices they can use when an answer is volunteered. An ordinary link still gives people a survey they can complete themselves.
+
+## Prepare the survey
+
+1. Open **Survey settings → General**. Under **Interviewer settings**, add **Survey Notes** for instructions that apply throughout the interview. The interviewer can expand them from any page.
+2. Use **Respondent ID source** to choose the ID to display. Use Asker's **Respondent #**, or choose a question whose answer should appear as the ID. For an ID from a call list, add a short text question near the start. For example, when the interviewer enters **001234** in **Case ID**, the ID in the right pane keeps its leading zeros. The ID stays blank until the interviewer enters an answer.
+3. [Add interviewer notes for a page](#add-interviewer-notes-for-a-page) if the interviewer needs instructions there. For a choice the interviewer should only record if the respondent volunteers it, select **VOL** (Volunteered Only) on that option. The interviewer can see the choice when its display rules allow it. The self-completion view omits it.
+4. Select **Apply settings** after changing survey settings and **Save** after changing page settings, then save the draft. In [Preview](../surveys/preview-and-test), switch between **Interviewer** and **Self-completion** on the same page. Verify the instructions, the displayed ID, and the choices each audience sees. Publish the version when both paths are ready.
+
+<img src="/images/review/interviewer-mode-id-and-notes-en-desktop.png" alt={"Interviewer settings show Survey Notes and Case ID as the Respondent ID source."} width={760} />
+
+<img src="/images/review/interviewer-mode-vol-en-desktop.png" alt={"The Response options editor shows a VOL checkbox and the Volunteered Only explanation."} width={720} />
+
+### Add interviewer notes for a page
+
+1. In **Survey Builder**, open the page and choose **Edit page**.
+2. Under **Page settings → Page instructions**, check **Interviewer Notes** and enter the instruction. New pages start unchecked. Pages with existing notes start checked.
+3. Select **Save**, then **Save Draft**. In **Preview**, choose **Interviewer** and open the page to check the wording. Publish the updated version when you are ready to use it in fieldwork.
+
+To stop showing the note on that page, uncheck **Interviewer Notes** and save the change. Asker keeps the text so you can check the box again later. People completing the survey themselves do not see these notes.
+
+<Tabs sync={false}>
+  <Tab title="Unchecked">
+
+    <img src="/images/review/test-sessions-page-notes-off-en-desktop.png" alt={"Interviewer Notes is unchecked in Page instructions and its text field is hidden."} width={760} />
+
+  </Tab>
+  <Tab title="Checked">
+
+    <img src="/images/review/test-sessions-page-notes-on-en-desktop.png" alt={"The checked Interviewer Notes box shows the instruction to read the question and choices aloud without suggesting an answer."} width={760} />
+
+  </Tab>
+  <Tab title="On a phone">
+
+    <img src="/images/review/test-sessions-page-notes-on-en-phone.png" alt={"Page settings on a phone shows Save, the checked Interviewer Notes box, and its instruction text."} width={330} />
+
+  </Tab>
+</Tabs>
+
+The same instruction appears in the [Test interview view](#check-the-session-label).
+
+### Include volunteered choices from a tracking set
+
+If you [link the question to a tracking set](../surveys/tracking-sets-in-questions), look for **Include options** under **Choices**.
+
+1. Use the checkbox next to each item label to choose which options the question uses. Visibility rules still apply.
+2. Select **VOL** separately for each included option the interviewer should record only if the respondent volunteers it. For example, leave **Cedar Neighbourhood Library** included and select its **VOL** checkbox so an interviewer can record it when a respondent mentions it.
+3. Use **Select all** or **Select none** to change inclusion for the whole list. These buttons keep each item's **VOL** setting, so it still applies when you include that item again.
+4. Select **Save question**, then **Save Draft**. Preview the question in **Interviewer** and **Self-completion** to check that the volunteered option is available to the interviewer and hidden from respondents completing the survey themselves.
+
+<Tabs sync={false}>
+  <Tab title="Desktop">
+
+    <img src="/images/review/interviewer-mode-tracking-set-vol-en-desktop.png" alt={"Survey Builder’s Include options panel shows the separate inclusion and VOL checkboxes, with Cedar Neighbourhood Library selected in both."} width={760} />
+
+  </Tab>
+  <Tab title="Phone">
+
+    <img src="/images/review/interviewer-mode-tracking-set-vol-en-phone.png" alt={"On a phone, Select all and Select none sit above the Community Spaces list. Each row has separate inclusion and VOL checkboxes."} width={262} />
+
+  </Tab>
+</Tabs>
+
+## Enable Interviewer Mode for a link
+
+1. Open **Distributions** and select the link the interviewers will use. Find **Interviewer Mode** and check the setting for the link. It defaults to on for a CATI link and off for other links.
+2. Keep the default or change it for that link. For a linked supplier, check the effective setting in the supplier connection. Changing the setting affects new interviews. A resumed interview keeps the mode it started in.
+3. [Open the distribution](./activate-distribution) and share the interviewer link with the people conducting calls. Use a separate ordinary link for self-completion.
+
+<img src="/images/review/interviewer-mode-link-default-en-desktop.png" alt={"The Phone calls link shows Interviewer Mode selected by default for CATI."} width={720} />
+
+See [Create and manage direct links](./manage-direct-links) or [Connect a third-party supplier](./connect-a-third-party-supplier) for link setup.
+
+### Check the session label
+
+Before entering answers, check the label at the top of the interviewer panel.
+
+- **LIVE INTERVIEW** appears when you use a live respondent link in Interviewer Mode. Use this for actual fieldwork.
+- A red **TEST INTERVIEW** banner appears when you open a [distribution Test session](./activate-distribution#test-a-published-distribution) in Interviewer Mode. Use this to practise with the published survey.
+- **PREVIEW INTERVIEW** appears when you choose the interviewer view in Builder Preview. Use this to check the saved draft.
+
+<Tabs sync={false}>
+  <Tab title="Live">
+
+    <img src="/images/review/interviewer-live-session-en-desktop.png" alt={"LIVE INTERVIEW appears above interviewer notes for the Community Spaces survey."} width={390} />
+
+  </Tab>
+  <Tab title="Test">
+
+    <img src="/images/review/interviewer-test-session-en-desktop.png" alt={"TEST INTERVIEW appears above interviewer notes for the Community Spaces survey."} width={390} />
+
+  </Tab>
+  <Tab title="Preview">
+
+    <img src="/images/review/interviewer-preview-session-en-desktop.png" alt={"PREVIEW INTERVIEW appears above interviewer notes for the Community Spaces survey."} width={390} />
+
+  </Tab>
+</Tabs>
+
+## Record a volunteered answer
+
+In Interviewer Mode, the amber **VOL** badge appears beside a volunteered-only option before you select an answer. Skip that option when reading the choices aloud. Select it if the respondent offers that answer on their own.
+
+For example, read “A quiet reading room” and “A community garden”. Select “Another community space” if the respondent mentions it without prompting. On the self-completion link, the respondent sees the regular choices.
+
+**Interviewer Notes** shows the reminder once when the page presents a VOL option, even if the survey author left the notes empty. On a page without a visible VOL option, you’ll see its usual authored notes, if any.
+
+> [VOL] = When volunteered by respondent only. Do not read option.
+
+<Tabs sync={false}>
+  <Tab title="Interviewer">
+
+    <img src="/images/review/vol-en-desktop-notes.png" alt={"Before any answer is selected, Another community space has a VOL badge. Interviewer Notes says to skip that choice when reading aloud."} width={760} />
+
+  </Tab>
+  <Tab title="Self-completion">
+
+    <img src="/images/review/vol-en-desktop-ordinary.png" alt={"The respondent sees only the ordinary choices."} width={760} />
+
+  </Tab>
+  <Tab title="Phone comparison">
+
+    **Interviewer**
+
+    <img src="/images/review/vol-en-phone-notes.png" alt={"The interviewer notes show the VOL instruction and the authored page notes."} width={370} />
+
+    **Self-completion**
+
+    <img src="/images/review/vol-en-phone-ordinary.png" alt={"The respondent sees only the ordinary choices."} width={370} />
+
+  </Tab>
+</Tabs>
+
+## Pause, resume, or start the next interview
+
+- To pause a call, select **Finish later**. In **Save your progress**, enter a **Callback note (optional)** if it will help you continue, then select **Save**. Use the resume link for that interview. It opens at the saved point with the same ID and callback note.
+- To move to another person on a shared device, select **Reset Session** and confirm. The previous interview can still be resumed. A fresh call on a reusable link clears the answers, case ID, and notes. For an individual invitation or supplier link, use the next person's own entry details.
+- If a save fails, keep the current interview open and retry before starting the next call.
+
+<Tabs sync={false}>
+  <Tab title="Save callback">
+
+    <img src="/images/review/interviewer-mode-callback-en-desktop.png" alt={"Save your progress shows the optional callback note and Save."} width={550} />
+
+  </Tab>
+  <Tab title="Resume">
+
+    <img src="/images/review/interviewer-mode-resume-en-desktop.png" alt={"The resumed interview restores the case ID and callback note in the interviewer pane."} width={425} />
+
+  </Tab>
+  <Tab title="Reset Session">
+
+    <img src="/images/review/interviewer-mode-reset-en-desktop.png" alt={"A Reset this session confirmation offers Cancel and Reset Session."} width={475} />
+
+  </Tab>
+</Tabs>
+
+## Review and submit an interview
+
+1. When **Review answers** appears at the end of the interview, check the answers collected along the path the respondent took.
+2. Use **Edit** to correct an eligible open-ended answer, then select **Save changes**. Choice answers, structured entries, and experiment responses are read-only here. Text that already determined a route, quota assignment, or follow-up also stays locked. Check the explanation beside that answer.
+3. Use **Post-call notes (optional)** for the research team. Use these for observations about the completed interview. Use the callback note to remember where to pick up an unfinished call.
+4. Select **Submit interview** to finish. On a reusable link, select **Start next interview** when you are ready for the next person. In [Review survey responses](../reports-analysis/review-survey-responses), authorized staff can see the post-call note separately from the respondent's answers.
+
+<img src="/images/review/interviewer-mode-review-en-desktop.png" alt={"Review answers shows the corrected comment, the separate Post-call notes field, and Submit interview."} width={760} />
+
+## Confirm a screened-out or cleaned-out result
+
+If the interview reaches **Screened out** or **Cleaned out**, read the outcome message. Choose **Go Back (Change Response)** to reopen the triggering page with its answers filled in. Continue from there so Asker checks the outcome again.
+
+Choose **Submit Response** if the outcome is correct. Asker records it and follows the configured exit. If you pause here with **Finish later**, resuming returns you to the pending decision.
+
+
+<img src="/images/review/interviewer-mode-screen-out-en-desktop.png" alt={"The pending screening outcome offers Go Back (Change Response) and Submit Response."} width={480} />
