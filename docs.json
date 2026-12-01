@@ -23,6 +23,7 @@
             "pages": [
               "en/index",
               "en/get-started/choose-an-asker-trial",
+              "en/get-started/accept-an-asker-offer",
               "en/get-started/explore-research-workflows",
               "en/get-started/sign-in",
               "en/get-started/find-work-and-navigate",
@@ -346,6 +347,7 @@
             "pages": [
               "fr/index",
               "fr/get-started/choose-an-asker-trial",
+              "fr/get-started/accept-an-asker-offer",
               "fr/get-started/explore-research-workflows"
             ]
           },
