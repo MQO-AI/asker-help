@@ -22,6 +22,9 @@
             "group": "Get started",
             "pages": [
               "en/index",
+              "en/get-started/choose-an-asker-trial",
+              "en/get-started/accept-an-asker-offer",
+              "en/get-started/explore-research-workflows",
               "en/get-started/sign-in",
               "en/get-started/find-work-and-navigate",
               "en/get-started/use-q-bit-on-the-current-screen",
@@ -280,7 +283,8 @@
                 "pages": [
                   "en/sessions/focus-groups/review-attendance",
                   "en/sessions/focus-groups/review-recordings",
-                  "en/sessions/focus-groups/share-a-recording"
+                  "en/sessions/focus-groups/share-a-recording",
+                  "en/sessions/focus-groups/find-clips-with-q-bit"
                 ]
               }
             ]
@@ -290,7 +294,9 @@
             "pages": [
               "en/administration/manage-tracking-sets",
               "en/administration/manage-translation-preferences",
-              "en/administration/open-end-quality-thresholds"
+              "en/administration/open-end-quality-thresholds",
+              "en/administration/plan-your-asker-subscription",
+              "en/get-started/hub-admin-dashboard"
             ]
           },
           {
@@ -339,7 +345,10 @@
           {
             "group": "Accueil",
             "pages": [
-              "fr/index"
+              "fr/index",
+              "fr/get-started/choose-an-asker-trial",
+              "fr/get-started/accept-an-asker-offer",
+              "fr/get-started/explore-research-workflows"
             ]
           },
           {
@@ -368,7 +377,15 @@
             "group": "Groupes de discussion",
             "pages": [
               "fr/sessions/focus-groups/assign-people",
-              "fr/sessions/focus-groups/set-shared-defaults"
+              "fr/sessions/focus-groups/set-shared-defaults",
+              "fr/sessions/focus-groups/find-clips-with-q-bit"
+            ]
+          },
+          {
+            "group": "Administration",
+            "pages": [
+              "fr/administration/plan-your-asker-subscription",
+              "fr/get-started/hub-admin-dashboard"
             ]
           }
         ]
