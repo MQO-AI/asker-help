@@ -36,9 +36,23 @@ The respondent sees the four choices and a selection hint. If the hint or choice
 
 Enter a readable label and a distinct coded value for each choice. Values must be nonblank, unique within the list, and no longer than 100 characters. Reorder choices as needed. You can add a display rule to an option, or mark it **Hidden** to keep it out of the respondent list.
 
-To enter several choices, select **Paste list**, enter one label per line, and choose **Append to list** or **Replace list** before selecting **Insert items**. Replace removes the existing list. Review the automatically assigned values and edit them if needed.
+To enter several choices, select **Paste list**, enter one label per line, and choose **Append to list** or **Replace list** before selecting **Insert items**. Review the labels and codes before saving.
 
 Use the option type selector to choose **Other** for a written response. Only one Other choice is allowed, and a respondent who selects it must enter text. For multi-select, choose **None/Exclusive** in the option type selector, or select **Exclusive** on another choice, to make that choice stand alone. Test both transitions between an exclusive choice and other choices on the respondent page.
+
+## Replace choices in a published question
+
+Use **Paste list → Replace list** in a previously published **Single Select**, **Multi Select**, or ranking question to update the list in bulk. Enter one label per line, then select **Insert items**.
+
+- An exact, unique match to an existing label keeps that choice’s answer ID, code, and visibility.
+- A new label gets a new answer ID and an unused code.
+- An omitted published choice keeps its code and remains in the editor with **Hidden** selected. It is hidden from respondents when you publish the updated version.
+
+For example, an existing list has **Reading room** with code 1 and **Meeting room** with code 2. If you paste **Reading room** and **Courtyard**, Reading room keeps code 1. Courtyard gets an unused code (3 in this example), and Meeting room stays in the editor as hidden with code 2.
+
+<img src="/images/review/published-survey-choice-replacement-en.png" alt={"Reading room keeps code 1, Courtyard has code 3, and the original Meeting room keeps code 2 with Hidden selected."} width={760} />
+
+To change the wording of an existing choice and keep its code, edit that choice directly. If a pasted label could match more than one choice, edit the choices individually. Review the list, save the question, select **Save Draft**, and preview the updated choices before publishing.
 
 ## Layout and selection limits
 
