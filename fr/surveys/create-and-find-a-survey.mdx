@@ -19,6 +19,30 @@ Utilisez cette méthode pour commencer un sondage standard ou retrouver un sonda
 
 La création produit un brouillon modifiable. La publication d'une version et l'ouverture de la diffusion sont des étapes distinctes.
 
+## Remplacer les choix d’une question publiée
+
+Dans une question à choix unique, à choix multiples ou de classement déjà publiée, ouvrez **Paste list → Replace list**. Saisissez un libellé par ligne, puis sélectionnez **Insert items**.
+
+- Un libellé qui correspond exactement à un seul choix existant conserve l’identifiant, le code et la visibilité de ce choix.
+- Un nouveau libellé reçoit un nouvel identifiant et un code inutilisé.
+- Un choix publié omis conserve son code et reste dans l’éditeur avec **Hidden** coché. Il sera masqué aux répondants lorsque vous publierez la version mise à jour.
+
+Par exemple, si **Salle de lecture** porte le code 1 et **Salle de réunion** le code 2, collez **Salle de lecture** et **Cour intérieure**. Salle de lecture conserve le code 1. Cour intérieure reçoit un code inutilisé, par exemple 3. Salle de réunion conserve le code 2 et passe à l’état masqué.
+
+<img src="/images/review/published-survey-choice-replacement-en.png" alt={"Dans cet exemple en anglais, le premier choix conserve le code 1, le nouveau reçoit le code 3 et le choix omis conserve le code 2 avec Hidden coché."} width={760} />
+
+Pour modifier un libellé et conserver son code, modifiez le choix directement. Si un libellé collé peut correspondre à plusieurs choix, modifiez-les un à un. Vérifiez la liste, enregistrez la question et sélectionnez **Save Draft**. Vérifiez les choix dans **Preview** avant de publier.
+
+## Télécharger une copie de récupération
+
+Si des modifications ont été appliquées au brouillon sans être enregistrées sur le serveur, gardez l’onglet ouvert. Sur ordinateur, sélectionnez **More actions → Download draft for support**. Sur téléphone, utilisez **Tools → Download draft for support**. Si la validation empêche l’enregistrement, le panneau d’erreurs offre aussi **Download draft for support**.
+
+<img src="/images/review/survey-draft-support-validation-en.png" alt={"En anglais, le panneau de validation propose Download draft for support sous les messages d’erreur."} width={430} />
+
+<img src="/images/review/survey-draft-support-tools-en-phone.png" alt={"Sur téléphone, le menu Tools en anglais affiche Download draft for support sous une note sur les modifications appliquées."} width={295} />
+
+Le fichier JSON contient le brouillon appliqué dans l’onglet actuel. Si un éditeur est encore ouvert, copiez séparément le texte que vous n’avez pas appliqué. Le téléchargement laisse intact le brouillon enregistré sur le serveur. Conservez ce fichier pour la récupération ou l’assistance. Pour obtenir un fichier à importer dans un nouveau sondage, consultez [Réutiliser la configuration d’un sondage](./reuse-survey-setups).
+
 ## Préparer un sondage avec Q-bit
 
 Dans une conversation de programmation Q-bit, décrivez le sondage et ajoutez des documents sources au besoin. Pour un sondage mené par des intervieweurs, indiquez les instructions qui leur sont destinées, la question à réponse ouverte ou **Textbox** active dont la réponse doit servir d’ID du répondant pendant l’entrevue, et les choix à consigner uniquement s’ils sont spontanément mentionnés. Vérifiez ces éléments dans le brouillon produit. Configurez séparément le mode intervieweur et les liens de diffusion, puis testez le parcours de l’intervieweur et celui du répondant.
