@@ -1,0 +1,59 @@
+---
+title: "Configurer les questions de type grille"
+description: "Configurez les lignes, les colonnes, les largeurs, les couleurs et l’affichage sur téléphone."
+sidebarTitle: "Questions de type grille"
+keywords: ["grille", "matrice", "lignes", "colonnes", "échelle", "couleur"]
+---
+
+Utilisez **Grid rating** et **Grid multi-select** pour recueillir des réponses à plusieurs énoncés à l’aide des mêmes colonnes. Les noms des commandes ci-dessous sont ceux de l’interface anglaise.
+
+{/* Available with */}
+{/* Let Q-bit do it */}
+
+## Quand utiliser une grille
+
+Choisissez **Grid rating** quand chaque ligne exige une seule réponse, par exemple une note de satisfaction pour chaque service. Choisissez **Grid multi-select** quand plusieurs réponses peuvent s’appliquer à la même ligne.
+
+## Créer une grille de notation
+
+1. Sur la page voulue, sélectionnez **+ Add item to page**, puis **Grid rating**.
+2. Saisissez la question « Comment évaluez-vous chaque aspect de votre dernière visite? »
+3. Sous **Rows**, sélectionnez **Add row** au besoin. Ajoutez les lignes **Information sur les activités**, **Facilité d’accès** et **Confort et propreté**. Donnez à chaque ligne un identifiant distinct.
+4. Sous **Columns**, sélectionnez **Add column** au besoin. Ajoutez dans l’ordre **Très mauvais**, **Mauvais**, **Passable**, **Bon** et **Très bon**. Attribuez un code distinct à chaque colonne.
+5. Activez **Required**, sélectionnez **Save question**, puis **Save Draft** dans le générateur.
+6. Ouvrez **Preview** sur ordinateur et téléphone. Répondez à chaque ligne, puis testez aussi le message qui s’affiche lorsqu’une réponse obligatoire manque.
+
+L’ordinateur affiche les lignes ensemble. La version compacte sur téléphone présente une ligne à la fois.
+
+## Régler la disposition et l’ordre
+
+Ouvrez **Advanced response settings**. Les largeurs automatiques s’adaptent aux libellés. Pour régler la taille sur ordinateur, utilisez **Row label width** de 120 à 640 pixels et **Default answer column width** de 44 à 640 pixels. Vous pouvez aussi régler la largeur d’une colonne.
+
+Les options **Randomize rows** et **Randomize columns** mélangent l’ordre des lignes et des colonnes. **Flip column order for mobile** inverse l’ordre des réponses sur téléphone. L’option **Numeric scale columns** est offerte pour certaines grilles.
+
+Pour répéter les en-têtes à intervalles réguliers, entrez un nombre positif dans **Repeat headers every (rows)**. Laissez le champ vide pour afficher un seul en-tête. Sur ordinateur, cet en-tête reste visible pendant le défilement si la grille compte au moins 10 lignes et qu’Asker reconnaît l’échelle numérique.
+
+## Ajouter des couleurs à une échelle ordonnée
+
+Utilisez **Colour-code scale** dans **Grid rating** ou **Grid multi-select** pour ajouter un repère visuel à une longue échelle ordonnée. L’option est désactivée au départ. Les couleurs par défaut passent du rouge foncé au vert en passant par l’ambre.
+
+1. Sous **Columns**, saisissez les libellés dans l’ordre. Pour une échelle de 0 à 10, utilisez **0 - Tout à fait en désaccord**, les nombres **1** à **9**, puis **10 - Tout à fait d’accord**.
+2. Pour offrir une réponse neutre, ajoutez une dernière colonne avec un libellé en toutes lettres, comme **Ne sait pas / sans opinion** ou **Sans objet**. Attribuez-lui un code distinct, par exemple `99`. Gardez ce nombre hors du libellé. Asker enregistre le code si la personne choisit cette réponse et laisse le choix hors du dégradé.
+3. Ouvrez **Advanced response settings**. Désactivez **Randomize columns** et activez **Colour-code scale**. Au besoin, choisissez d’autres couleurs avec **Low-end colour** et **High-end colour**.
+4. Sélectionnez **Save question**, puis **Save Draft**. Ouvrez **Preview** sur ordinateur et téléphone. Vérifiez que les choix numérotés suivent le dégradé et que le dernier choix reste sans couleur.
+
+### Comment Asker reconnaît l’échelle
+
+Asker lit d’abord les libellés visibles par les répondants. Il cherche une suite d’au moins huit nombres entiers consécutifs en ordre croissant, avec une description à l’une ou aux deux extrémités. Gardez au moins trois libellés composés uniquement de leur nombre et ajoutez une description à la moitié des choix numérotés au maximum.
+
+Pour libeller une extrémité, saisissez le nombre, un trait d’union et la description dans le même libellé sous **Columns**. Avec **0 - Tout à fait en désaccord** et **10 - Tout à fait d’accord**, Asker affiche chaque description au-dessus de son nombre dans la grille large. Si vous saisissez seulement **10**, seul ce nombre s’affiche à cette extrémité. Une description qui accompagne un choix intermédiaire, comme **5 - Ni d’accord ni en désaccord**, reste associée à ce choix.
+
+Asker traite un dernier libellé composé uniquement de texte comme un choix distinct après la suite de nombres. **Ne sait pas / sans opinion** reste hors de l’échelle même si son code enregistré est 99. Gardez **99** hors du libellé visible. Lorsque **Numeric scale columns** est activé, Asker peut utiliser les codes enregistrés s’il ne reconnaît pas d’échelle dans les libellés visibles. Pour une échelle suivie d’un dernier choix en toutes lettres, utilisez les libellés de l’exemple et vérifiez le résultat dans **Preview**.
+
+Si les couleurs ne s’affichent pas, vérifiez si la suite comporte des nombres manquants ou dans le mauvais ordre, si une extrémité porte une description, s’il y a trop de choix accompagnés d’une description et si **Randomize columns** est désactivé. Les libellés et les nombres continuent d’indiquer la signification des choix.
+
+<img src="/images/review/grid-ordered-colour-preview-en-desktop.png" alt={"Aperçu en anglais sur ordinateur. Un trait rouge, ambre et vert souligne les colonnes de 0 à 10. Le choix sans opinion occupe une dernière colonne à part."} width={760} />
+
+<img src="/images/review/grid-ordered-colour-preview-en-phone.png" alt={"Aperçu en anglais de la même grille sur téléphone. Les choix de 0 à 10 sont disposés à la verticale, avec un trait de couleur. Le dernier choix reste sans couleur."} width={360} />
+
+Avant d’utiliser le [graphique Top-box by row](/en/reports-analysis/standard-report-chart-types) (guide en anglais), vérifiez les réponses qu’il compte. Le graphique utilise la dernière colonne ou le dernier groupe de réponses configuré. Si vous placez **Ne sait pas / sans opinion** en dernier, le graphique peut compter cette réponse comme catégorie supérieure.

@@ -1,6 +1,6 @@
 ---
 title: "Configure rating and multi-select grids"
-description: "Set up grid rows, answer columns, widths, and mobile presentation."
+description: "Set up grid rows, answer columns, widths, scale colours, and mobile presentation."
 sidebarTitle: "Grid questions"
 keywords: ["grid","matrix","rows","columns","rating"]
 ---
@@ -27,7 +27,7 @@ This example asks for a rating of three parts of a visit. Start on the page wher
 
    <img src="/images/review/matching-editor-grid-columns.png" alt={"Five grid columns run from Very poor to Very good."} width={760} />
 
-5. Turn on **Required**, select **Save** in the question editor, then select **Save Draft** in the builder.
+5. Turn on **Required**, select **Save question** in the question editor, then select **Save Draft** in the builder.
 6. Preview the question on desktop and phone. Choose a rating for each row, then continue. Also try continuing with a row unanswered to check the required-answer feedback.
 
 The desktop view shows the rows together. On a phone, the compact layout presents them one at a time. If a label or answer is missing, reopen the grid and check its rows and columns before saving and previewing again.
@@ -40,18 +40,43 @@ For example, list transit and parks as rows and use Very dissatisfied through Ve
 
 ## Layout and order
 
+Open **Advanced response settings** to adjust grid widths, order, scale colours, and headers.
+
 <img src="/images/review/survey-grid-editor-en-desktop.png" alt={"Grid editor with custom row and answer column widths, repeated headers, and fictional rating rows."} width={760} />
 
 *Separate editor example.*
 
 Automatic widths fit labels. Set **Row label width** or **Default answer column width** for a preferred desktop size, and set an individual answer-column width where needed. These widths adapt to available space. Custom row widths range from 120 to 640 pixels, and answer columns from 44 to 640 pixels.
 
-**Randomize rows** and **Randomize columns** vary the order. **Flip column order for mobile** reverses columns in the phone layout. **Numeric scale columns** is available for applicable grids. To repeat headings in a long grid, enter a positive number in **Repeat headers every (rows)**; leave it blank to turn repetition off.
+**Randomize rows** and **Randomize columns** vary the order. **Flip column order for mobile** reverses columns in the phone layout. **Numeric scale columns** is available for applicable grids. To repeat headings at intervals, enter a positive number in **Repeat headers every (rows)**. Leave it blank for one header. On a desktop grid with at least 10 rows and a recognized numbered scale, that header stays visible while you scroll.
 
 Save the question and draft. Check both the wide grid and the compact phone layout, including required-answer feedback.
-
-Before comparing responses, check which category the [Top-box by row chart](../reports-analysis/standard-report-chart-types) counts. The report uses the last configured answer column or answer group, even when the respondent view displays the columns in a different order.
 
 <img src="/images/review/survey-grid-runtime-pair-en-desktop.png" alt={"The same grid asks about three parts of a recent visit. Desktop shows three rows together and phone shows one row at a time. Desktop view."} width={760} />
 
 <img src="/images/review/survey-grid-runtime-pair-en-phone.png" alt={"The same grid asks about three parts of a recent visit. Desktop shows three rows together and phone shows one row at a time. Phone view."} width={390} />
+
+## Colour an ordered scale
+
+Use **Colour-code scale** in a **Grid rating** or **Grid multi-select** to give a long ordered scale a visual cue. The setting starts off. The default colours run from dark red through amber to green.
+
+1. In **Columns**, enter the labels in order. For a 0–10 scale, use **0 - Strongly disagree**, **1** through **9**, and **10 - Strongly agree**. See [How Asker recognizes the scale](#how-asker-recognizes-the-scale) for the label format.
+2. To offer a neutral response, add one final column with a text-only label such as **Don’t know / no opinion** or **Not applicable**. Give it a distinct stored code, such as `99`. Keep the number out of the label. Asker saves the code when someone chooses that response and leaves the choice outside the gradient.
+3. Open **Advanced response settings**. Turn off **Randomize columns** and turn on **Colour-code scale**. Use **Low-end colour** and **High-end colour** to choose different endpoints if needed.
+4. Select **Save question**, then **Save Draft**. Open **Preview** on desktop and phone. Check that the numbered choices follow the gradient and the final text-only choice stays uncoloured.
+
+### How Asker recognizes the scale
+
+Asker first reads the labels people see. It looks for at least eight consecutive whole numbers in ascending order, with a description at the low or high endpoint, or both. Keep at least three labels as numbers alone and use descriptions on at most half the numbered choices.
+
+To label an endpoint, type its number, a hyphen, and the description together in the same **Columns** label. With **0 - Strongly disagree** and **10 - Strongly agree**, Asker puts each description above its own number in the wide grid. If you type only **10**, the high end displays just that number. A description beside a numbered choice in the middle, such as **5 - Neither agree nor disagree**, stays with that choice.
+
+Asker treats one final text-only label as a separate choice after the numbered sequence. **Don’t know / no opinion** stays outside the scale even with a stored code of 99. Leave **99** out of the visible label. If **Numeric scale columns** is on, Asker can use stored codes when it cannot recognize a scale from the visible labels. For a scale with a final text-only choice, use the written labels in the example and confirm the result in **Preview**.
+
+If the colours are missing, check for skipped or reordered numbers, a missing endpoint description, too many described choices, or column randomization. The labels and numbers still tell respondents what the choices mean.
+
+<img src="/images/review/grid-ordered-colour-preview-en-desktop.png" alt={"Desktop Preview for a neighbourhood survey. Answer columns 0 through 10 have a red, amber, and green underline. Don’t know / no opinion sits in a separate final column."} width={760} />
+
+<img src="/images/review/grid-ordered-colour-preview-en-phone.png" alt={"Phone Preview of the same grid row. Answers 0 through 10 appear in a vertical list with coloured accents. Don’t know / no opinion has a plain outline."} width={360} />
+
+Before using the [Top-box by row chart](../reports-analysis/standard-report-chart-types), check what it counts. The chart uses the last configured answer column or answer group. If you put **Don’t know / no opinion** last, the chart can count that response as the top box.
