@@ -373,7 +373,8 @@
             "group": "Réponses et exportation",
             "pages": [
               "fr/reports-analysis/review-survey-responses",
-              "fr/reports-analysis/export-responses"
+              "fr/reports-analysis/export-responses",
+              "fr/reports-analysis/review-qbit-outputs"
             ]
           },
           {
