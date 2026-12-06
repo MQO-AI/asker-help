@@ -18,13 +18,17 @@ Registration fields collect the contact and booking details needed for a session
 
 ## Add booking details
 
-<img src="/images/review/registration-fields-editor-en-desktop.png" alt={"Registration booking details shows a Yes or No accessibility-support field followed by a conditional Long Text field."} width={477} />
+Under **Booking details**, choose **Add field**. Enter a **Field key**, the identifier for the booking detail, and a **Participant label**, then choose its type and purpose. Set **Enabled**, **Required**, and **Sensitive** as needed. New fields start as enabled, optional, non-sensitive short text with a general purpose. Types include short and long text, email, phone, number, single or multiple choice, yes/no, and consent. For choice fields, labels are shown to participants, while option codes identify choices in exports and conditions.
 
-<img src="/images/review/registration-field-condition-en-desktop.png" alt={"Expanded Registration field settings with Hybrid session format and conditional visibility based on an earlier Yes answer."} width={477} />
+<img src="/images/review/registration-fields-editor-en-desktop.png" alt={"Booking details shows a Yes or No accessibility-support field followed by a conditional Long Text field."} width={477} />
 
-Under **Booking details**, choose **Add field**. Enter a field key and participant label, then choose its type and purpose. Set **Enabled**, **Required**, and **Sensitive** as needed. New fields start as enabled, optional, non-sensitive short text with a general purpose. Types include short and long text, email, phone, number, single or multiple choice, yes/no, and consent. For choice fields, add option codes and labels; codes are used in exports and display logic.
+Booking details: the second field is conditional on an earlier answer.
 
-Under **Show for session formats**, choose in-person, virtual, or hybrid. Leave all unchecked to show the field for every format. A later field can use **Show this field conditionally** with an earlier field and a comparison. For example, show an accessibility details field when an earlier yes/no question is answered **Yes**. Test both answers and session formats. Negative and unanswered conditions can match a blank answer.
+Under **Show for session formats**, choose in-person, virtual, or hybrid. Leave all unchecked to show the field for every format. Negative and unanswered conditions can match a blank answer, so check that this is what you intend before choosing one. A later field can use **Show this field conditionally** with an earlier field and a comparison. For example, show an accessibility details field when an earlier yes/no question is answered **Yes**. Test both answers and session formats.
+
+<img src="/images/review/registration-field-condition-en-desktop.png" alt={"Expanded field settings show Hybrid selected and visibility conditional on an earlier Yes answer."} width={477} />
+
+Condition settings: this field appears for a hybrid session when the earlier answer is Yes.
 
 Only visible operational fields are submitted.
 
