@@ -10,19 +10,29 @@ Waitlist and offer settings control how people can claim places that become avai
 {/* Available with */}
 {/* Let Q-bit do it */}
 
-<img src="/images/review/registration-waitlist-capacity-toggle.png" alt={"The Add session dialog shows Registration capacity, Venue capacity, and the waitlist option."} width={672} />
-
-Open **Settings > Booking defaults** to choose whether to **Offer a waiting list when full** and set the usual **Time to accept an offered place (minutes)**. Review each session under **Sessions** before opening registration. For example, use a shorter claim time near the start only when the offer cutoff and email wording are ready.
+Open **Settings > Booking defaults** to choose whether to **Offer a waiting list when full** and set the usual **Time to accept an offered place (minutes)**. This is the usual time a recipient has to respond to a new offer. Review each session under **Sessions** before opening registration.
 
 ## Set a session policy
 
-In a session, select **Offer a waitlist when registration capacity is full**. Under **Waitlist offers**, set an optional deadline for ending offers before the start. Leave it blank to use the registration setting. This deadline applies to new offers and claims.
+In a session, select **Offer a waitlist when registration capacity is full**.
 
-To shorten offers near the session, enter both **Shorter offers within (hours of start)** and **Time to claim a shorter offer (hours)**, or leave both blank for the usual claim time. The shorter-offer window must begin before offers end. Existing offers keep their original deadline.
+<img src="/images/review/registration-waitlist-capacity-toggle.png" alt={"The Add session dialog shows Registration capacity, Venue capacity, and the waitlist option."} width={672} />
+
+The waitlist option appears below the session capacity fields.
+
+Under **Waitlist offers**, enter **End offers before session start (hours)** to set the final cutoff. Leave it blank to use the Registration setting. New offers issued under this policy cannot be claimed after that cutoff, and no new offers are issued at or after it.
+
+To shorten offers near the session, enter both **Shorter offers within (hours of start)** and **Time to claim a shorter offer (hours)**, or leave both blank for the usual claim time. The shorter-offer window must begin before offers end. A new offer gets the shorter of the usual and shorter claim times, capped at the final cutoff. Existing offers keep their original deadline.
+
+For example, set the usual claim time to 1,440 minutes (24 hours), the final cutoff to 24 hours before the session, and the shorter-offer window and claim time to 72 and 12 hours. A new offer 48 hours before the session has 12 hours to be claimed. An offer 30 hours before has only six hours, because claims end 24 hours before the session.
+
+<img src="/images/review/registration-waitlist-timing-en.png" alt={"Waitlist offer settings show a 24-hour cutoff, a 72-hour shorter-offer window, and a 12-hour shorter claim time."} width={600} />
+
+This session uses the timing in the example above.
 
 ## Review before saving
 
-Review the offer email wording before saving: saving a policy can immediately offer available places to the next people waiting. Offers can continue after new registrations close.
+Before saving, review the offer email wording: saving a policy can immediately send offers for available places to the next people waiting. Offers can continue after new registrations close.
 
 A recipient uses the personal offer link to accept or decline before its deadline. Staff can review the queue in **Registrants**.
 
