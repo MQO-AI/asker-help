@@ -5,12 +5,10 @@ sidebarTitle: "Reuse survey setups"
 keywords: ["question bank","import","export","setup","reuse"]
 ---
 
-Reuse saved questions or survey setups to give a new study a reviewed starting point.
+Reuse saved questions or survey setups to give a new study a reviewed starting point. A setup file is a JSON package of survey programming. It excludes responses, fieldwork, distribution, translations, uploaded media bindings, and Tracking Set links. Image references are cleared, including external image URLs and rich-text images.
 
 {/* Available with */}
 {/* Let Q-bit do it */}
-
-<img src="/images/review/survey-export-setup-current.png" alt={"The More actions menu is open and shows Export setup file."} width={323} />
 
 ## When to use it
 
@@ -31,6 +29,11 @@ Use these steps when **Question Bank** is available in your workspace. For examp
 2. Open the destination survey and find the page where the question belongs.
 3. Select **+ Add item to page**, then choose **Question Bank** at the top of the picker.
 4. Search for the question by title. Check **Organization** or **My own**, then select **Insert** beside the question.
+
+   <img src="/images/review/survey-question-bank-picker-en.png" alt={"Question Bank shows a community spaces question with an Insert button."} width={620} />
+
+   Find the saved question in the destination survey and select Insert.
+
 5. Review the inserted wording, choices, and unique question key. Recreate any question-level visibility rules and piping needed in this survey.
 6. Select **Save Draft**, then preview the question in the destination survey.
 
@@ -41,12 +44,22 @@ Selecting **Insert** adds a separate item with a new question ID to the destinat
 If a draft will not save and you need a copy of your applied edits, use [Download draft for support](./save-and-collaborate#download-a-recovery-copy). Use **Export setup file** when you want a setup you can import into a new survey.
 
 1. In the source survey, select **Save Draft**. Open **More actions** and choose **Export setup file**.
+
+   <img src="/images/review/survey-export-setup-current.png" alt={"The More actions menu is open and shows Export setup file."} width={323} />
+
+   Export the saved setup from the source survey.
+
 2. Review the reusable JSON file before sharing it. It excludes responses, fieldwork, distribution, translations, uploaded media bindings, and tracking-set links. Image references are cleared, including external image URLs and rich-text images.
 3. On the **Surveys** page, select **Import setup**. If you’re creating a setup file, use the downloads under **Prepare your file**.
    - **Example** gives you a complete sample JSON file to work from.
    - **Authoring guide** explains how to write a setup file.
    - **File structure** is the JSON schema for `content.draft`, the survey design inside the package. Upload the complete package shown in **Example**.
 4. Choose the project association and a JSON setup file up to 2 MB, then select **Review import**. Check the destination, survey contents, and any warnings.
+
+   <img src="/images/review/survey-setup-import-review-en.png" alt={"Import review shows a Community Spaces setup, its destination workspace, two pages, four questions, and Create draft."} width={720} />
+
+   Review the destination and contents before creating the draft.
+
 5. Select **Create draft**. Open the new draft, restore any settings or material it needs, and save and preview it before publishing.
 
 If an import response is interrupted, use **Retry this import** to recover the same result.

@@ -16,6 +16,8 @@ Changes saved on the **Quotas** tab affect current quotas immediately. A simple 
 
 <img src="/images/review/survey-quota-defaults-current.png" alt={"Survey-wide quota defaults show how a full target behaves and which responses are counted."} width={760} />
 
+*Survey-wide defaults for enforcement and counting.*
+
 Under **Survey-wide quota settings**, choose what happens when a target is reached:
 
 - **Keep collecting** (tracking only) counts matching responses without stopping them. This is the default.
@@ -28,9 +30,11 @@ Choose whether the target counts **Completed respondents only** or **In-progress
 
 <img src="/images/review/survey-quota-target-current.png" alt={"Survey target editor with a target count of 100, inherited quota settings, and a condition builder."} width={760} />
 
+*A quota target and its membership conditions.*
+
 1. Select **Add quota**. Enter a **Label** and select **Target type**: **Number of responses** or **Percentage of total target**. A new quota starts at 100 responses and inherits the survey defaults.
 2. Under **Who belongs in this quota?**, build the conditions for the group. For example, a regional quota can match a specific region answer. Conditions are checked after each submitted page as soon as they can be decided.
-3. If needed, override **When the target is reached** and **Responses counted toward this target**. A quota that stops respondents needs a positive target; a percentage also needs **Total target responses**.
+3. If needed, override **When the target is reached** and **Responses counted toward this target**. A quota that stops respondents needs a positive target. A percentage also needs **Total target responses**.
 4. For a stopping quota, optionally choose **Use a different exit for this quota** and configure its message or destination. Otherwise, the **Default full-quota exit** applies. Tracking-only quotas continue collecting.
 5. Select **Save quota**. An ordinary quota is ready at this step and counts qualifying responses according to its own rules. Repeat for other independent quotas, and test the rules and exits with synthetic responses.
 
@@ -38,15 +42,29 @@ Choose whether the target counts **Completed respondents only** or **In-progress
 
 <img src="/images/review/survey-quota-assignment-entry.png" alt={"The Assignment groups tab shows the Set up assignment groups entry point."} width={760} />
 
+*Open Assignment groups to balance quota credit.*
+
 To balance credit across eligible quotas, open **Quota → Assignment groups**. Under **Quotas to select from**, choose the quotas to balance. Set **Assign after page**, **Minimum**, and **Maximum**. Under **Least fill by**, choose **Percentage of target** or **Response count**. Save the draft and [publish the group](../surveys/set-up-quota-assignment-groups#review-and-publish).
 
-Asker selects eligible quotas when the respondent submits the trigger page. Both methods take active reservations into account. On completion, only the selected quotas in that group receive credit. This works when everyone answers the same questionnaire. See [Set up quota assignment groups](../surveys/set-up-quota-assignment-groups) for the full workflow and a worked example.
+For example, if the group selects one quota, two eligible quotas have targets of 100, and their fills are 30% and 60% with no places held, the percentage-of-target method selects the less-filled quota. Asker selects eligible quotas when the respondent submits the trigger page. Both methods take active reservations into account. On completion, only the selected quotas in that group receive credit. This works when everyone answers the same questionnaire. See [Set up quota assignment groups](../surveys/set-up-quota-assignment-groups) for the full workflow and a worked example.
 
 ## Generate and monitor quotas
 
-Under **Generate quotas**, select a single-select, scale, or NPS **Seed question**, and choose **Generate even quotas** or **Generate blank quotas**. Choose count or percent, edit groups and limits, and combine selected groups where needed. Generated percentage limits must add to 100%. Generation supports up to 200 cells.
+Under **Generate quotas**, select a single-select, scale, or Net Promoter Score (NPS) **Seed question**, and choose **Generate even quotas** or **Generate blank quotas**. Choose count or percent, edit groups and limits, and combine selected groups where needed. Generated percentage limits must add to 100%. Generation supports up to 200 cells.
 
-Applying the generated set changes current quotas. If quotas already exist, confirm **Replace existing quotas?** only after reviewing the rows. If applying fails, inspect the current table before trying again, because some changes may already have been made.
+In **Generate quota rules**, check **Limit mode** and the membership, group name, and limit for each generated row before applying the set. If **Target total** or **Base N** appears, check that value too.
+
+<img src="/images/review/supplemental-quota-generated-rows-en.png" alt={"Generate quota rules shows a target total of 100, separate Yes and No rows with a limit of 50 each, and Apply quotas."} width={760} />
+
+*An even split of 100 responses gives the Yes and No groups a target of 50 each.*
+
+Select **Apply quotas** when the rows are ready. If the survey already has quotas, Asker opens **Replace existing quotas?**.
+
+<img src="/images/review/supplemental-quota-replace-confirmation-en.png" alt={"The Replace existing quotas confirmation offers Cancel and Replace."} width={480} />
+
+*Use Cancel to return to the generated rows.*
+
+Select **Replace** to use the generated set in place of the survey’s current quotas. If applying fails, inspect the current table before trying again, because some changes may already have been made.
 
 The quota table shows each rule, status, target, and progress. Search labels or conditions, filter by status, or edit a target in the table. **Refresh fills** recounts existing responses. **Counting only** means a tracking target, **Places held** identifies capacity held by in-progress respondents, and **Target reached** indicates a full target.
 

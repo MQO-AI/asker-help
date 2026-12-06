@@ -60,7 +60,7 @@ Both methods include active reservations in the comparison. If Library also has 
 
 ### Check the result when everyone sees the same questions
 
-Use a published **synthetic test survey** to check counting. With the maximum set to 1 and space in both quotas, note the current counts in **Quota → Quotas**. Complete one fresh test response that answers **Yes** to both eligibility questions. If yours is the only test response, one quota should increase by one and the other should stay at its previous count. **Refresh fills** recounts the saved assignments. [Read quota targets and counts](../fieldwork/understand-quota-counts)
+Use a published synthetic survey with a controlled live link to check counting. With the maximum set to 1 and space in both quotas, note the current counts in **Quota → Quotas**. Complete one fresh live response that answers **Yes** to both eligibility questions and qualifies to count under the quota settings. If no other responses affect the counts, one quota should increase by one and the other should stay at its previous count. Preview and Test sessions do not fill live quotas. **Refresh fills** recounts the saved assignments. [Read quota targets and counts](../fieldwork/understand-quota-counts)
 
 ## Example: assign one of two modules
 
@@ -71,7 +71,7 @@ To show Library questions to respondents assigned to Library and Parks questions
 <img src="/images/review/survey-computed-quota-mapping-en-desktop.png" alt={"The computed variable maps Library to Library module and Parks to Parks module in the Community modules assignment group."} width={760} />
 
 1. On **Eligibility**, add a [computed variable](./hidden-and-computed-variables#map-quota-assignments) called **Assigned module**. Choose **Map quota assignments**, then **Community modules**. The **Result type** is **Multi select**, even when your group selects one quota.
-2. Add **Library module** and **Parks module** under **Computed options**. Map each quota to its corresponding option. Select **Save**, then **Save Draft**.
+2. Add **Library module** and **Parks module** under **Computed options**. Map each quota to its corresponding option. Select **Save question**, then **Save Draft**.
 3. On the **Library** page, open **Edit visibility logic**. Set **Target** to **Assigned module**, **Operator** to **is**, and **Value** to **Library module**. Select **Save Logic**. Repeat on the Parks page with **Parks module**, then select **Save Draft**.
 4. If people with no assignment should finish here, add a **Page Action** to **Eligibility**. Choose **Complete → Show a message** and write the closing message. Set the condition to **Community modules: Assignment status → is not → Assigned**. Select **Save action**, then **Save Draft**. With a minimum and maximum of 1, this sends anyone without an assignment to the message. Choose a different outcome if your study requires one. [Display logic and Page Actions](./display-logic-and-page-actions)
 
@@ -88,7 +88,7 @@ Run a [full survey preview](./preview-and-test) with a fresh response for each r
 
 <img src="/images/review/survey-assignment-result-en-phone.png" alt={"On a phone, the Library-only path opens the Library module and asks how library services could improve."} width={390} />
 
-Preview uses zero live fill and reservations. Use it to check eligibility and page routing. Use the published synthetic survey to check how fieldwork counts and reservations influence selection.
+Preview uses zero live fill and reservations. Use it to check eligibility and page routing. To check fieldwork counting, use the controlled live response described above. Live fieldwork counts and reservations can influence selection.
 
 ## Require an inclusion until a target
 
