@@ -16,10 +16,15 @@ Available data can include captured Survey responses, saved Survey reports, read
 
 ## Choose and prepare data
 
-1. Open **Q-bit A.I. Analysis**, choose the research item, and open the data selector in **Inputs**.
-2. Select up to 20 sources and review their versions and options. For survey responses, choose the questions needed. Completed, non-preview, non-deleted responses are the default; in-progress responses and written answers are separate opt-ins.
-3. If you want written answers coded, also select the eligible **Questions to code**. Including text alone does not select questions for coding. See [code written answers](./code-written-answers-qbit).
-4. Prepare the data. Preparation saves a data version for later questions. Select an existing version to return to the same captured inputs; prepare a new version when the underlying data or selection should change.
+1. Open **Q-bit A.I. Analysis**, choose the research item, and open **Data** in **Inputs**. A data version is a saved capture of the inputs you select for analysis.
+2. Select up to 20 sources and review their versions and options. For survey responses, choose the questions needed. The default includes completed responses that are neither previews nor deleted. Choose separately whether to include in-progress responses and written answers.
+
+   <img src="/images/review/qbit-analysis-data-selector-en.png" alt={"Analysis Inputs shows the Data, Context, and Files tabs, with Data version and a selected Survey source under Data."} width={425} />
+
+   Check the saved version and select the sources to use in the analysis.
+
+3. Including written answers lets Q-bit use the text in analysis, but does not group it into themes. To code eligible questions, open **Questions** and select **Code written answers** or **Code Other write-ins** where shown. See [code written answers](./code-written-answers-qbit).
+4. Choose **Prepare selected data**, or **Save new data version** when you already have a version. Select an existing version to return to the same captured inputs. Prepare a new version when the underlying data or selection should change.
 
 Q-bit calculates raw Survey results without weights. To report weighted results, select a saved report prepared with the intended weights and filters. Raw captures do not calculate new weighted estimates or significance tests. Fieldwork outcomes and QA context are separate from the response population. Record Collection child records have a different base from respondents. Review the source before interpreting a result.
 
@@ -29,6 +34,6 @@ For a Bulletin Board, select one snapshot per study. Choosing another snapshot f
 
 ## Add context and references
 
-In **Inputs**, save the purpose, research questions, audience, background, and role guidance you need. Applying a saved profile replaces those context fields for review; it does not replace data or files. Add reference files from uploads, Project, or Content Centre, and review extracted text and warnings. Supported uploads include PDF, DOCX, PPTX, XLSX, CSV, TXT, and MD, up to 8 MB each. An analysis can hold 20 reference files; deselected files still count toward that limit. Start a new analysis to add more files when the limit is reached.
+In **Inputs**, save the purpose, research questions, audience, background, and role guidance you need. Applying a saved profile replaces the context fields. Your data and files stay selected. Add reference files from uploads, Project, or Content Centre, and review extracted text and warnings. Supported uploads include PDF, DOCX, PPTX, XLSX, CSV, TXT, and MD, up to 8 MB each. An analysis can hold 20 reference files. Deselected files still count toward that limit. Start a new analysis to add more files when the limit is reached.
 
 Review selected inputs, then [ask Q-bit a question](./ask-qbit-about-data). If preparation fails, close the dialog, review the selection, and retry.

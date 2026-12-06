@@ -1,5 +1,5 @@
 ---
-title: "Create and organise a standard report"
+title: "Create and organize a standard report"
 description: "Choose questions, arrange a report, and save the working definition."
 sidebarTitle: "Create a report"
 keywords: ["standard report", "questions", "save", "preview", "sections"]
@@ -10,28 +10,38 @@ A standard report is a saved definition of survey questions, charts, population,
 {/* Available with */}
 {/* Let Q-bit do it */}
 
-<img src="/images/review/reports-workspace-workspace-en-desktop.png" alt={"Saved practice report header with report controls, response counts, unweighted status, and refresh."} width={760} />
+Analysts can create one from a survey's **Reports** tab. A report is separate from a response-data export and from a shared snapshot.
 
-Analysts can create one from a survey's **Reports** tab. A report is separate from a response-data export and from a shared snapshot. Before interpreting results, check which responses are included and the base for each chart.
+The completed response count shows completed responses before the report population filter. **In report population** is the number included after that filter. A chart's base is the number of responses included in that chart, which can be smaller if some people did not answer the question or if the chart has its own filter.
 
 ## Create a first report
 
-For example, use the fictional community spaces survey from [Start a survey](../surveys/start-a-survey), after a completed test response has been recorded. Use a synthetic survey and follow your organisation's process for keeping test results separate from customer data.
+For example, use the fictional community spaces survey from [Start a survey](../surveys/start-a-survey), after an eligible completed fieldwork response has been recorded. Use a synthetic survey and follow your organization's process for keeping test results separate from customer data. Responses from Test sessions do not fill live quotas and can be treated differently from fieldwork responses.
 
 1. Open the survey.
 2. Select **Reports**.
 3. Choose **Create**.
 4. Enter a **Report name**, such as `Community spaces results`. A blank name becomes “Survey report.”
 5. Keep **All current reporting questions** selected, or choose **Choose questions** and select the question you need.
+
+   <img src="/images/review/standard-report-create-en.png" alt={"The Create report dialog shows the report name, the two scope choices, and one selected reporting question."} width={740} />
+
+   Choose which survey questions to include in your first report.
+
 6. Select **Create and open**. The report workspace opens and prepares its results.
 7. Check the number of **completed responses** and the number **in report population**. Review the question chart and its base.
+
+   <img src="/images/review/reports-workspace-workspace-en-desktop.png" alt={"Report workspace showing one completed response and one response in the report population, with Controls, Preview, Save, Share, and Refresh."} width={760} />
+
+   *The report workspace shows the completed and report-population counts.*
+
 8. If results are still being prepared, wait or use **Refresh**. Check the displayed error if calculation fails.
 
-If the only included completed response answered Library, and it answered this question, the example result is Library: 1 of 1 responses (100%). A single test response checks that the path works; it does not describe a wider population. If the expected response is missing, check its status in [Responses](./review-survey-responses), the report population, and the chart base. Preview responses and fieldwork responses can be treated differently.
+If the only included completed response answered Library, the example result is 1 of 1 responses (100%) for Library. A single synthetic response checks that the path works. It does not describe a wider population. If the expected response is missing, check its status in [Responses](./review-survey-responses), the report population, and the chart base. Preview responses and fieldwork responses can be treated differently.
 
 ## Change the report
 
-1. Add, repeat, reorder, or remove chart blocks, and use sections to organise the results. A block can inherit its title from the question or use a custom title.
+1. Add, repeat, reorder, or remove chart blocks, and use sections to organize the results. A block can inherit its title from the question or use a custom title.
 2. Set the report population and, when needed, a comparison or weighting scheme. See [filter, compare, and weight results](./filter-compare-and-weight).
 3. If **Apply changes** is shown, select it to calculate the working definition. While calculation runs, charts show the last applied results.
 4. Check the updated result and its bases.

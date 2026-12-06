@@ -9,19 +9,26 @@ Le personnel ayant accès aux exportations peut télécharger les données depui
 
 ## Télécharger les données
 
-1. Choisissez **Export**, puis **File format**. Sélectionnez CSV ou SPSS (.sav) pour les réponses du sondage. Une collection d’enregistrements (**Record Collection**) permet à une personne d’ajouter plusieurs entrées liées dans la même réponse, par exemple une entrée par espace communautaire fréquenté. Pour inclure ces enregistrements, choisissez **Complete Record Collection package (.zip)**. Le fichier ZIP comprend des tableaux avec une ligne par enregistrement.
+1. Choisissez **Export**, puis un **File format**. Une collection d’enregistrements (**Record Collection**) permet à une personne d’ajouter plusieurs entrées liées dans la même réponse, par exemple une entrée par espace communautaire fréquenté. Pour un sondage avec des collections d’enregistrements, **Complete Record Collection (.zip)** est sélectionné au départ. Pour un sondage ordinaire, **CSV (.csv)** est sélectionné au départ.
 
-   Le sélecteur de format indique le contenu du fichier ZIP.
+   - **CSV (.csv)** contient une ligne par réponse, avec les réponses au sondage, l’état des collections et le nombre d’enregistrements. Choisissez SPSS ou le ZIP pour obtenir les réponses répétées individuelles.
+   - **SPSS (.sav)** contient une ligne par réponse, avec les réponses au sondage, l’état des collections, le nombre d’enregistrements et des colonnes numérotées pour les réponses répétées. Les variables ont des libellés et les réponses codées ont des étiquettes de valeur. Une réponse sans enregistrement conserve sa ligne, avec des valeurs manquantes dans les champs répétés.
+   - **Complete Record Collection (.zip)** comprend `responses.csv` avec une ligne par réponse, un dictionnaire des variables de réponse, des tableaux de collection avec une ligne par enregistrement, les données et dictionnaires associés, ainsi qu’un fichier README. Une collection peut avoir des tableaux distincts pour différentes structures enregistrées compatibles. Suivez le README pour relier les tableaux à l’aide de leurs identifiants.
 
-   <img src="/images/review/survey-export-record-collection-format-en.png" alt="Dans la fenêtre Export Responses, le format Complete Record Collection package (.zip) est sélectionné. Un texte précise quels fichiers liés sont inclus." width={440} />
+   Le choix **SPSS (.sav)** affiche la disposition des réponses répétées. L’interface de ces exemples est en anglais.
 
-2. Choisissez **Multi-select data format**. **Binary Categorical** produit une colonne 0 ou 1 par option. **Normal Categories** utilise une colonne par choix sélectionné. Par exemple, si une personne choisit Bibliothèque (code 1) et Parc (code 3) à la question Q1, les valeurs peuvent apparaître sous la forme `Q1_1 = 1` et `Q1_2 = 3`.
+   <img src="/images/review/record-collection-export-spss-en.png" alt="Le format SPSS est sélectionné. Une note annonce des colonnes numérotées pour les réponses répétées." width={420} />
+
+   Si les réponses répétées dépassent la limite d’un seul fichier SPSS, choisissez **Use complete ZIP** pour changer le format, puis choisissez **Download**.
+
+   <img src="/images/review/record-collection-export-zip-fallback-en.png" alt="L’avertissement recommande le ZIP complet. Le bouton Use complete ZIP se trouve au-dessus de Download." width={350} />
+
+2. Choisissez **Multi-select data format**. **One 0/1 column per option** produit une colonne 0 ou 1 par option. **One column per selection** utilise une colonne par choix sélectionné. Par exemple, si une personne choisit Bibliothèque (code 1) et Parc (code 3) à la question Q1, les valeurs peuvent apparaître sous la forme `Q1_1 = 1` et `Q1_2 = 3`. Dans le ZIP, ce choix s’applique à `responses.csv` et à chaque fichier CSV de collection. Dans `record_selections.csv`, chaque option sélectionnée a sa propre ligne.
 3. Sous **Include statuses**, sélectionnez les états à inclure. Par exemple, **Complete** correspond aux réponses terminées et **In Progress** aux réponses commencées. **Complete** est sélectionné au départ. Gardez au moins un état sélectionné.
 4. Pour ajouter des séances d’essai, cochez **Include test responses**. Pour ajouter des aperçus du brouillon enregistré, cochez **Include preview responses**. Ces options sont indépendantes et décochées au départ.
+   Ici, **Complete** est sélectionné. Les deux cases ajoutent les réponses d’aperçu et de test de façon indépendante.
 
-   Les deux cases permettent d’inclure séparément les réponses de test et d’aperçu.
-
-   <img src="/images/review/test-session-export-en-ca.png" alt="La fenêtre Export Responses présente deux cases distinctes, Include preview responses et Include test responses, toutes deux décochées." width={450} />
+   <img src="/images/review/record-collection-export-response-filters-en.png" alt="L’état Complete est sélectionné. Les cases Include preview responses et Include test responses sont décochées." width={420} />
 
 5. Sous **Campaign sample data**, choisissez au besoin d’inclure les champs importés ou le nom et le courriel du destinataire. Ces options sont décochées au départ. Les réponses anonymes ne comportent pas ces coordonnées ni les champs d’échantillon.
 6. Choisissez **Download** et conservez le fichier selon les règles de votre organisation.
@@ -32,7 +39,9 @@ L’option **Include test responses** est offerte dans les exportations CSV, SPS
 
 Pour exporter une seule réponse de test, ouvrez sa ligne dans **Responses**, puis choisissez **Export this response** et CSV ou Excel (.xlsx). Cette exportation individuelle n’est pas pondérée. Utilisez l’exportation groupée pour inclure les aperçus. L’option d’aperçu utilise la structure du brouillon.
 
-Un ensemble Record Collection comprend les réponses, les enregistrements, les valeurs, les choix, les schémas et un manifeste. Reliez les fichiers au moyen de leurs identifiants.
+## Lire un ensemble Record Collection
+
+Le fichier `record_collections.csv` du ZIP comprend l’état des collections, y compris les collections vides confirmées. Une collection sans enregistrement actif n’a aucune ligne de données dans son tableau. Utilisez `responses.csv` pour compter les personnes répondantes afin que plusieurs enregistrements d’une même réponse ne multiplient pas la base.
 
 ## Reconnaître les choix VOL
 
