@@ -13,10 +13,10 @@ A campaign sample is the group of people selected to receive a survey invitation
 ## Maintain contacts and lists
 
 1. Open **Contacts**. Add a contact with an email address, name, phone, and optional attributes, or choose **Upload CSV**.
-2. A contacts CSV needs an `email` column. `name` and `phone` are optional; other columns become custom attributes. Re-uploading a known address updates that contact.
+2. A contacts CSV needs an `email` column. `name` and `phone` are optional. Other columns become custom attributes, such as a `region` column. Re-uploading a known address updates that contact.
 3. Create a list in **Lists**. Open it to add existing contacts, remove members, or upload contacts directly into the list.
 
-Deleting a list does not delete its contacts. Deleting a contact removes it from the address book and all lists; sent campaigns are unaffected.
+Deleting a list does not delete its contacts. Deleting a contact removes it from the address book and all lists. Sent campaigns are unaffected.
 
 <span id="download-organisation-email-opt-outs" />
 
@@ -36,6 +36,11 @@ Choose the campaign's respondent link mode before adding anyone. The mode cannot
 
 1. Open the campaign.
 2. Select **Sample / recipients**.
+
+   The sample controls include **Add one**, **From list**, and **Upload CSV**.
+
+   <img src="/images/review/campaign-sample-controls-en.png" alt={"Sample / recipients toolbar showing Add one, From list, Upload CSV, and sample filters."} width={760} />
+
 3. Choose **Add one**.
 4. Enter the recipient's **Email** and, if useful, **Name**.
 5. Select **Add recipient**.
@@ -43,7 +48,9 @@ Choose the campaign's respondent link mode before adding anyone. The mode cannot
 
 Adding a recipient does not send an invitation. If adding fails, check that the email is valid and the recipient is not already enrolled, then retry.
 
-To add a larger sample, choose **From list** or **Upload CSV**. For a list, choose all contacts or **Only contacts matching attribute conditions**. Combine conditions with **ALL** or **ANY**, review the match count, and add the recipients. For a campaign CSV, include an `email` column. `name` and `account` are optional; other columns become custom sample fields. Review the import result and correct any errors. Already enrolled recipients are skipped.
+To add a larger sample, choose **From list** or **Upload CSV**. For a list, choose all contacts or **Only contacts matching attribute conditions**. **ALL** matches contacts who meet every condition. **ANY** matches contacts who meet at least one. Review the match count before adding the recipients.
+
+For a campaign CSV, include an `email` column. `name` and `account` are optional. Other columns become custom sample fields, such as a `region` field for filtering the campaign sample. Review the import result and correct any errors. Already enrolled recipients are skipped.
 
 Search by email, sample ID, or field, and use **Filter sample fields** to inspect the imported sample. In tracked campaigns, **Response status** can narrow the table.
 

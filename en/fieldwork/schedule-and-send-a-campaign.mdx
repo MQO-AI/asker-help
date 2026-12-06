@@ -12,27 +12,39 @@ The campaign **Send** tab schedules invitations and shows the automatic email se
 
 ## Schedule an invitation
 
-<img src="/images/review/campaign-send-controls-en-desktop.png" alt={"Invitation schedule with an empty local date and time, Clear and Send invite now controls, and Not scheduled status."} width={760} />
-
-1. Open the campaign and select **Send**. If no invitation exists, add one on **Emails** first.
-2. Review the send plan and its **Pending** count. This is the group waiting for the invitation.
+1. Open the campaign and select **Send**. If no invitation exists, add one under **Templates** → **Email** first.
+2. Review the send plan and its **Pending** count. These contacts are waiting for an invitation.
 3. Under **Invitation schedule**, enter **Send invite at** in your local time.
 4. Choose **Schedule**. Check the displayed **Currently** time and the scheduled invitation in the send plan.
 5. Open **Overview** to monitor **Sent**, **Queued**, **Failed**, and **Cancelled**. A scheduled or queued invitation is not yet recorded as sent. Quiet hours can delay delivery.
 
+The **Invitation schedule** shows when an invitation will be sent. This example is not yet scheduled.
+
+<img src="/images/review/campaign-send-controls-en-desktop.png" alt={"Invitation schedule with an empty local date and time, Clear and Send invite now controls, and Not scheduled status."} width={760} />
+
 To queue the invitation immediately instead, choose **Send invite now**. A message's separate **Send now** action queues it for its currently pending contacts and advances them in the sequence. These are real campaign invitations. Check **Overview** for the resulting delivery status. If a send is uncertain, check the send plan and delivery totals before retrying.
 
-A campaign marked **Sending complete** has finished its configured sequence; it can still be used for targeted reminders. A separate test email checks the message but does not send the campaign invitation to its sample.
+A campaign marked **Sending complete** has finished its configured sequence. It can still be used for targeted reminders. A separate test email checks the message but does not send the campaign invitation to its sample.
 
 ## Test with a small batch
 
-Under **Test batch**, choose a number and either the first contacts by order added or a random selection. Review the confirmation and choose **Send test batch**. This is a real invitation to those contacts, and they continue through the automatic follow-ups. Other contacts remain pending until the invitation is scheduled or sent. For example, a batch of five sends actual invitations to five selected contacts; use approved test recipients when rehearsing.
+**Send test batch** sends real invitations to the selected contacts. They continue through the automatic follow-ups. Quiet hours can delay delivery.
+
+Under **Test batch**, choose a number and either the first contacts by order added or a random selection. Choose **Send test batch** to open the confirmation. Review the number and the follow-up consequence before confirming.
+
+The confirmation shows how many contacts will be queued and explains that the rest remain pending.
+
+<img src="/images/review/campaign-test-batch-confirmation-en.png" alt={"Test-batch confirmation says the first pending contact will be queued and receive follow-ups, while one other contact remains pending."} width={420} />
+
+Choose **Send test batch** in the confirmation to queue those invitations. Other contacts remain pending until the invitation is scheduled or sent. For example, a batch of five sends actual invitations to five selected contacts. Use approved test recipients when rehearsing.
 
 ## Set quiet hours and an end date
 
-<img src="/images/review/campaign-send-quiet-hours-en-desktop.png" alt={"Daily quiet hours section explaining that invitations, follow-ups, reminders, thank-you emails, and test batches remain queued during quiet hours."} width={760} />
-
 Enable **Daily quiet hours** to pause email every day. The suggested hours are 20:00 to 09:00 in the browser's time zone. Choose a valid time zone and different start and resume times, then **Save quiet hours**. Invitations, follow-ups, targeted reminders, thank-yous, and test batches stay queued until the pause ends. **Send now** also respects quiet hours.
+
+The **Daily quiet hours** settings show which messages wait until the pause ends.
+
+<img src="/images/review/campaign-send-quiet-hours-en-desktop.png" alt={"Daily quiet hours section explaining that invitations, follow-ups, reminders, thank-you emails, and test batches remain queued during quiet hours."} width={760} />
 
 Set an optional **Campaign end date** separately and choose **Save end date**. Invitations, follow-ups, and targeted reminders stop after this cutoff. Completion-triggered thank-you emails remain eligible, subject to quiet hours.
 

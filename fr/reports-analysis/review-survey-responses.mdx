@@ -10,10 +10,30 @@ Le personnel de recherche peut examiner les réponses individuelles et le contex
 ## Trouver et examiner une réponse
 
 1. Utilisez **Search**, **Status** et les champs de date de début pour réduire la liste. Choisissez **Clear filters** pour revenir à la liste complète.
+
+   <img src="/images/review/reports-responses-list-en-desktop.png" alt={"La liste de réponses d’un sondage fictif présente les filtres Search, Status et les dates, ainsi que deux séances de pratique en cours."} width={760} />
+
+   *Utilisez les filtres pour trouver une réponse dans la liste.*
+
 2. Triez la liste à l’aide d’un en-tête de colonne qui permet le tri, ou passez d’une page à l’autre. Le sélecteur de taille de page offre 20, 50 ou 100 lignes.
-3. Ouvrez une réponse pour voir son état, sa source, ses dates, sa durée, les renseignements disponibles sur l’appareil et l’emplacement, ainsi que les réponses enregistrées. Les entrées de Record Collection et les tâches d’expérience s’affichent lorsqu’elles sont présentes.
-4. Pour une entrevue, consultez **Post-call notes** dans les détails. Ces notes sont distinctes des réponses et de la note de rappel.
-5. Fermez le panneau de détails pour revenir à la liste. Si une réponse manque, effacez les filtres et vérifiez l’état et les dates de début.
+3. Sélectionnez une ligne ou un numéro de répondant pour ouvrir **Response details**.
+
+   <img src="/images/review/first-survey-response-row.png" alt={"Une ligne de réponse fictive indique le numéro de répondant 1 et l’état Complete."} width={720} />
+
+   *Sélectionnez la ligne pour examiner cette réponse terminée.*
+
+4. Vérifiez l’état, la source, les dates, la durée, les renseignements disponibles sur l’appareil et l’emplacement, ainsi que les réponses enregistrées. Les entrées de Record Collection et les tâches d’expérience s’affichent lorsqu’elles sont présentes. Une Record Collection regroupe des enregistrements répétables dans une même réponse.
+
+   <img src="/images/review/first-survey-response-source.png" alt={"Les détails indiquent Direct link comme source et la version 1 du sondage."} width={720} />
+
+   *La source et la version du sondage enregistrées pour cette réponse.*
+
+   <img src="/images/review/first-survey-response-answer.png" alt={"Les détails indiquent Library pour la question sur les espaces communautaires."} width={760} />
+
+   *La réponse enregistrée à une question du même sondage.*
+
+5. Pour une entrevue, consultez **Post-call notes** dans les détails. Ces notes sont distinctes des réponses et de la note de rappel.
+6. Fermez le panneau de détails pour revenir à la liste. Si une réponse manque, effacez les filtres et vérifiez l’état et les dates de début.
 
 ## Repérer une réponse de test ou d’aperçu
 
@@ -25,6 +45,12 @@ Les lignes Test et Preview n’ont pas de numéro de répondant de collecte rée
 
 ## Modifier un état ou supprimer
 
-Utilisez le menu d’actions de la ligne pour modifier l’état ou choisissez **Delete response**. Pour plusieurs réponses, sélectionnez les lignes de la page courante, puis utilisez **Change status** ou **Delete**. Vérifiez la sélection et la confirmation avant de supprimer. La case de sélection globale s’applique à la page courante, et non à toutes les réponses correspondant aux filtres.
+Utilisez le menu d’actions de la ligne pour modifier l’état enregistré ou choisissez **Delete response**. Les états proposés sont **Complete**, **In Progress**, **Disqualified**, **Cleaned Out** et **Over Quota**. Pour plusieurs réponses, sélectionnez les lignes de la page courante, puis utilisez **Change status** ou **Delete**. La case de sélection globale s’applique à la page courante, et non à toutes les réponses correspondant aux filtres.
 
-Une modification d’état peut avoir des conséquences sur l’analyse. Avant de prendre une décision, examinez les réponses suspectes à l’aide des [QA Flags](/en/reports-analysis/review-quality-flags) (en anglais). Pour télécharger les données, consultez [Exporter les réponses au sondage](./export-responses).
+<img src="/images/review/survey-responses-change-status-en.png" alt={"Le menu Change status est ouvert et une réponse fictive de collecte réelle est sélectionnée. Les lignes Test et Preview ne sont pas sélectionnées. Delete est une action distincte."} width={550} />
+
+*Change status s’applique à la ligne sélectionnée. Delete est une action distincte.*
+
+Vérifiez la sélection et lisez la confirmation avant de supprimer une réponse.
+
+Une modification d’état peut changer les réponses comprises dans une exportation et avoir des conséquences sur l’analyse. Les [QA Flags](/en/reports-analysis/review-quality-flags) (en anglais) sont des signaux à examiner, pas des conclusions en soi. Examinez la réponse avant de modifier son état. Pour télécharger les données, consultez [Exporter les réponses au sondage](./export-responses).

@@ -10,33 +10,57 @@ A direct respondent link provides a survey URL that can be shared or used to dis
 {/* Available with */}
 {/* Let Q-bit do it */}
 
+Choose the right link for the task.
+
+- **Preview** opens the saved draft for checking before publication.
+- **Test session** uses the published survey for practice. Test responses do not count toward live fieldwork totals or fill quotas. [Test a published distribution](./activate-distribution#test-a-published-distribution).
+- The respondent link opens the published survey and records live responses. Share this URL with the approved fieldwork audience once the survey is live and the link is open.
+
+A slug is the editable last part of a link's URL. It uses lowercase letters and numbers, optionally separated by single hyphens. It cannot contain spaces or start or end with a hyphen.
+
 1. Open **Surveys** and select the survey.
 2. Open **Distributions**.
 3. Under **Live survey URLs**, select an existing link, or choose **Add link**. Asker creates a new link immediately with a generated label and slug. A full survey preview creates a link labelled **Default** if the survey had no link.
 4. Select the link row to expand its settings.
-5. If the label and slug are editable, enter a **Link label** and a **Slug**. The slug forms part of the URL and uses lowercase letters and numbers, optionally separated by single hyphens. It cannot contain spaces or start or end with a hyphen.
-6. Choose **Online** or **CATI** under **Interview mode**. If useful, enter a **Recruitment stream**, such as `telephone`.
-7. Select **Save** to keep any edits. New responses record the mode and stream; existing responses keep the context recorded when they started.
-8. Confirm the survey has a published version and **Distribution status** is **Live**. If the link is closed, select **Reopen**. An open link offers **Close** in its expanded settings.
-9. Use **Open** on the link row to open its respondent URL, or select **Copy URL** to copy it. The expanded settings identify the **Respondent URL** and **Preview URL** separately. Check the copied URL before sharing it.
+5. If the label and slug are editable, enter a **Link label** and a **Slug**.
+6. Expand **Link settings** and choose **Online** or **CATI** under **Interview mode**. If useful, enter a **Recruitment stream**, such as `telephone`.
+7. Select **Save link**. New responses record the mode and stream. Existing responses keep the context recorded when they started.
+8. Confirm that the survey has a published version and **Survey status** is **Live**. If the link is closed, expand its row and select **Reopen link**.
+9. Use **Open** on the row to open the respondent link or **Copy link** to copy it. The featured link also offers **Copy respondent link**. Check which URL you copied before sharing it.
 
-Use **Preview** to check the saved draft. For an eligible open direct link, [open a Test session or copy the test link](./activate-distribution#test-a-published-distribution) to practise with the published survey. Share the respondent URL with the approved fieldwork audience.
+For an eligible open direct link, [open a Test session or copy the test link](./activate-distribution#test-a-published-distribution) to practise with the published survey.
 
 To override the interviewer setting for a link, see [Enable Interviewer Mode for a link](./run-an-interviewer-led-survey#enable-interviewer-mode-for-a-link).
 
 ## Control a link
 
-<img src="/images/review/distribution-link-override-status-en-desktop.png" alt={"The fictional Help Centre practice direct link shows a Closed badge without exposing its URL."} width={760} />
+To stop new entries through this link, expand the row and choose **Close link**.
 
-<img src="/images/review/first-survey-open-link.png" alt={"The expanded open direct link shows the Close action and separate Respondent URL and Preview URL controls. Link values are obscured."} width={760} />
+<img src="/images/review/survey-direct-link-open-en.png" alt="The expanded Community Spaces link shows Link open, Copy link, and Close link." width={760} />
 
-<img src="/images/review/distribution-link-override-en-desktop.png" alt={"Link-specific closed-message override for the fictional Help Centre practice link."} width={760} />
+*Editor view of an open link and its Close link control.*
+
+A closed link shows **Link closed**. Expand its row and choose **Reopen link** to open it again. The survey must also be live for respondents to enter.
+
+<img src="/images/review/survey-direct-link-closed-en.png" alt="The expanded Community Spaces link shows Link closed and the Reopen link button." width={760} />
+
+*Editor view of a closed link and its Reopen link button.*
+
+A closed link can also prevent someone from reopening a saved continuation link. Closing one link and making the whole survey inactive are separate controls. Do not rely on closure alone to interrupt a session already open in a respondent's browser.
+
+Expand **Link settings** and enter a **Closed message override** if this link needs different wording from the survey's default closed message. Leave the field to request a save, then check that the message is retained. Leave it blank to use the default. The override takes precedence when the link or the survey is closed.
+
+<img src="/images/review/survey-direct-link-closed-message-en.png" alt="Closed message override contains a message explaining that the practice link is closed for Help Centre review." width={760} />
+
+*Editor view of a link-specific closed message.*
+
+When a respondent opens this closed practice link, the saved message appears.
 
 <img src="/images/review/distribution-link-override-en-phone.png" alt={"The closed practice link on a phone displays its saved link-specific message."} width={390} />
 
-Choose **Close** to stop new entries through that link, or **Reopen** to open it again. Reopening a link does not make an inactive survey live. A closed link can also prevent someone from reopening a saved continuation link. Enter a **Closed message override** if this link needs different wording from the survey's default closed message. Leave the field to request a save, then check that the message is retained. Leave it blank to use the default. The override takes precedence when the link or the survey is closed.
+*Respondent view of the closed message on a phone.*
 
-For a non-default link, save the label and slug before choosing **Freeze URL**. This locks the saved URL. A locked or default link cannot have its label or slug edited or be removed. Decide on the URL before sharing it. Closing a link and making the whole survey inactive are separate controls. Do not rely on closure alone to interrupt a session already open in a respondent's browser.
+For a non-default link, save the label and slug before choosing **Freeze URL**. This locks the saved URL. A link marked **Locked** or **Default** cannot have its label or slug edited or be removed. Decide on the URL before sharing it.
 
 ## Set link variables
 
@@ -46,4 +70,4 @@ Use **Manage variables** to declare a distribution variable, then publish the su
 
 For example, set a declared `channel` variable to `telephone` on one link and `online` on another. Survey logic can then use the link's recorded value. Test both paths before fielding.
 
-If a link does not open, check the survey's distribution status, the link's **Closed** state, and whether the survey is archived. If a variable does not affect a live response as expected, check that its declaration was published and its value was saved on the intended link.
+If a link does not open, check the survey's distribution status, the **Link closed** badge, and whether the survey is archived. If a variable does not affect a live response as expected, check that its declaration was published and its value was saved on the intended link.

@@ -5,12 +5,12 @@ sidebarTitle: "Activate distribution"
 keywords: ["distribution", "live", "inactive", "survey link", "fieldwork"]
 ---
 
-**Distributions** controls how respondents enter a survey and whether it accepts new responses. Survey staff need access to the survey and its distribution controls.
+A distribution is the way people enter a published survey, such as a direct link, campaign, or panel connection. **Distributions** controls whether the survey accepts new responses. Survey staff need access to the survey and its distribution controls.
 
 {/* Available with */}
 {/* Let Q-bit do it */}
 
-Before you start, save and [publish a survey version](../surveys/publish-a-version), and test the respondent journey. Publishing the survey and making distribution live are separate actions.
+Before you start, save and [publish a survey version](../surveys/publish-a-version), and test the respondent journey. Publishing and making distribution live are separate actions. Setting the survey to **Live** does not reopen an individually closed link. Both must be open for respondents to enter.
 
 Choose how respondents will enter the survey.
 
@@ -21,10 +21,15 @@ Choose how respondents will enter the survey.
 1. Open **Surveys**.
 2. Select the survey, then open **Distributions**.
 3. Set up the entry method you chose.
-4. Enter a **Default closed message**. This is shown when the survey is inactive or a link is closed, unless that link has its own message.
+4. Open **Closed message** and enter a **Default closed message**. This is shown when the survey is inactive or a link is closed, unless that link has its own message.
 5. Leave the message field to request a save. Check that the message is retained.
 6. When the published survey and entry method are ready, choose **Live** under **Survey status**. Check that the status shows **Live**.
 7. For a direct link, expand its row under **Live survey URLs**. If the link is closed, choose **Reopen link**. The survey must also be **Live** for a respondent to enter.
+
+   A survey can be Live while one of its links is closed. The expanded link row shows **Reopen link**.
+
+   <img src="/images/review/survey-direct-link-closed-en.png" alt="The expanded direct link shows Link closed and the Reopen link button." width={760} />
+
 8. [Open a Test session](#test-a-published-distribution) on an eligible distribution to check the published survey.
 9. Share the intended URL with the approved audience, or follow the campaign or supplier instructions.
 
@@ -32,15 +37,20 @@ If someone will guide the calls, configure the [interviewer link](./run-an-inter
 
 ## Test a published distribution
 
-Use a Test session to practise with the published survey and its distribution settings. Publish a version, set **Survey status** to **Live**, and look for **Test session** on an eligible open direct link, campaign, or third-party panel connection.
+Use a Test session to practise with the published survey and its distribution settings. Test responses stay out of live fieldwork totals and do not fill quotas. A test can still reach an over-quota outcome if live capacity is full. The ordinary respondent link records live responses and can fill quotas.
+
+Publish a version, set **Survey status** to **Live**, and look for **Test session** on an eligible open direct link, campaign, or third-party panel connection.
 
 1. In **Distributions**, find the entry you want to test. Eligible campaigns also offer **Test session** in Campaign **Overview**.
 2. Choose **Test session** to open the test, or choose **Copy test link** to share it with a tester. For a direct link, use **Copy respondent link** when sharing it for fieldwork. Follow the campaign or supplier instructions for those entry methods.
+
+   **Choose a Test session**
+
+   <img src="/images/review/test-sessions-distribution-en-desktop.png" alt={"The open direct link offers Test session, Copy test link, and Copy respondent link."} width={760} />
+
 3. Complete the survey and confirm the record is marked **Test** in [Responses](../reports-analysis/review-survey-responses#find-and-inspect-a-response). In Interviewer Mode, look for **TEST INTERVIEW** at the top of the interviewer panel.
 
-<img src="/images/review/test-sessions-distribution-en-desktop.png" alt={"Distributions shows a Live survey with an open direct link and the Preview, Test session, and Copy test link controls."} width={760} />
-
-Test responses stay out of live fieldwork totals and do not fill quotas. A test can still reach an over-quota outcome if live capacity is full. Test sessions do not mark campaign contacts as complete or call a panel supplier's return URL. If the survey uses an external end redirect, the Test session shows the end message. Verify the intended external destination separately.
+Test sessions do not mark campaign contacts as complete or call a panel supplier's return URL. If the survey uses an external end redirect, the Test session shows the end message. Verify the intended external destination separately.
 
 Use [Preview](../surveys/preview-and-test) to check the saved draft before publishing. The ordinary respondent link records live responses.
 

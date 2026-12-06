@@ -10,16 +10,24 @@ Export responses to obtain data for analysis outside the survey workspace.
 {/* Available with */}
 {/* Let Q-bit do it */}
 
-Analysts with export access can download data from a survey's **Responses** tab. Choose the format and statuses for the intended analysis, and review the privacy options before downloading. Response-list search and date filters are not passed to the export; set the scope in the export dialog. Use a chart download for one report visual or a shared report for a prepared stakeholder view.
+Analysts with export access can download data from a survey's **Responses** tab. Choose the format and statuses for the intended analysis, and review the privacy options before downloading. Set the scope in the export dialog. The export ignores the search and date filters from the response list. Use a chart download for one report visual or a shared report for a prepared stakeholder view.
 
-1. Select **Export** and choose **File format**. CSV is the initial format for an ordinary survey; SPSS (.sav) is also available. If the survey contains a Record Collection, use **Complete Record Collection package (.zip)**.
-2. Choose **Multi-select data format**. **Binary Categorical** creates a 0/1 column for each option. **Normal Categories** uses a column per selection.
-3. Under **Include statuses**, choose the statuses to export. **Complete** is selected initially, and at least one status must remain selected.
+1. Select **Export** and choose **File format**. Ordinary survey exports start with CSV. You can also choose SPSS (.sav). A Record Collection lets one respondent submit multiple related records within one response, such as one entry per community space they visit. To include those records, choose **Complete Record Collection package (.zip)**. The ZIP includes tables with one row per record.
+
+   The format selector shows the ZIP option and explains what the package includes.
+
+   <img src="/images/review/survey-export-record-collection-format-en.png" alt="The Export Responses dialog shows Complete Record Collection package (.zip) selected, with an explanation of the linked files." width={440} />
+
+2. Choose **Multi-select data format**. **Binary Categorical** creates a 0/1 column for each option. **Normal Categories** uses one column per selection. For example, if a respondent chooses Library (code 1) and Park (code 3) for question Q1, the corresponding values can appear as `Q1_1 = 1` and `Q1_2 = 3`.
+3. Under **Include statuses**, choose which stages or outcomes to export. For example, **Complete** includes finished responses and **In Progress** includes responses that have started. **Complete** is selected initially. Keep at least one status selected.
 4. To add rehearsal records, select **Include test responses**. To add saved-draft Preview records, select **Include preview responses**. Both options start unchecked. Select either or both alongside the statuses you need.
+
+   These two options let you include Test and Preview responses separately.
+
+   <img src="/images/review/test-sessions-export-en-desktop.png" alt="The Export Responses dialog shows separate unchecked Include preview responses and Include test responses boxes." width={450} />
+
 5. Under **Campaign sample data**, optionally include imported fields or recipient email and name. Both options start unchecked. Identifiable campaign responses include a sample ID. Anonymous responses have no attached contact details or sample fields.
 6. Select **Download** and store the file according to your organization's data-handling rules.
-
-<img src="/images/review/test-sessions-export-en-desktop.png" alt={"The Export Responses dialog shows separate unchecked Include preview responses and Include test responses boxes."} width={450} />
 
 ### Export Test and Preview responses
 
@@ -27,7 +35,7 @@ Analysts with export access can download data from a survey's **Responses** tab.
 
 To export one Test record, open its row in **Responses**, select **Export this response**, and choose CSV or Excel (.xlsx). The individual Test export is unweighted. Use the bulk export to include Preview responses.
 
-A Record Collection package includes responses, records, field values, choices, schemas, and a manifest. Join the files using their IDs. Standalone CSV and SPSS cannot include the related records. If a download fails, review the error and retry. The export choices are made in the export dialog, so check the selected statuses and privacy options before every download.
+A Record Collection package includes responses, records, field values, choices, schemas, and a manifest. Join the files using their IDs. If a download fails, review the error and retry. The export choices are made in the export dialog, so check the selected statuses and privacy options before every download.
 
 ### Read volunteered-only labels
 

@@ -5,7 +5,9 @@ sidebarTitle: "Third-party suppliers"
 keywords: ["supplier", "panel", "CATI", "respondent ID", "return URL"]
 ---
 
-A supplier connection links a survey entry to the supplier’s return destinations for each response outcome. Use it when a supplier recruits respondents and needs outcome returns. Agree the entry ID parameter and return URLs with the supplier before setup. You need access to **Third-party panels** and the survey's **Distributions** page.
+A supplier connection links a survey entry to the supplier’s return destinations for each response outcome. An outcome return is a URL that tells the supplier how a response ended, such as complete or over quota. Use a connection when a supplier recruits respondents and needs those returns. Agree the entry ID parameter and return URLs with the supplier before setup. You need access to **Third-party panels** and the survey's **Distributions** page.
+
+Choose **Online** for self-completion or **CATI** for interviewer-led telephone interviewing.
 
 {/* Available with */}
 {/* Let Q-bit do it */}
@@ -24,14 +26,22 @@ The supplier's mode, destinations, and parameters are copied when a survey conne
 
 ## Connect the supplier to a survey
 
-<img src="/images/review/supplier-connection-basics-en-desktop.png" alt={"Add survey connection dialog with a synthetic CATI supplier, optional incoming respondent ID, entry link, activation control, and return-destination sections."} width={675} />
-
 1. Open the survey and select **Distributions**. Under **Supplier connections**, choose **Add connection**.
+
+   <img src="/images/review/supplier-connection-basics-en-desktop.png" alt={"Add survey connection dialog with a synthetic CATI supplier, optional incoming respondent ID, entry link, activation control, and return-destination sections."} width={675} />
+
+   *The connection dialog brings the entry link and return settings together.*
+
 2. Select the supplier and enter a **Connection name**. Confirm **Interview mode** and, if useful, enter a **Recruitment stream**.
 3. Enter the supplier's **Incoming respondent ID parameter**. The initial value is `rid`. This is the name of the parameter on the entry link, not the respondent's ID. The return parameter can have a different name: for example, receive the ID as `supplier_id` and return it as `rid` using **External respondent ID**.
 4. Under **Entry link**, choose **Create a dedicated link** or an available non-default direct link. Review the copied common parameters, four outcome URLs, and outcome-specific parameters for this survey, including any study-specific values.
 5. Choose **Activate this connection** when ready, then choose **Save connection**. The connection starts inactive; respondents can enter only when the connection and survey distribution are active.
-6. Use **Preview return destinations** to inspect synthetic resolved URLs. Use **Preview connection** to test the survey journey without sending a respondent to the supplier. Check complete, screened-out, cleaned-out, and over-quota paths as applicable.
+6. Use **Preview return destinations** to inspect example URLs with synthetic values inserted. This does not contact the supplier. Use **Preview connection** to test the survey journey without sending a respondent to the supplier. Check complete, screened-out, cleaned-out, and over-quota paths as applicable.
+
+   <img src="/images/review/supplier-return-destinations-preview-en.png" alt={"Preview return destinations displays fictional Complete and Over quota URLs with a synthetic respondent ID, and shows no configured URL for Screened out or Cleaned out."} width={760} />
+
+   *This example inserts a synthetic ID into the configured returns without contacting the supplier.*
+
 7. Copy the **Entry link** for the supplier once the published survey, connection, and returns have been checked.
 
 The supplier and entry link cannot be changed on an existing connection. After responses exist, the interview mode, recruitment stream, and incoming ID parameter are fixed to preserve attribution. A connection with responses must be deactivated instead of removed.

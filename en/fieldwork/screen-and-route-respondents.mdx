@@ -7,12 +7,10 @@ keywords: ["screening", "page action", "redirect", "outcome", "supplier return"]
 
 A page action routes a respondent after they submit a survey page. Survey programmers can use actions to jump to another page or end a response with a specified outcome. Test each path with synthetic answers before publishing.
 
+A terminal outcome ends the response and records how it ended. For example, **Screened out** can identify someone who does not meet the survey's eligibility criteria. **Cleaned out** can identify a response that meets a quality-related condition, such as inconsistent answers. Configure the condition that leads to the outcome you need.
+
 {/* Available with */}
 {/* Let Q-bit do it */}
-
-<img src="/images/review/survey-routing-action-en-desktop.png" alt={"Screened out Page Action showing its message destination and condition on the fictional early-finish choice."} width={760} />
-
-<img src="/images/review/survey-routing-result-en-phone.png" alt={"A synthetic early-finish survey path displays its terminal message on a phone."} width={390} />
 
 1. Open the survey builder and find the page after which the action should run. Under **Page actions**, choose **Add page action**.
 2. Choose an **Action type**. **Jump to page** continues the survey at a selected page. **Complete**, **Screened out**, **Cleaned out**, and **Over quota** end the response with that outcome.
@@ -21,8 +19,23 @@ A page action routes a respondent after they submit a survey page. Survey progra
    - **Originating supplier** uses the return destination for the respondent's own supplier connection and outcome.
    - A named active connection uses that connection's return for the outcome. Use a connection condition so the action applies to respondents from that connection.
    - **Show a message** displays the message you enter. **Custom URL** redirects to the URL you enter.
+
+   **Action in Builder**
+
+   This example selects **Screened out** and **Show a message** for an early-finish practice answer.
+
+   <img src="/images/review/survey-routing-action-en-desktop.png" alt={"Screened out page action with Show a message selected and a condition for the early-finish practice answer."} width={760} />
+
 4. Set the conditions in the logic editor and choose **Save action**. Add and review any other actions needed for the page.
-5. At the end of the builder, configure **End Page** for respondents who reach the final page without a matching action. Save, test the complete routes, and publish the survey version when ready.
+5. At the end of the builder, configure **End Page** for respondents who reach the final page without a matching action. Save and test the complete routes.
+
+   **Respondent result**
+
+   In the practice path, the respondent sees the configured early-finish message.
+
+   <img src="/images/review/survey-routing-result-en-phone.png" alt={"Phone showing the early-finish practice message configured in the page action."} width={390} />
+
+6. Publish the survey version when ready.
 
 Actions are evaluated in their listed order, and the first matching action runs. If none matches, the survey continues to the next visible page. Test overlapping conditions as well as a case where no action matches.
 
