@@ -10,13 +10,17 @@ Quality rules identify response indicators that a reviewer may need to investiga
 {/* Available with */}
 {/* Let Q-bit do it */}
 
-Organisation staff responsible for data quality can configure these rules. In the main navigation, choose **QA & Cleaning** under **Data & tools** to open **QA Rules**. Rule settings are organisation-wide, so coordinate changes with the people who review flags.
+Organization staff responsible for data quality can configure these rules. In the main navigation, choose **QA & Cleaning** under **Data & tools** to open **QA Rules**. Rule settings are organization-wide, so coordinate changes with the people who review flags.
 
-1. Review each rule and whether it is enabled. Available rule families cover switching away from the survey, clipboard and paste activity, heavy paste, returning and pasting, a fast long answer, and limited editing.
-2. Set the severity and any threshold offered for each enabled rule. Choose thresholds suited to the survey and investigate possible benign explanations for a flag.
+1. Under **Rule toggles**, review each rule and whether it is enabled. Available rule families cover switching away from the survey, clipboard and paste activity, heavy paste, returning and pasting, a fast long answer, and limited editing.
+2. Set the severity for each enabled rule, and adjust its values under **Thresholds**. Choose thresholds suited to the survey and investigate possible benign explanations for a flag.
+   <img src="/images/review/next-report-qa-severity-en.png" alt={"Rule toggles for clipboard, focus, and writing activity show Enabled and Severity columns."} width={740} />
+
+   *Review which rules are enabled and how the rules are classified.*
+
 3. Choose **Save changes** to retain changes, or **Discard changes** to abandon unsaved changes.
 4. Open a survey's [QA Flags](./review-quality-flags), run QA, and inspect flagged responses with their context.
 
-The **Thresholds** include minimum text length, paste ratio and character counts, blur duration and counts, fast response time, and maximum typed characters, input events, or deletes for low editing. Times are in milliseconds. **Heavy paste ratio** accepts values from 0 to 1. Review the current saved values before changing them.
+The **Thresholds** include minimum text length, paste ratio and character counts, blur duration and counts, fast response time, and maximum typed characters, input events, or deletes for low editing. Blur means the survey has lost focus, for example when a respondent switches to another tab. Blur duration is the time away, and blur counts measure those events. Times are in milliseconds. **Heavy paste ratio** is the pasted share of the answer and accepts values from 0 to 1. For example, 0.85 represents 85% of the answer, alongside the configured minimum character requirement. Review the current saved values before changing them.
 
-For example, a rule for a fast long answer can identify a response for review when its configured condition is met. It does not determine why the response was entered quickly. Rule settings govern evaluation; a reviewer still makes the decision about a flagged response.
+For example, a rule for a fast long answer can identify a response for review when its configured condition is met. It does not determine why the response was entered quickly. Rule settings govern evaluation. A reviewer still makes the decision about a flagged response.

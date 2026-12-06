@@ -5,21 +5,27 @@ sidebarTitle: "Weighting schemes"
 keywords: ["weights", "weighting", "target", "calibration", "report"]
 ---
 
-A weighting scheme defines target cells used to adjust results when it is applied to a report.
+A weighting scheme defines target cells used to adjust results when it is applied to a report. A target cell defines a group of respondents and its desired percentage of the weighted population.
 
 {/* Available with */}
 {/* Let Q-bit do it */}
 
 ## When to use it
 
-Use a weighting scheme when reported results need to reflect agreed population targets. For example, if a study's completed respondents do not match its regional targets, define regional cells before reviewing weighted results. Agree on the targets and eligible responses with the research team first. Weighting changes how results are calculated; it does not change the responses collected.
+Use a weighting scheme when reported results need to reflect agreed population targets. For example, if a study's completed respondents do not match its regional targets, define regional cells before reviewing weighted results. Agree on the targets and eligible responses with the research team first. Weighting changes how results are calculated. It does not change the responses collected.
 
 Open the survey's **Weightings** area to define and manage schemes.
 
 <img src="/images/review/survey-weighting-status-en-desktop.png" alt={"Weighting status with one scheme defined, no active scheme selected, and controls to generate an even or blank scheme from a source question."} width={760} />
 
+*Start a scheme from a source question or create a blank scheme.*
+
 1. Select an eligible **Source question** and choose **Generate even** to create equal target cells, or **Generate blank** to start with that question's answers and set the targets yourself. Use **Blank scheme** to build the cells manually. Give the scheme a meaningful **Scheme label**.
-2. For a Standard Report, add top-level cells with **Mode** set to **Target**. Give each cell a **Cell label**, a **Target %**, and membership conditions. Check that the target percentages total 100% and review whether responses could match several cells or none.
+2. For a Standard Report, add top-level cells with **Mode** set to **Target**. Give each cell a **Cell label**, a **Target %**, and membership conditions. For example, define an Atlantic region cell with a 40% target and a condition that matches respondents from Atlantic Canada. Set the other regional targets so the cells total 100%. Review whether responses could match several cells or none.
+
+   <img src="/images/review/reports-filter-weight-weights-en-desktop.png" alt="A weighting scheme editor shows a 50% target cell and its question and answer membership condition." width={760} />
+
+   *Define a target and a condition for the cell.*
 3. Save the scheme. **Activate** and **Deactivate** change the survey's activation status for that scheme. Standard Reports list saved schemes regardless of that status.
 4. Open a standard report and select the scheme under **Weighting scheme**, then **Apply changes** and inspect the weighted results and bases.
 

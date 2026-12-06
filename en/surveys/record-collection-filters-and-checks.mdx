@@ -16,19 +16,23 @@ Use a filter when one field determines the choices for a later field in the same
 
 ## Filter a choice field
 
-<img src="/images/review/survey-records-mapping-en-desktop.png" alt={"Record choice mapping with two custom answer lists and a fallback for an unmatched source answer."} width={760} />
+<img src="/images/review/survey-records-mapping-en-desktop.png" alt={"Two choice mappings and the fallback for an unmatched answer."} width={760} />
+
+*Map choices from the controlling field and set a fallback.*
 
 1. Place the controlling **Single select** field before the dependent choice field.
 2. In the dependent field, choose the controller under **Filter choices using**.
-3. For each source choice, select **Use custom list** and choose which dependent choices should be available, or leave it on the fallback. Review the preview and selection limits.
+3. For each source choice, select **Use custom list** and choose which dependent choices should be available, or leave it on the fallback. The fallback determines what happens when an answered source choice has no mapping. Review the preview and selection limits.
 4. Under **When no mapping matches**, choose **Show no choices** or **Show all choices** for an answered source with no specific mapping. An unanswered source shows no choices.
 5. Save and test every source choice, including an unanswered and an unmapped case.
 
-For example, a province field can control a later list of available locations. Before publication, if a source field or choice is removed, update the filter before proceeding. If a mapping refers to removed choices, select **Reset mappings** and set the lists again. Changing the source also resets the mappings. After publication, retain existing field and choice identities; use a new collection for an incompatible redesign. Keep the controlling field before its dependent field, and make sure every required dependent field has enough available choices.
+For example, a province field can control a later list of available locations. Before publication, if a source field or choice is removed, update the filter before proceeding. If a mapping refers to removed choices, select **Reset mappings** and set the lists again. Changing the source also resets the mappings. After publication, retain existing field and choice identities. Use a new collection for an incompatible redesign. Keep the controlling field before its dependent field, and make sure every required dependent field has enough available choices.
 
 ## Check values within a record
 
-<img src="/images/review/survey-records-check-en-desktop.png" alt={"Record check requiring visits in the past month to be at most 20, with a custom failure message."} width={760} />
+<img src="/images/review/survey-records-check-en-desktop.png" alt={"A separate record check limits monthly visits to 20."} width={760} />
+
+*A separate single-field check limits visits to 20. The steps below use two fields.*
 
 For a total that must equal 100 in each record, first add two required **Numeric** fields, such as Company contribution and Employee contribution. Then configure the check.
 
