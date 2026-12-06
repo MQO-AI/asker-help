@@ -5,7 +5,9 @@ sidebarTitle: "Séances de test"
 keywords: ["test", "distribution", "aperçu", "quota", "entrevue"]
 ---
 
-Une séance de test permet de vérifier la version publiée du sondage et les paramètres d’une distribution. Elle est distincte de **Preview**, qui vérifie le brouillon enregistré, et du lien ordinaire, qui recueille des réponses réelles.
+Une séance de test permet de vérifier la version publiée du sondage et les paramètres d’une distribution. Les réponses de test ne s’ajoutent pas aux totaux de collecte réelle et ne remplissent pas les quotas. Si la capacité réelle est déjà atteinte, un test peut toutefois mener à une sortie pour quota rempli.
+
+**Preview** vérifie plutôt le brouillon enregistré. Le lien ordinaire recueille des réponses réelles qui peuvent remplir les quotas.
 
 ## Ouvrir une séance de test
 
@@ -14,9 +16,11 @@ Une séance de test permet de vérifier la version publiée du sondage et les pa
 3. Choisissez **Test session** pour ouvrir le test ou **Copy test link** pour transmettre le lien à une personne chargée du test. Pour la collecte réelle par lien direct, utilisez plutôt **Copy respondent link**.
 4. Parcourez le sondage. En mode intervieweur, la bannière indique **ENTREVUE TEST**. Dans **Responses**, vérifiez que la ligne porte l’étiquette **Test**.
 
+**Choisir une séance de test**
+
 <img src="/images/review/test-session-distributions-en-ca.png" alt={"Distributions montre un sondage Live avec un lien direct ouvert et les commandes Preview, Test session et Copy test link."} width={760} />
 
-Les réponses de test ne s’ajoutent pas aux totaux de collecte réelle et ne remplissent pas les quotas. Elles peuvent toutefois atteindre une sortie pour quota rempli si la capacité réelle est déjà atteinte. Un test ne marque pas un contact de campagne comme ayant terminé et ne transmet pas de retour au fournisseur de panel. Si le sondage prévoit une redirection externe de fin, le test affiche le message de fin. Vérifiez la destination externe séparément.
+Un test ne marque pas un contact de campagne comme ayant terminé et ne transmet pas de retour au fournisseur de panel. Si le sondage prévoit une redirection externe de fin, le test affiche le message de fin. Vérifiez la destination externe séparément.
 
 La séance utilise la version publiée, le cheminement et les paramètres de la distribution. Une modification non publiée peut donc apparaître dans **Preview** avant d’apparaître dans le test. Pour les liens et l’activation de la collecte, consultez [Choose and activate survey distribution](/en/fieldwork/activate-distribution) (en anglais).
 

@@ -18,12 +18,18 @@ Use Interviewer Mode when an interviewer reads questions and records someone's a
 
 1. Open **Survey settings → General**. Under **Interviewer settings**, add **Survey Notes** for instructions that apply throughout the interview. The interviewer can expand them from any page.
 2. Use **Respondent ID source** to choose the ID to display. Use Asker's **Respondent #**, or choose a question whose answer should appear as the ID. For an ID from a call list, add a short text question near the start. For example, when the interviewer enters **001234** in **Case ID**, the ID in the right pane keeps its leading zeros. The ID stays blank until the interviewer enters an answer.
+
+   **Survey notes and respondent ID settings**
+
+   <img src="/images/review/interviewer-mode-id-and-notes-en-desktop.png" alt={"Interviewer settings show Survey Notes and Case ID as the Respondent ID source."} width={760} />
+
 3. [Add interviewer notes for a page](#add-interviewer-notes-for-a-page) if the interviewer needs instructions there. For a choice the interviewer should only record if the respondent volunteers it, select **VOL** (Volunteered Only) on that option. The interviewer can see the choice when its display rules allow it. The self-completion view omits it.
+
+   **Mark a choice as volunteered only**
+
+   <img src="/images/review/interviewer-mode-vol-en-desktop.png" alt={"The Response options editor shows a VOL checkbox and the Volunteered Only explanation."} width={720} />
+
 4. Select **Apply settings** after changing survey settings and **Save** after changing page settings, then save the draft. In [Preview](../surveys/preview-and-test), switch between **Interviewer** and **Self-completion** on the same page. Verify the instructions, the displayed ID, and the choices each audience sees. Publish the version when both paths are ready.
-
-<img src="/images/review/interviewer-mode-id-and-notes-en-desktop.png" alt={"Interviewer settings show Survey Notes and Case ID as the Respondent ID source."} width={760} />
-
-<img src="/images/review/interviewer-mode-vol-en-desktop.png" alt={"The Response options editor shows a VOL checkbox and the Volunteered Only explanation."} width={720} />
 
 ### Add interviewer notes for a page
 
@@ -77,7 +83,7 @@ If you [link the question to a tracking set](../surveys/tracking-sets-in-questio
 
 ## Enable Interviewer Mode for a link
 
-1. Open **Distributions** and select the link the interviewers will use. Find **Interviewer Mode** and check the setting for the link. It defaults to on for a CATI link and off for other links.
+1. Open **Distributions** and select the link the interviewers will use. Find **Interviewer Mode** and check the setting for the link. It defaults to on for a CATI (computer-assisted telephone interviewing) link and off for other links.
 2. Keep the default or change it for that link. For a linked supplier, check the effective setting in the supplier connection. Changing the setting affects new interviews. A resumed interview keeps the mode it started in.
 3. [Open the distribution](./activate-distribution) and share the interviewer link with the people conducting calls. Use a separate ordinary link for self-completion.
 
@@ -87,7 +93,7 @@ See [Create and manage direct links](./manage-direct-links) or [Connect a third-
 
 ### Check the session label
 
-Before entering answers, check the label at the top of the interviewer panel.
+Before entering answers, check the label at the top of the interviewer panel. A live interview records fieldwork responses that can fill quotas. Test and preview sessions are for practice, and Test responses do not fill quotas.
 
 - **LIVE INTERVIEW** appears when you use a live respondent link in Interviewer Mode. Use this for actual fieldwork.
 - A red **TEST INTERVIEW** banner appears when you open a [distribution Test session](./activate-distribution#test-a-published-distribution) in Interviewer Mode. Use this to practise with the published survey.

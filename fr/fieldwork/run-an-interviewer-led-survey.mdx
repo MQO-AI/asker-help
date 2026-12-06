@@ -11,21 +11,26 @@ Le mode intervieweur permet de lire les questions à une personne et de consigne
 
 1. Dans **Survey settings → General**, utilisez **Survey Notes** sous **Interviewer settings** pour ajouter des consignes valables pendant toute l’entrevue.
 2. Sous **Respondent ID source**, choisissez **Respondent #** ou une question dont la réponse servira d’identifiant. Pour un identifiant de liste d’appels, ajoutez une question à réponse courte au début. L’identifiant s’affiche après sa saisie et conserve les zéros initiaux.
-3. Pour ajouter des consignes propres à une page, ouvrez-la dans **Survey Builder**, choisissez **Edit page**, puis **Page settings → Page instructions**. Cochez **Interviewer Notes**, saisissez les consignes, puis choisissez **Save** et **Save Draft**.
-4. Dans une question à choix, cochez **VOL** pour chaque réponse à consigner seulement si la personne la mentionne spontanément. Dans un ensemble de suivi, la sélection d’un choix et son réglage **VOL** sont distincts. **Select all** et **Select none** modifient la sélection sans effacer les réglages VOL.
+3. Pour ajouter des consignes propres à une page, ouvrez-la dans **Survey Builder**, choisissez **Edit page**, puis **Page settings → Page instructions**. Cochez **Interviewer Notes**, saisissez les consignes, puis choisissez **Save** et **Save Draft**. Une nouvelle page commence avec **Interviewer Notes** décoché. Une page qui contient déjà des notes s’ouvre avec la case cochée. Pour masquer temporairement les notes, décochez la case et enregistrez. Le texte est conservé pour une réactivation ultérieure. Les personnes qui répondent seules ne voient pas ces notes.
+
+   **Consignes d’entrevue pour une page**
+
+   <img src="/images/review/test-sessions-page-notes-on-fr-desktop.png" alt={"Dans Page instructions, Interviewer Notes est coché et les consignes rédigées en français sont visibles."} width={760} />
+
+4. Dans une question à choix, cochez **VOL** pour chaque réponse à consigner seulement si la personne la mentionne spontanément. Un ensemble de suivi est une liste de choix réutilisable. Dans cet ensemble, la sélection d’un choix et son réglage **VOL** sont distincts. **Select all** et **Select none** modifient la sélection sans effacer les réglages VOL.
 5. Choisissez **Apply settings** pour enregistrer les paramètres du sondage, puis enregistrez le brouillon. Dans **Preview**, vérifiez les vues **Interviewer** et **Self-completion**, les consignes, l’identifiant et les choix. Publiez la version lorsqu’elle est prête.
-
-Une nouvelle page commence avec **Interviewer Notes** décoché. Une page qui contient déjà des notes s’ouvre avec la case cochée. Pour masquer temporairement les notes, décochez la case et enregistrez. Le texte est conservé pour une réactivation ultérieure. Les personnes qui répondent seules ne voient pas ces notes.
-
-<img src="/images/review/test-sessions-page-notes-on-fr-desktop.png" alt={"Dans Page instructions, Interviewer Notes est coché et les consignes rédigées en français sont visibles."} width={760} />
 
 ## Activer le mode intervieweur sur un lien
 
-Dans **Distributions**, ouvrez le lien destiné aux intervieweurs et vérifiez **Interviewer Mode**. Ce réglage est activé par défaut pour un lien CATI et désactivé pour les autres liens. Vous pouvez le modifier pour le lien. Pour un fournisseur lié, vérifiez aussi le réglage effectif dans sa connexion.
+Dans **Distributions**, ouvrez le lien destiné aux intervieweurs et vérifiez **Interviewer Mode**. Ce réglage est activé par défaut pour un lien CATI (entrevue téléphonique assistée par ordinateur) et désactivé pour les autres liens. Vous pouvez le modifier pour le lien. Pour un fournisseur lié, vérifiez aussi le réglage effectif dans sa connexion.
+
+**Réglage du mode intervieweur sur un lien CATI**
+
+<img src="/images/review/interviewer-mode-link-default-en-desktop.png" alt={"Le mode Interviewer Mode est coché par défaut pour un lien CATI."} width={720} />
 
 La modification s’applique aux nouvelles entrevues. Une entrevue reprise conserve son mode initial. Ouvrez la distribution et transmettez le lien aux intervieweurs. Utilisez un lien ordinaire distinct pour les réponses autoadministrées. Consultez [Create and manage direct respondent links](/en/fieldwork/manage-direct-links) (en anglais).
 
-Avant de saisir des réponses, vérifiez le titre du panneau :
+Avant de saisir des réponses, vérifiez le titre du panneau. Une entrevue réelle enregistre des réponses de collecte qui peuvent remplir des quotas. Les séances de test et d’aperçu servent à pratiquer. Les réponses de test ne remplissent pas les quotas.
 
 - **ENTREVUE RÉELLE** indique une entrevue de collecte réelle.
 - **ENTREVUE TEST** indique une [séance de test](./test-a-published-distribution) utilisant la version publiée.
@@ -37,11 +42,17 @@ Avant de saisir des réponses, vérifiez le titre du panneau :
 
 L’étiquette **VOL** apparaît avant la sélection, à côté d’un choix réservé aux réponses spontanées. Ne lisez pas ce choix à voix haute. Sélectionnez-le si la personne le mentionne d’elle-même. La vue autoadministrée omet ce choix.
 
-Quand une option VOL est présentée sur la page, les notes de l’intervieweur affichent une fois le rappel suivant, même si aucune autre note n’a été rédigée :
+Quand une option VOL est présentée sur la page, les notes de l’intervieweur affichent une fois le rappel suivant, même si aucune autre note n’a été rédigée.
 
 > [VOL] = Sélectionnez ce choix seulement si la personne le mentionne spontanément. Ne lisez pas ce choix à voix haute.
 
+**Vue de l’intervieweur**
+
 <img src="/images/review/vol-fr-desktop-notes.png" alt={"Le choix Un autre espace communautaire porte l’étiquette VOL avant toute sélection. Les notes expliquent quand le choisir."} width={760} />
+
+En réponse autoadministrée, la personne voit les choix ordinaires sans l’option réservée à l’entrevue.
+
+**Vue autoadministrée**
 
 <img src="/images/review/vol-fr-desktop-ordinary.png" alt={"La personne qui répond seule voit les choix ordinaires, sans le choix réservé à l’entrevue."} width={760} />
 

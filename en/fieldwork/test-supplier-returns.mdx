@@ -7,6 +7,8 @@ keywords: ["supplier preview", "return URL", "outcome", "respondent ID", "screen
 
 Supplier return testing checks a survey connection’s entry and outcome destinations before fieldwork begins. If you have access to **Third-party panels** and the survey’s **Distributions** page, use synthetic data to review the paths. First [connect the supplier](./connect-a-third-party-supplier) and agree the required URLs, incoming ID parameter, and return values with the supplier.
 
+An outcome return is the URL that tells the supplier how a response ended. A resolved example shows a return URL with synthetic values inserted. Reviewing that example does not contact the supplier.
+
 {/* Available with */}
 {/* Let Q-bit do it */}
 
@@ -14,10 +16,19 @@ Supplier return testing checks a survey connection’s entry and outcome destina
 
 1. Open the survey's **Distributions** page and find the connection under **Supplier connections**.
 2. Choose **Edit**. Confirm the supplier, connection name, interview mode, recruitment stream, and **Incoming respondent ID parameter**. Use a dedicated link or an available non-default direct link when creating the connection.
+
+   <img src="/images/review/supplier-connection-basics-en-desktop.png" alt={"Add survey connection dialog with a synthetic CATI supplier, incoming respondent ID parameter, entry link, and return destination settings."} width={675} />
+
+   *The Add survey connection dialog shows the entry and return settings. Check the saved connection's settings in Edit.*
+
 3. Check **Output parameters for every return URL**, then expand each required outcome under **Return destinations**: **Complete**, **Screened out**, **Cleaned out**, and **Over quota**. Check each URL and its outcome-specific parameters for this survey.
 4. For each parameter, check its name and whether its value is **External respondent ID** or a **Fixed value**. The incoming ID parameter names the field on the entry link. The return parameter name can differ, but its external ID value comes from that incoming field.
 5. Choose **Save connection** after changes. If saving fails, review the reported error, correct the settings, and try again.
 6. Choose **Preview return destinations**. Review the saved connection's resolved examples for all required outcomes, including common parameters and outcome-specific overrides. They use a synthetic respondent ID and do not contact the supplier. A missing destination is shown as **No supplier return URL configured**. The editor also shows an **Example with synthetic ID** for each valid destination while you make changes.
+
+   <img src="/images/review/supplier-return-destinations-preview-en.png" alt={"Preview return destinations shows fictional Complete and Over quota URLs with a synthetic respondent ID. Screened out and Cleaned out have no configured URL."} width={760} />
+
+   *The preview inserts a fictional ID into the configured returns without sending a supplier request.*
 
 Common parameters apply to every configured destination. An outcome-specific parameter replaces a common parameter with the same name for that outcome, regardless of case. For example, an outcome-specific fixed `RID` replaces a common external-ID `rid` on that return. The other outcomes still use the common mapping unless they override it too.
 
@@ -31,6 +42,8 @@ If the supplier sends no respondent ID, leave the incoming parameter blank. Remo
 4. Before distributing the entry link, make sure the survey version is published, the connection is active, and the survey's **Survey status** is **Live**.
 
 After publishing, an eligible active panel connection in **Distributions** offers **Test session** and **Copy test link** to rehearse the published survey. The Test session checks routing without opening an external return URL. Keep using **Preview return destinations** to inspect the resolved supplier URLs. See [Test a published distribution](./activate-distribution#test-a-published-distribution).
+
+If the supplier requires an end-to-end test that reaches its system, arrange it with the supplier before using a live entry link. An actual return can contact the supplier, unlike either preview or a Test session.
 
 An action can use **Originating supplier** to return a respondent through their entry connection. A named connection is intended for respondents from that connection. If an outcome has no configured supplier return URL, the respondent sees a default exit message. For custom redirects and conditions, see [Screen and route survey respondents](./screen-and-route-respondents).
 

@@ -16,16 +16,20 @@ Publish the survey, make its distribution **Live**, and check that the campaign 
 
 ## Choose recipients, review, and send
 
-1. In your campaign, open **Send** and select **Choose recipients for SMS**. This shortcut opens **Sample / recipients** for the same campaign. The message about adding an invitation on the **Emails** tab applies to email.
+1. Open your campaign and select **Sample / recipients**.
+2. Select the intended recipients and open **SMS invitations and reminders**.
 
-   <img src="/images/review/campaign-sms-send-shortcut-desktop.png" alt={"The campaign Send tab shows the Choose recipients for SMS button."} width={568} />
+   <img src="/images/review/campaign-sample-controls-en.png" alt={"The Sample / recipients tab shows SMS invitations and reminders below the recipient and reminder controls."} width={760} />
 
-2. Select the intended recipients and open **Survey texts**.
+   On **Sample / recipients**, use **SMS invitations and reminders** after selecting the intended recipients.
 
-   <img src="/images/review/campaign-sms-recipient-toolbar-desktop.png" alt={"The Sample / recipients tab shows Survey texts beside the reminder and sample controls."} width={760} />
+3. Choose **Invitation**, the message language, and a **Sending number**. Enter your **Message**. Include `{{survey_link}}` exactly once. This placeholder is replaced with the recipient's survey link. Separate it from other text with spaces or a line break, and keep punctuation away from it.
+4. Select **Review texts**. This opens a review before any texts are queued. Check the sender, survey link, opt-out instruction, and eligible recipient count. Eligible recipients meet the requirements to receive the text. Check the reasons for any exclusions, such as missing permission, an opted-out number, or a language mismatch.
 
-3. Choose **Invitation**, the message language, and a **Sending number**. Enter your **Message**. Include `{{survey_link}}` exactly once, with spaces or a line break separating it from other text. Keep punctuation away from the placeholder.
-4. Select **Review texts**. Review the messages and check the sender, survey link, opt-out instruction, and eligible recipient count. Check the reasons for any exclusions, such as missing permission, an opted-out number, or a language mismatch.
-5. Select the send button with the eligible count, such as **Send 1 text**, to queue the messages. Check **Recent SMS delivery status** to follow delivery.
+   The review shows the text each eligible recipient will receive and explains any exclusions.
 
-For a follow-up text, choose **Reminder** in **Survey texts**. Reminders require individual survey links. See [Schedule and send a campaign](./schedule-and-send-a-campaign) for email.
+   <img src="/images/review/campaign-sms-review-en.png" alt={"SMS review shows one eligible and one excluded recipient, the sender, a sample survey link, and the opt-out instruction."} width={760} />
+
+5. When ready to queue the real messages, select the send button with the eligible count, such as **Send 1 text**. Check **Recent SMS delivery status** to follow delivery.
+
+For a follow-up text, choose **Reminder** in **SMS invitations and reminders**. Reminders require individual survey links. See [Schedule and send a campaign](./schedule-and-send-a-campaign) for email.
