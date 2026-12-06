@@ -52,9 +52,14 @@ Automatic widths fit labels. Set **Row label width** or **Default answer column 
 
 Save the question and draft. Check both the wide grid and the compact phone layout, including required-answer feedback.
 
-<img src="/images/review/survey-grid-runtime-pair-en-desktop.png" alt={"The same grid asks about three parts of a recent visit. Desktop shows three rows together and phone shows one row at a time. Desktop view."} width={760} />
-
-<img src="/images/review/survey-grid-runtime-pair-en-phone.png" alt={"The same grid asks about three parts of a recent visit. Desktop shows three rows together and phone shows one row at a time. Phone view."} width={390} />
+<Tabs sync={false}>
+  <Tab title="Desktop" id="survey-grid-runtime-pair-en-desktop">
+    <img src="/images/review/survey-grid-runtime-pair-en-desktop.png" alt={"The same grid asks about three parts of a recent visit. Desktop shows three rows together and phone shows one row at a time. Desktop view."} width={760} />
+  </Tab>
+  <Tab title="Mobile" id="survey-grid-runtime-pair-en-phone">
+    <img src="/images/review/survey-grid-runtime-pair-en-phone.png" alt={"The same grid asks about three parts of a recent visit. Desktop shows three rows together and phone shows one row at a time. Phone view."} width={390} />
+  </Tab>
+</Tabs>
 
 ## Colour an ordered scale
 
@@ -75,8 +80,13 @@ Asker treats one final text-only label as a separate choice after the numbered s
 
 If the colours are missing, check for skipped or reordered numbers, a missing endpoint description, too many described choices, or column randomization. The labels and numbers still tell respondents what the choices mean.
 
-<img src="/images/review/grid-ordered-colour-preview-en-desktop.png" alt={"Desktop Preview for a neighbourhood survey. Answer columns 0 through 10 have a red, amber, and green underline. Don’t know / no opinion sits in a separate final column."} width={760} />
-
-<img src="/images/review/grid-ordered-colour-preview-en-phone.png" alt={"Phone Preview of the same grid row. Answers 0 through 10 appear in a vertical list with coloured accents. Don’t know / no opinion has a plain outline."} width={360} />
+<Tabs sync={false}>
+  <Tab title="Desktop" id="grid-ordered-colour-preview-en-desktop">
+    <img src="/images/review/grid-ordered-colour-preview-en-desktop.png" alt={"Desktop Preview for a neighbourhood survey. Answer columns 0 through 10 have a red, amber, and green underline. Don’t know / no opinion sits in a separate final column."} width={760} />
+  </Tab>
+  <Tab title="Mobile" id="grid-ordered-colour-preview-en-phone">
+    <img src="/images/review/grid-ordered-colour-preview-en-phone.png" alt={"Phone Preview of the same grid row. Answers 0 through 10 appear in a vertical list with coloured accents. Don’t know / no opinion has a plain outline."} width={360} />
+  </Tab>
+</Tabs>
 
 Before using the [Top-box by row chart](../reports-analysis/standard-report-chart-types), check what it counts. The chart uses the last configured answer column or answer group. If you put **Don’t know / no opinion** last, the chart can count that response as the top box.

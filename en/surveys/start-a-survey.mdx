@@ -12,7 +12,7 @@ A survey collects answers to questions you prepare and share with respondents.
 
 ## When to use it
 
-Follow this example to create a first survey with one question, test it, and open a direct link. You need access to Asker and your organisation, and to the project if you use one. For practice, use a synthetic survey and fictional answers.
+Follow this example to create a first survey with one question, test it, and open a direct link. You need access to Asker and your organization, and to the project if you use one. For practice, use a synthetic survey and fictional answers.
 
 ## Create the survey
 
@@ -36,9 +36,16 @@ The survey is a draft. Creating it does not publish the survey or send invitatio
 
    <img src="/images/review/first-survey-add-item.png" alt={"The new survey page highlights the Add item to page button."} width={760} />
 
-   <img src="/images/review/survey-builder-grouped-picker-phone.png" alt={"On a phone, the Standard Questions group includes Single Select in a single column."} width={315} />
-
 3. Under **Standard Questions**, select **Single Select**. The question editor opens.
+
+   <Tabs sync={false}>
+     <Tab title="Desktop" id="survey-builder-grouped-picker-desktop">
+       <img src="/images/review/survey-builder-grouped-picker-desktop.png" alt={"The grouped picker shows Question Bank and AI Follow-Up above Media & Text and Standard Questions."} width={760} />
+     </Tab>
+     <Tab title="Mobile" id="survey-builder-grouped-picker-phone">
+       <img src="/images/review/survey-builder-grouped-picker-phone.png" alt={"On a phone, the Standard Questions group includes Single Select in a single column."} width={315} />
+     </Tab>
+   </Tabs>
 4. In **Question text**, enter `Which community space do you visit most often?`
 
    <img src="/images/review/first-survey-question-text.png" alt={"The Single select editor contains the practice question about community spaces."} width={760} />
@@ -64,9 +71,14 @@ For the practice survey, open **Survey settings → Appearance**, clear **Show q
 1. Select **Preview** in the builder. On a narrow screen, find it under **Tools**.
 2. Answer the question with a fictional answer and continue through the survey.
 
-   <img src="/images/review/first-survey-preview-desktop.png" alt={"Desktop draft preview displays three choices with question keys hidden."} width={760} />
-
-   <img src="/images/review/first-survey-preview-phone.png" alt={"The same draft preview on a phone shows the three choices with question keys hidden."} width={360} />
+   <Tabs sync={false}>
+     <Tab title="Desktop" id="first-survey-preview-desktop">
+       <img src="/images/review/first-survey-preview-desktop.png" alt={"Desktop draft preview displays three choices with question keys hidden."} width={760} />
+     </Tab>
+     <Tab title="Mobile" id="first-survey-preview-phone">
+       <img src="/images/review/first-survey-preview-phone.png" alt={"The same draft preview on a phone shows the three choices with question keys hidden."} width={360} />
+     </Tab>
+   </Tabs>
 
 3. Return to the builder, correct any problems, and save the draft. Preview again after changes.
 4. Select **Publish Version**. On a narrow screen, the control reads **Publish**.
@@ -102,12 +114,15 @@ If the link is closed or unavailable, check the survey's **Live** status, the in
 
 1. Return to the survey and open **Responses**.
 2. If you do not see the response, select **Clear filters** when it is available and check the date and status filters.
-3. Select the response row to open **Response details**.
-4. Check the **Complete** status, **Direct link** source, and recorded answer. A response from a Test session has a **Test** badge. A saved-draft preview has a **Preview** badge. The examples below show the live response details.
+3. Find the **Complete** response. A Test session response has a **Test** badge. A saved-draft preview has a **Preview** badge.
 
    <img src="/images/review/first-survey-response-row.png" alt={"The synthetic response row shows its Complete status."} width={720} />
 
+4. Select the response row to open **Response details**. For a live response from this walkthrough, confirm that the source is **Direct link**.
+
    <img src="/images/review/first-survey-response-source.png" alt={"Response details shows Direct link as the source and survey version 1."} width={720} />
+
+5. Check that the recorded answer matches the choice you made.
 
    <img src="/images/review/first-survey-response-answer.png" alt={"Response details records Library for the community space question."} width={760} />
 

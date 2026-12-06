@@ -1,0 +1,11 @@
+/* The Help Centre stores article screenshots under images/review. */
+.mdx-content img:is([data-path^="images/review/"], [src^="/images/review/"]) {
+  display: block;
+  box-sizing: border-box;
+  max-inline-size: 100%;
+  height: auto;
+  margin-block: 1.125rem;
+  margin-inline: auto;
+  border: 1px solid color-mix(in srgb, currentColor 26%, transparent);
+  border-radius: 0.5rem;
+}
