@@ -12,6 +12,10 @@ The **Quotas** table shows progress against each current survey target and how t
 
 ## Read the table
 
+<img src="/images/review/next-survey-quota-counts-en.png" alt={"The Quotas table separates In progress, Completed, Other exits, and Achievement for two Community Spaces quota rows."} width={760} />
+
+*Review each count alongside its target and achievement percentage.*
+
 - **Who matches** summarises the quota's conditions. Open the row to inspect the full rule and any response-counting override.
 - **When full** shows whether the row uses the survey default or its own enforcement setting.
 - **Target** is the count or percentage selected for the row. For a percentage target, the table also shows the effective response count.
@@ -22,11 +26,13 @@ For example, if a row counts completed respondents only, check the **Completed**
 
 The status can be **Accepting**, **Places held**, **Target reached**, or **Counting only**. Places can be held by in-progress respondents. **Counting only** identifies a tracking quota that continues collecting after its target. The survey-wide **In-progress hold timeout (minutes)** controls how long an inactive respondent keeps a place when the setting to let in-progress respondents finish is used.
 
-For quotas used in an [assignment group](../surveys/set-up-quota-assignment-groups), matching an eligibility rule does not by itself give that quota credit. The respondent must also be assigned to it. Active assignments can reserve capacity while the respondent is in progress, and completed qualifying responses fill the selected targets. **Refresh fills** recounts responses; it does not choose new assignments for respondents who already have saved selections.
+An [assignment group](../surveys/set-up-quota-assignment-groups) selects which eligible quotas receive credit for a respondent. Matching an eligibility rule does not by itself give a quota credit. The respondent must also be assigned to it. Active assignments can reserve capacity while the respondent is in progress, and completed qualifying responses fill the selected targets. **Refresh fills** recounts responses. It does not choose new assignments for respondents who already have saved selections.
 
 ## Review or change a target
 
-<img src="/images/review/survey-quota-target-current.png" alt={"Survey target editor with a target count of 100, inherited quota settings, and a condition builder."} width={760} />
+<img src="/images/review/survey-quota-target-current.png" alt={"Quota target editor with a target of 100 and a condition builder."} width={760} />
+
+*Review the target and its conditions in the editor.*
 
 1. Search by label or conditions, or filter by status.
 2. Open the row to review its membership rule, response policy, enforcement, and exit. Check whether each setting uses the survey default or an override.
