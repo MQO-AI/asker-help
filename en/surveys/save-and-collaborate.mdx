@@ -10,10 +10,6 @@ Save and coordinate edits in Survey Builder so your team can work on a survey dr
 {/* Available with */}
 {/* Let Q-bit do it */}
 
-<img src="/images/review/survey-save-state-current.png" alt={"Survey builder showing All changes saved and the Auto-save off control."} width={246} />
-
-<img src="/images/review/first-survey-draft-saved.png" alt={"Survey Builder shows All changes saved and Draft Saved."} width={690} />
-
 ## When to use it
 
 Save as you build or revise a survey, and coordinate editing access when another person needs to take over. For example, one editor can save and release access after writing questions, then another can review the saved draft. The editable draft is separate from the published version, and you need editing access to save changes.
@@ -22,11 +18,19 @@ Save as you build or revise a survey, and coordinate editing access when another
 
 1. Open the survey and select **Survey Builder**.
 2. Make your changes.
-3. If a question editor is open, select **Save** in that editor to apply its changes to the builder draft.
+3. If a question editor is open, select **Save question** (**Save** on a phone) in that editor to apply its changes to the builder draft.
 4. Select **Save Draft** in the builder.
-5. Wait for **Draft Saved** or **All changes saved** before leaving.
+5. Wait for **Draft Saved** or **All changes saved** before leaving. This confirms the applied builder draft has been saved to the server.
 
-To save periodically, turn **Auto-save** on. On a narrow screen, find it under **Tools**. It runs about every 45 seconds while editing and saving are available. It saves changes already applied to the builder draft, so save open question edits in the editor first. You can still save manually.
+   <img src="/images/review/first-survey-draft-saved.png" alt={"Survey Builder shows All changes saved and Draft Saved."} width={690} />
+
+   Check the saved status before leaving.
+
+To save periodically, turn **Auto-save** on. On a narrow screen, find it under **Tools**. It runs about every 45 seconds while editing and saving are available. It saves changes already applied to the builder draft, so save open question edits in the editor first. Text still open in an editor is not yet part of that saved draft. You can still save manually.
+
+<img src="/images/review/survey-save-state-current.png" alt={"Survey Builder shows All changes saved and Auto-save off."} width={246} />
+
+The status and Auto-save control appear together in the builder.
 
 If the save status offers **Show issues**, open it, use **Go to** where available, and correct the reported items. For a failed save, use **Retry** after resolving the error. Keep the tab open while recovering work.
 
@@ -44,8 +48,22 @@ The JSON file contains the applied draft from this tab. If a question editor is 
 
 ## Work with another editor
 
-A survey can open read-only when another session holds editing access. If **Request access** is offered, select it and coordinate with the current editor. They can use **Save and release lock** to hand over their saved work, or **Release lock** when there are no changes to save. When offered, select **Take over editing** or **Resume editing** to continue. If saving fails, resolve the error before handing over.
+Only one session at a time holds editing access for a survey. Another session can open it read-only. If **Request access** is offered, select it and coordinate with the current editor. They can use **Save and release lock** to hand over their saved work, or **Release lock** when there are no changes to save. When offered, select **Take over editing** or **Resume editing** to continue. If saving fails, resolve the error before handing over.
+
+<img src="/images/review/survey-editing-takeover-en.png" alt={"A survey open in another tab shows a warning and a Take over editing action."} width={740} />
+
+When your survey is open for editing in another tab, the warning offers Take over editing.
 
 If the takeover dialog offers the previous editor's unsaved work, choose **Resume their edits** to bring it into this tab, or **Start from the saved version**. If this tab also has unsaved changes, choose **Keep my changes** or **Use their edits instead**. The latter requires confirmation and replaces this tab's unsaved changes. Only one set can be kept in this tab. Review the result and save it.
 
-If a newer saved draft conflicts with your unsaved work, saving pauses until you choose which version to keep. Use **Download my changes** to retain a recovery copy. **Use the saved version** discards this tab's unsaved changes. **Keep my version** retains this tab's work, and the next save replaces the changes saved elsewhere. Coordinate with the other editor before choosing, then save and check the result.
+If a newer saved draft conflicts with your unsaved work, saving pauses until you choose which version to keep. Coordinate with the other editor before choosing.
+
+<img src="/images/review/survey-draft-conflict-choices-en.png" alt={"Survey Builder pauses the save and shows Download my changes, Use the saved version, and Keep my version."} width={740} />
+
+The conflict message lets you download a copy before deciding which version to keep.
+
+- Select **Download my changes** to keep a recovery copy.
+- Select **Use the saved version** to open the newer saved draft and discard this tab's unsaved changes.
+- Select **Keep my version** to retain your work in this tab. The next save replaces the changes saved elsewhere.
+
+Save when ready and check the result.

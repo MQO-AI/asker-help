@@ -5,7 +5,7 @@ sidebarTitle: "Tracking sets"
 keywords: ["tracking set","options","rows","codes"]
 ---
 
-Link a question to a tracking set to reuse a maintained list of coded options or rows.
+Link a question to a tracking set to reuse a centrally maintained list of coded options or rows.
 
 {/* Available with */}
 {/* Let Q-bit do it */}
@@ -14,9 +14,18 @@ Link a question to a tracking set to reuse a maintained list of coded options or
 
 Use a tracking set when the same coded list is needed across questions or studies and consistency matters. For example, use a shared list of community services in several survey waves so the team can review the same codes. In the Asker sidebar under **Data & tools**, choose **Tracking Sets** to create or review a set before linking it to a question.
 
-1. Open a supported question and find **Tracking set (options)** or **Tracking set (rows)**.
-2. Select **Link to tracking set**, choose the set, and select **Confirm**. Linking replaces the question's existing options or rows and their local item settings.
+1. Open a supported question and find **Tracking set (options)** or **Tracking set (rows)**. Open **Advanced response settings** if needed.
+2. Select **Link to tracking set** and choose the set. Before selecting **Confirm**, note that linking replaces the question's existing options or rows and their local item settings.
+
+   Choose the shared set before confirming the link.
+
+   <img src="/images/review/survey-tracking-set-link-en.png" alt={"Link options to tracking set dialog with Community spaces selected and a Confirm button."} width={425} />
+
 3. Review the resulting items, labels, variable names, and conditions. Edit shared labels and codes in the Tracking Set. If the question has **Include options**, choose which options the question uses. Set **VOL** separately for options interviewers should record only when volunteered. See [Include volunteered choices from a tracking set](../fieldwork/run-an-interviewer-led-survey#include-volunteered-choices-from-a-tracking-set).
 4. Save the question and draft, then preview the respondent list and any logic or reports that use its codes.
 
-Use **Refresh** to rebuild the linked options or rows from the latest available version of the set. Refresh clears local item settings such as visibility conditions, hidden status, and endpoint labels. Review conditions and any local behaviour you need before saving and publishing the survey. To restore local item settings, select **Unlink** to make the list independent, then update the items and dependent rules. Keep codes consistent when comparing results across surveys.
+Use **Refresh** to update the linked options or rows from the latest available version of the set while keeping this question's selections and settings. Review the refreshed list and dependent rules before saving and publishing the survey. Select **Unlink** to make the list independent, then update its items and dependent rules. Keep codes consistent when comparing results across surveys.
+
+The linked set offers Refresh and Unlink in the question editor.
+
+<img src="/images/review/survey-tracking-set-linked-en.png" alt={"Tracking set options linked to Community spaces with Refresh and Unlink controls."} width={740} />

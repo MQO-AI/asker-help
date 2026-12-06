@@ -17,8 +17,8 @@ Use a hidden variable to capture a value supplied in a survey URL. Use a compute
 ## Capture a URL value
 
 1. Add a **Hidden variable** item and set **Source type** to **URL**.
-2. Enter the URL parameter name in **Variable name**. Add a **Default value** to use when the parameter is absent or empty.
-3. Select **Save** in the item editor, then **Save Draft**. Open two fresh responses, one with the parameter supplied and one without it. Check the later text or rule that uses the value. A resumed response can retain the value captured earlier. Avoid putting sensitive information in a URL.
+2. Enter the URL parameter name in **Variable name**. For example, enter `region` to capture `west` from a survey link ending in `?region=west`. Add a **Default value**, such as `unknown`, to use when the parameter is absent or empty.
+3. Select **Save question** in the item editor, then **Save Draft**. Open two fresh responses, one with the parameter supplied and one without it. Check the later text or rule that uses the value. The supplied value is captured for the response; the default is used when no value is supplied. A resumed response can retain the value captured earlier. Avoid putting sensitive information in a URL.
 
 To copy a text or numeric answer, use a computed variable with **Reference** and a compatible result type. To turn a selected answer into a result option, use **Map answers**.
 
@@ -34,9 +34,9 @@ To copy a text or numeric answer, use a computed variable with **Reference** and
    - **Reference** copies an available value. **Fixed value** supplies a constant.
 
 2. Set **Result type** to **Text**, **Numeric**, **Single select**, or **Multi select**. New computed variables start as Text. Formula, Aggregate, Count values, and Random number require Numeric. Map quota assignments requires Multi select. For select results, add the result choices under **Computed options** and use those choices in the calculation.
-3. Set **Default value (when the result is empty)** if needed. The default is used when the calculation returns no value, such as a missing input or division by zero. A zero count or an empty quota assignment is a result, so it does not use the default.
+3. Set **Default value (when the result is empty)** if needed. This is a fallback for a calculation that returns no value, such as a missing input or division by zero. A calculated result is used when present. A zero count or an empty quota assignment is a result, so it does not use the default.
 4. Open **Try sample values**, enter examples, and check the result, the matching rule, and the fallback. These samples are only used in the editor. For a random number, the preview uses the minimum as an example.
-5. Select **Save** in the item editor, then **Save Draft**. Run a [full survey preview](./preview-and-test) with matching, non-matching, and missing inputs. Select **Publish Version** when the changes are ready for respondents. On a narrow screen, the publication control reads **Publish**.
+5. Select **Save question** in the item editor, then **Save Draft**. Run a [full survey preview](./preview-and-test) with matching, non-matching, and missing inputs. Select **Publish Version** when the changes are ready for respondents. On a narrow screen, the publication control reads **Publish**.
 
 When changing a calculation or result type, review its values and options. Existing values are kept, and an incompatible value needs to be changed or cleared. Select results must use the computed variable's own options. If a source or option is unavailable, restore it or select a compatible replacement and test again.
 
@@ -47,9 +47,19 @@ Suppose an earlier **Single select** question called **Library use** has **Yes**
 1. In **Rule 1**, set the **IF** condition to **Library use** **is** **Yes**.
 2. Under **THEN**, choose **Value** and enter `Library user`.
 3. Under **OTHERWISE (when no rule matches)**, choose **Value** and enter `Other`.
+
+   Rule 1 maps a Yes answer to Library user. Other answers use the OTHERWISE value.
+
+   <img src="/images/review/survey-computed-map-en.png" alt={"Map answers rule with Library use is Yes, Library user as the result, and Other as the otherwise value."} width={740} />
+
 4. Open **Try sample values**. Select **Yes** for Library use and check that the result is **Library user** and Rule 1 matched.
+
+   Try a Yes answer before saving the calculation.
+
+   <img src="/images/review/survey-computed-sample-en.png" alt={"Try sample values shows Library use set to Yes, the result Library user, and Rule 1 matched first."} width={740} />
+
 5. Select **No** and check that the result is **Other** and no rule matched. Select **No sample value** to check the fallback for a missing answer.
-6. Select **Save**, then **Save Draft**.
+6. Select **Save question**, then **Save Draft**.
 7. On a page after the computed variable, add an **Open end** question: “How could library services improve?” Save the question.
 8. On that question card, select **Add Visibility Rule**. Set **Target** to **Library category**, **Operator** to **is**, and **Value** to `Library user`. Select **Save**, then **Save Draft**.
 9. Run a [full survey preview](./preview-and-test). Answer **Yes** to Library use and check that the follow-up appears. Start a fresh preview, answer **No**, and check that it does not appear.

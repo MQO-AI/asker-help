@@ -5,18 +5,38 @@ sidebarTitle: "Importer et exporter une configuration"
 keywords: ["configuration", "importer", "exporter", "JSON", "sondage"]
 ---
 
-Un fichier de configuration vous permet de réutiliser la structure et la logique d’un sondage dans un nouveau brouillon.
+Un fichier de configuration est un ensemble JSON qui permet de réutiliser la structure et la logique d’un sondage dans un nouveau brouillon. Il ne contient pas les réponses, la collecte, la diffusion, les traductions, les liens vers les médias téléversés ni les liens aux Tracking Sets. Les références aux images, y compris les URL externes et les images dans le texte enrichi, sont effacées.
 
 ## Exporter et importer une configuration
 
 Si l’enregistrement échoue et que vous voulez conserver une copie de vos modifications appliquées, utilisez **Download draft for support**. Consultez [Créer et trouver un sondage](./create-and-find-a-survey) pour les étapes de récupération. Utilisez **Export setup file** pour obtenir un fichier de configuration à importer.
 
 1. Dans le sondage source, sélectionnez **Save Draft**, puis **More actions → Export setup file**.
+
+   <img src="/images/review/survey-export-setup-current.png" alt={"Le menu More actions affiche Export setup file."} width={323} />
+
+   Exportez la configuration enregistrée du sondage source.
+
 2. Dans **Surveys**, sélectionnez **Import setup**. Sous **Prepare your file**, **Example** donne un fichier JSON complet. **Authoring guide** explique comment le rédiger. **File structure** décrit le schéma de `content.draft`, la partie du fichier qui contient le sondage.
 3. Choisissez le projet et un fichier JSON d’au plus 2 Mo, puis sélectionnez **Review import**. Vérifiez la destination, le contenu et les avertissements.
+
+   <img src="/images/review/survey-setup-import-review-en.png" alt={"L’examen de l’importation en anglais affiche la configuration Community Spaces, la destination, deux pages, quatre questions et Create draft."} width={720} />
+
+   Vérifiez la destination et le contenu avant de créer le brouillon.
+
 4. Sélectionnez **Create draft**. Ouvrez le brouillon et vérifiez les choix, les codes et les règles d’affichage dans l’aperçu avant de publier.
 
 Si l’importation s’interrompt, choisissez **Retry this import**. Les fichiers de configuration servent à transférer le sondage. Configurez la distribution et restaurez les médias et les traductions nécessaires dans le nouveau brouillon.
+
+## Réutiliser une question de la banque
+
+Lorsque **Question Bank** est offert dans votre espace de travail, enregistrez d’abord la question source avec **Save to bank**. Dans le sondage de destination, sélectionnez **+ Add item to page → Question Bank**. Cherchez la question, choisissez **Organization** ou **My own**, puis sélectionnez **Insert**.
+
+<img src="/images/review/survey-question-bank-picker-en.png" alt={"La banque de questions en anglais affiche une question sur les espaces communautaires et le bouton Insert."} width={620} />
+
+Cherchez la question enregistrée, puis insérez-la dans le sondage de destination.
+
+Une copie distincte est ajoutée au brouillon. Vérifiez son libellé, ses choix, sa clé et les règles nécessaires, puis sélectionnez **Save Draft** et testez-la dans l’aperçu. **Cancel** dans l’éditeur ne retire pas une copie déjà insérée. Pour la retirer, choisissez **Remove** sur sa carte.
 
 ## Vérifier les notes et les choix après l’importation
 
