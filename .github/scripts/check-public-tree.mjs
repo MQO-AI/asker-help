@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 
 const tracked = execFileSync('git', ['ls-files', '--cached', '--stage', '-z']);
 const entries = tracked.toString('utf8').split('\0').filter(Boolean);
-const allowed = /^(?:docs\.json|README\.md|\.github\/workflows\/validate\.yml|\.github\/scripts\/check-public-tree\.mjs|(?:en|fr)\/[a-z0-9/_-]+\.mdx|images\/[a-z0-9/_-]+\.png)$/;
+const allowed = /^(?:docs\.json|styles\.css|README\.md|\.github\/workflows\/validate\.yml|\.github\/scripts\/check-public-tree\.mjs|(?:en|fr)\/[a-z0-9/_-]+\.mdx|images\/[a-z0-9/_-]+\.png)$/;
 const brandAssets = new Set([
   'brand/asker-logo-on-light.png',
   'brand/asker-logo-on-dark.png',

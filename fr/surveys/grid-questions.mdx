@@ -38,7 +38,7 @@ Pour répéter les en-têtes à intervalles réguliers, entrez un nombre positif
 Utilisez **Colour-code scale** dans **Grid rating** ou **Grid multi-select** pour ajouter un repère visuel à une longue échelle ordonnée. L’option est désactivée au départ. Les couleurs par défaut passent du rouge foncé au vert en passant par l’ambre.
 
 1. Sous **Columns**, saisissez les libellés dans l’ordre. Pour une échelle de 0 à 10, utilisez **0 - Tout à fait en désaccord**, les nombres **1** à **9**, puis **10 - Tout à fait d’accord**.
-2. Pour offrir une réponse neutre, ajoutez une dernière colonne avec un libellé en toutes lettres, comme **Ne sait pas / sans opinion** ou **Sans objet**. Attribuez-lui un code distinct, par exemple `99`. Gardez ce nombre hors du libellé. Asker enregistre le code si la personne choisit cette réponse et laisse le choix hors du dégradé.
+2. Le libellé est le texte lu par la personne répondante. Le code est la valeur enregistrée dans les données. Pour offrir une réponse neutre, ajoutez une dernière colonne avec un libellé en toutes lettres, comme **Ne sait pas / sans opinion** ou **Sans objet**. Attribuez-lui un code distinct, par exemple `99`. Gardez ce nombre hors du libellé. Asker enregistre le code si la personne choisit cette réponse et laisse le choix hors du dégradé.
 3. Ouvrez **Advanced response settings**. Désactivez **Randomize columns** et activez **Colour-code scale**. Au besoin, choisissez d’autres couleurs avec **Low-end colour** et **High-end colour**.
 4. Sélectionnez **Save question**, puis **Save Draft**. Ouvrez **Preview** sur ordinateur et téléphone. Vérifiez que les choix numérotés suivent le dégradé et que le dernier choix reste sans couleur.
 
@@ -52,8 +52,17 @@ Asker traite un dernier libellé composé uniquement de texte comme un choix dis
 
 Si les couleurs ne s’affichent pas, vérifiez si la suite comporte des nombres manquants ou dans le mauvais ordre, si une extrémité porte une description, s’il y a trop de choix accompagnés d’une description et si **Randomize columns** est désactivé. Les libellés et les nombres continuent d’indiquer la signification des choix.
 
-<img src="/images/review/grid-ordered-colour-preview-en-desktop.png" alt={"Aperçu en anglais sur ordinateur. Un trait rouge, ambre et vert souligne les colonnes de 0 à 10. Le choix sans opinion occupe une dernière colonne à part."} width={760} />
+<Tabs sync={false}>
+  <Tab title="Ordinateur" id="grid-ordered-colour-preview-en-desktop">
+    <img src="/images/review/grid-ordered-colour-preview-en-desktop.png" alt={"Aperçu en anglais sur ordinateur. Un trait rouge, ambre et vert souligne les colonnes de 0 à 10. Le choix sans opinion occupe une dernière colonne à part."} width={760} />
 
-<img src="/images/review/grid-ordered-colour-preview-en-phone.png" alt={"Aperçu en anglais de la même grille sur téléphone. Les choix de 0 à 10 sont disposés à la verticale, avec un trait de couleur. Le dernier choix reste sans couleur."} width={360} />
+    *Ordinateur. Aperçu en anglais de l’échelle et du dernier choix sans couleur.*
+  </Tab>
+  <Tab title="Mobile" id="grid-ordered-colour-preview-en-phone">
+    <img src="/images/review/grid-ordered-colour-preview-en-phone.png" alt={"Aperçu en anglais de la même grille sur téléphone. Les choix de 0 à 10 sont disposés à la verticale, avec un trait de couleur. Le dernier choix reste sans couleur."} width={360} />
+
+    *Téléphone. Aperçu en anglais de la même échelle et du choix sans couleur.*
+  </Tab>
+</Tabs>
 
 Avant d’utiliser le [graphique Top-box by row](/en/reports-analysis/standard-report-chart-types) (guide en anglais), vérifiez les réponses qu’il compte. Le graphique utilise la dernière colonne ou le dernier groupe de réponses configuré. Si vous placez **Ne sait pas / sans opinion** en dernier, le graphique peut compter cette réponse comme catégorie supérieure.

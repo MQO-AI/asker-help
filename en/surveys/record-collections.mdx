@@ -18,16 +18,31 @@ Choose it when respondents need to describe several people, employers, or other 
 
 1. On the desired page, select **+ Add item to page**, then choose **Record Collection**. Enter “Tell us about the community spaces you use.” as the question text.
 2. Under **Create records**, choose **Respondent adds records**. Set **Minimum records** to **1** and **Maximum records** to **5**.
-3. Use **Add field** to create a **Text** field labelled **Space name**, a **Single select** field labelled **Type of space**, and a **Numeric** field labelled **Visits in the past month**. Give each field a distinct **Field key** and turn on **Required in each record**.
+3. Use **Add field** to create a **Text** field labelled **Space name**, a **Single select** field labelled **Type of space**, and a **Numeric** field labelled **Visits in the past month**. Give each field a distinct **Field key** and turn on **Required in each record**. The key is an internal identifier, while the field label is shown to respondents.
 4. For **Type of space**, add **Library**, **Community centre**, and **Park or trail** as choices with distinct keys and export values. For the visits field, choose **integer** under **Number format**, set **Minimum value** to **0**, and **Maximum value** to **30**.
 
    <img src="/images/review/matching-editor-records-limits.png" alt={"The respondent adds records, with a minimum of one and a maximum of five."} width={760} />
 
+   *The respondent adds records, with a minimum of one and a maximum of five.*
+
    <img src="/images/review/matching-editor-records-name.png" alt={"The record fields include the required name and type of each community space."} width={760} />
+
+   *The record fields include the required name and type of each community space.*
 
    <img src="/images/review/matching-editor-records-visits.png" alt={"The required numeric visit count allows whole numbers from 0 to 30."} width={760} />
 
+   *The required numeric visit count allows whole numbers from 0 to 30.*
+
 5. Select **Save**, then **Save Draft**. In a full preview, select **Add record**, enter **Neighbourhood library**, choose **Library**, and enter **3** visits. Check that the record is complete on desktop and phone.
+
+   <Tabs sync={false}>
+     <Tab title="Desktop" id="survey-records-runtime-pair-en-desktop">
+       <img src="/images/review/survey-records-runtime-pair-en-desktop.png" alt={"A completed record lists Neighbourhood library, the Library type, and three visits. Desktop view."} width={760} />
+     </Tab>
+     <Tab title="Mobile" id="survey-records-runtime-pair-en-phone">
+       <img src="/images/review/survey-records-runtime-pair-en-phone.png" alt={"A completed record lists Neighbourhood library, the Library type, and three visits. Phone view."} width={390} />
+     </Tab>
+   </Tabs>
 
 If a record is incomplete, check its required fields and correct the missing answer. If a field or choice is missing, reopen the collection, review its definition, and run the full preview again.
 
@@ -38,7 +53,7 @@ If a record is incomplete, check its required fields and correct the missing ans
 *Separate editor example.*
 
 1. Add a Record Collection and open its editor. Under **Create records**, choose **Respondent adds records** or **From an earlier answer**.
-2. For an earlier answer, choose an unconditional **Source question** from a strictly earlier page. A selected option or matching row creates a record; respondents cannot add or remove those piped records. Use **Exclude source items** and, for a row source, **Include rows answered** where appropriate.
+2. For an earlier answer, choose an unconditional **Source question** from a strictly earlier page. A selected option or matching row creates a record. Respondents cannot add or remove those piped records. Use **Exclude source items** and, for a row source, **Include rows answered** where appropriate.
 3. Set **Minimum records** and **Maximum records**. A new collection starts with a minimum of 0 and a maximum of 100. The maximum must be between 1 and 500 active records, and the minimum cannot exceed it. Existing published limits stay as they are until deliberately changed.
 4. Optionally choose an earlier numeric answer as **Expected count**. Turn on **Require the record count to equal this answer** only when the counts must match. The question supplying the count must be unconditional and on a strictly earlier page. Make sure its possible values fit the collection's maximum.
 
@@ -52,14 +67,10 @@ The server rejects a definition above 500 and a respondent submission above the 
 
 ## Define fields
 
-Add a field for each detail collected in every record. Set a distinct **Field key**, a **Field label**, and a **Field type**: Text, Numeric, Single select, or Multi select. Use **Required in each record** where needed. Text fields offer maximum characters; numeric fields offer format, increment, and bounds. Choice fields need labelled choices with distinct keys and export values, and multi-select fields can have selection limits.
+Add a field for each detail collected in every record. Set a distinct **Field key**, a **Field label**, and a **Field type**: Text, Numeric, Single select, or Multi select. Use **Required in each record** where needed. Text fields offer maximum characters. Numeric fields offer format, increment, and bounds. Choice fields need labelled choices with distinct keys and export values, and multi-select fields can have selection limits.
 
 A collection supports up to 100 fields and 1,000 choices per choice field. Changing a field type resets its type-specific settings and choices. Before publication, review dependent filters and checks before changing or deleting a field.
 
 After publication, keep the same source question, existing fields and their types, and existing choices. Do not delete and recreate an existing field or choice, even with the same label, because it receives a new identity. Use a new Record Collection question for an incompatible redesign.
 
 Save the question and draft. Test the collection through a full survey journey, including adding, editing, and reviewing records on desktop and phone. For dependent choices and checks, see [filter and validate records](./record-collection-filters-and-checks). After collecting responses, use [Record Collection summaries](../reports-analysis/read-record-collection-summaries) to inspect records and field values. A completed response can contribute three records, so the summary distinguishes the respondent base from the record base.
-
-<img src="/images/review/survey-records-runtime-pair-en-desktop.png" alt={"A completed record lists Neighbourhood library, the Library type, and three visits. Desktop view."} width={760} />
-
-<img src="/images/review/survey-records-runtime-pair-en-phone.png" alt={"A completed record lists Neighbourhood library, the Library type, and three visits. Phone view."} width={390} />

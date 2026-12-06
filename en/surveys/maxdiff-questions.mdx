@@ -5,14 +5,14 @@ sidebarTitle: "MaxDiff"
 keywords: ["MaxDiff","best worst","tasks","experiment"]
 ---
 
-**MaxDiff** asks respondents to choose the best and worst item from each assigned set.
+**MaxDiff** asks respondents to choose the best and worst item from each assigned set. Each set shown to a respondent is one task.
 
 {/* Available with */}
 {/* Let Q-bit do it */}
 
 ## When to use it
 
-Choose it to compare named items through repeated best–worst tasks, such as identifying the most and least useful service features. For a single ordered list, consider Rank; for choices between combinations of features, consider Conjoint. Put the question on its own page.
+Choose it to compare named items through repeated best–worst tasks, such as identifying the most and least useful service features. For a single ordered list, consider Rank. For choices between combinations of features, consider Conjoint. Put the question on its own page.
 
 ## Try an improvement comparison
 
@@ -20,9 +20,22 @@ Choose it to compare named items through repeated best–worst tasks, such as id
 2. Enter “Which improvement matters most and least to you?” as the question text.
 3. Under **Items**, use **Add option** as needed to enter **Accessible entrances**, **Convenient opening hours**, **Welcoming staff**, **Comfortable seating**, and **Outdoor gathering areas** with distinct codes.
 4. Set **Items per task** to **3** and **Tasks per respondent** to **4**. Set **Best label** to **Most important**, **Item label** to **Improvement**, and **Worst label** to **Least important**. Turn on **Show task progress to respondents**.
+
+   <img src="/images/review/survey-maxdiff-editor-en-desktop.png" alt={"MaxDiff editor showing the balanced task design, progress setting, and synthetic improvement items."} width={760} />
+
+   *Set the task size, labels, and progress display.*
 5. Review the design message, select **Save**, then **Save Draft**. Run a full preview on desktop and phone and complete all four tasks.
 
-Each task shows three improvements. The respondent chooses one as most important and a different one as least important. The assigned combinations can vary. If the editor reports an infeasible design, add items or reduce the task settings before saving.
+   <Tabs sync={false}>
+     <Tab title="Desktop" id="survey-maxdiff-runtime-pair-en-desktop">
+       <img src="/images/review/survey-maxdiff-runtime-pair-en-desktop.png" alt={"In the first task of four, the respondent can choose the most and least important of three improvements. Desktop view."} width={760} />
+     </Tab>
+     <Tab title="Mobile" id="survey-maxdiff-runtime-pair-en-phone">
+       <img src="/images/review/survey-maxdiff-runtime-pair-en-phone.png" alt={"In the first task of four, the respondent can choose the most and least important of three improvements. Phone view."} width={390} />
+     </Tab>
+   </Tabs>
+
+Each task shows three improvements. The respondent chooses one as most important and a different one as least important. The assigned combinations can vary. An infeasible design means the requested combination of items and tasks cannot be generated. If the editor reports this, add items or reduce the task settings before saving.
 
 ## Other MaxDiff settings
 
@@ -35,9 +48,3 @@ Each task shows three improvements. The respondent chooses one as most important
 For example, add four items for opening hours, location, staff support, and online booking. Use three items per task and four tasks. In each assigned set, the respondent selects one feature as best and a different feature as worst.
 
 The assigned task sequence is generated for the respondent and retained for resume and analysis. Use a full preview to test the assigned tasks, then see [interpret experiment results](../reports-analysis/interpret-experiment-results) when you have responses.
-
-<img src="/images/review/survey-maxdiff-editor-en-desktop.png" alt={"MaxDiff editor showing the balanced task design, progress setting, and synthetic improvement items."} width={760} />
-
-<img src="/images/review/survey-maxdiff-runtime-pair-en-desktop.png" alt={"In the first task of four, the respondent can choose the most and least important of three improvements. Desktop view."} width={760} />
-
-<img src="/images/review/survey-maxdiff-runtime-pair-en-phone.png" alt={"In the first task of four, the respondent can choose the most and least important of three improvements. Phone view."} width={390} />

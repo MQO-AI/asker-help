@@ -12,16 +12,25 @@ keywords: ["continuous sum","allocation","target","total"]
 
 ## When to use it
 
-Choose it for allocations, such as distributing 100 points across activities. For one number without a row total, choose Numeric entry; for separate ratings, consider a slider list or grid.
+Choose it for allocations, such as distributing 100 points across activities. For one number without a row total, choose Numeric entry. For separate ratings, consider a slider list or grid.
 
 ## Try allocating 100 points
 
 1. On the desired page, select **+ Add item to page**, then choose **Continuous Sum**.
 2. Enter “Allocate 100 points across these improvements.” as the question text.
-3. Use **Add row** to create **Outdoor spaces**, **Accessibility**, and **Community programmes**. Give each row a distinct stub.
+3. Use **Add row** to create **Outdoor spaces**, **Accessibility**, and **Community programmes**. Give each row a distinct stub, the internal identifier for that row.
 4. Set **Format** to **Integer**, **Min per row** to **0**, and **Max per row** to **100**.
 5. Keep **Show total** on, enter **Total points** as the **Total caption**, and set **Target total** to **100**. Turn on **Require values to sum to target** and **Required** for all three rows.
 6. Select **Save**, then **Save Draft**. Preview on desktop and phone and enter **40**, **30**, and **30**. The total is **100**. Try a different total and check the feedback.
+
+   <Tabs sync={false}>
+     <Tab title="Desktop" id="survey-sum-runtime-pair-en-desktop">
+       <img src="/images/review/survey-sum-runtime-pair-en-desktop.png" alt={"The respondent allocates 40, 30, and 30 points across three improvements, reaching the 100-point total. Desktop view."} width={760} />
+     </Tab>
+     <Tab title="Mobile" id="survey-sum-runtime-pair-en-phone">
+       <img src="/images/review/survey-sum-runtime-pair-en-phone.png" alt={"The respondent allocates 40, 30, and 30 points across three improvements, reaching the 100-point total. Phone view."} width={390} />
+     </Tab>
+   </Tabs>
 
 If the total or feedback is missing, reopen the question and check the target, **Show total**, and enforcement setting before previewing again.
 
@@ -31,7 +40,9 @@ Add the question and rows. Set **Format** to Integer, Decimal, Percent, or Curre
 
 ## Set a total
 
-<img src="/images/review/survey-sum-editor-en-desktop.png" alt={"The Continuous sum editor shows Show total, the target of 100, and Require values to sum to target."} width={760} />
+<img src="/images/review/survey-sum-editor-en-desktop.png" alt={"The total is shown and must equal 100."} width={760} />
+
+*Set a target total and require the entries to add up to it.*
 
 1. Keep **Show total** enabled and enter a **Total caption** if you want a different label.
 2. Enter a **Target total**, such as 100.
@@ -39,10 +50,6 @@ Add the question and rows. Set **Format** to Integer, Decimal, Percent, or Curre
 4. Turn on the question's **Required** setting if every visible row must be completed.
 5. Save the question and draft. Test a blank response, a partial response that meets the target, and an incorrect total.
 
-Total enforcement checks the values supplied. **Required** also checks that every visible row has an answer. For example, add rows for outdoor spaces, accessibility, and community programmes, set the target to 100, and require the total. A respondent who enters 40, 35, and 25 meets the target; test a different total to check the feedback.
+Total enforcement checks the values supplied. **Required** also checks that every visible row has an answer. For example, add rows for outdoor spaces, accessibility, and community programmes, set the target to 100, and require the total. A respondent who enters 40, 35, and 25 meets the target. Test a different total to check the feedback.
 
 Removing the target or turning off **Show total** also turns off enforcement. On a phone the entries stack, so check labels and the running total there as well as on desktop.
-
-<img src="/images/review/survey-sum-runtime-pair-en-desktop.png" alt={"The respondent allocates 40, 30, and 30 points across three improvements, reaching the 100-point total. Desktop view."} width={760} />
-
-<img src="/images/review/survey-sum-runtime-pair-en-phone.png" alt={"The respondent allocates 40, 30, and 30 points across three improvements, reaching the 100-point total. Phone view."} width={390} />
