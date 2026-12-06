@@ -12,19 +12,26 @@ Export responses to obtain data for analysis outside the survey workspace.
 
 Analysts with export access can download data from a survey's **Responses** tab. Choose the format and statuses for the intended analysis, and review the privacy options before downloading. Set the scope in the export dialog. The export ignores the search and date filters from the response list. Use a chart download for one report visual or a shared report for a prepared stakeholder view.
 
-1. Select **Export** and choose **File format**. Ordinary survey exports start with CSV. You can also choose SPSS (.sav). A Record Collection lets one respondent submit multiple related records within one response, such as one entry per community space they visit. To include those records, choose **Complete Record Collection package (.zip)**. The ZIP includes tables with one row per record.
+1. Select **Export** and choose a **File format**. A Record Collection lets one respondent submit multiple related records within one response, such as one entry per community space they visit. For a survey with Record Collections, **Complete Record Collection (.zip)** is selected initially. For an ordinary survey, **CSV (.csv)** is selected initially.
 
-   The format selector shows the ZIP option and explains what the package includes.
+   - **CSV (.csv)** has one row per response, with survey answers, collection states, and record counts. Choose SPSS or the ZIP for the individual repeated answers.
+   - **SPSS (.sav)** has one row per response, with survey answers, collection states, record counts, and numbered columns for repeated answers. Variables have labels, and coded answers have value labels. A response with no records keeps its row, with missing values in the repeated fields.
+   - **Complete Record Collection (.zip)** includes `responses.csv` with one row per response, a response variable dictionary, collection tables with one row per record, related data and codebooks, and a README. A collection can have separate tables for different compatible saved schemas. Follow the README to join tables using their IDs.
 
-   <img src="/images/review/survey-export-record-collection-format-en.png" alt="The Export Responses dialog shows Complete Record Collection package (.zip) selected, with an explanation of the linked files." width={440} />
+   Selecting **SPSS (.sav)** shows how the repeated answers will appear.
 
-2. Choose **Multi-select data format**. **Binary Categorical** creates a 0/1 column for each option. **Normal Categories** uses one column per selection. For example, if a respondent chooses Library (code 1) and Park (code 3) for question Q1, the corresponding values can appear as `Q1_1 = 1` and `Q1_2 = 3`.
+   <img src="/images/review/record-collection-export-spss-en.png" alt="File format set to SPSS, with a note about numbered columns for repeated answers." width={420} />
+
+   If the repeated answers exceed the limit for one SPSS file, select **Use complete ZIP** to change the format. Then select **Download**.
+
+   <img src="/images/review/record-collection-export-zip-fallback-en.png" alt="The warning recommends the complete ZIP and shows Use complete ZIP above Download." width={350} />
+
+2. Choose **Multi-select data format**. **One 0/1 column per option** creates a 0/1 column for each option. **One column per selection** uses a column for each selection. For example, if a respondent chooses Library (code 1) and Park (code 3) for question Q1, the corresponding values can appear as `Q1_1 = 1` and `Q1_2 = 3`. For the ZIP, this choice applies to `responses.csv` and each collection CSV. In `record_selections.csv`, each selected option has its own row.
 3. Under **Include statuses**, choose which stages or outcomes to export. For example, **Complete** includes finished responses and **In Progress** includes responses that have started. **Complete** is selected initially. Keep at least one status selected.
 4. To add rehearsal records, select **Include test responses**. To add saved-draft Preview records, select **Include preview responses**. Both options start unchecked. Select either or both alongside the statuses you need.
+   **Complete** is selected here. The two checkboxes let you add Preview and Test responses independently.
 
-   These two options let you include Test and Preview responses separately.
-
-   <img src="/images/review/test-sessions-export-en-desktop.png" alt="The Export Responses dialog shows separate unchecked Include preview responses and Include test responses boxes." width={450} />
+   <img src="/images/review/record-collection-export-response-filters-en.png" alt="Complete is selected. Include preview responses and Include test responses are unchecked." width={420} />
 
 5. Under **Campaign sample data**, optionally include imported fields or recipient email and name. Both options start unchecked. Identifiable campaign responses include a sample ID. Anonymous responses have no attached contact details or sample fields.
 6. Select **Download** and store the file according to your organization's data-handling rules.
@@ -35,7 +42,9 @@ Analysts with export access can download data from a survey's **Responses** tab.
 
 To export one Test record, open its row in **Responses**, select **Export this response**, and choose CSV or Excel (.xlsx). The individual Test export is unweighted. Use the bulk export to include Preview responses.
 
-A Record Collection package includes responses, records, field values, choices, schemas, and a manifest. Join the files using their IDs. If a download fails, review the error and retry. The export choices are made in the export dialog, so check the selected statuses and privacy options before every download.
+### Read a Record Collection package
+
+The ZIP's `record_collections.csv` includes collection states, including confirmed empty collections. A collection with no active records has no data rows in its collection table. Use `responses.csv` for respondent counts so that multiple records from one response do not multiply the respondent base. If a download fails, review the error and retry. The export choices are made in the export dialog, so check the selected statuses and privacy options before every download.
 
 ### Read volunteered-only labels
 
