@@ -50,6 +50,17 @@ In the separate outdoor-spaces example, the follow-up appears on the matching pa
 
 <img src="/images/review/logic-respondent-nonmatch-en-phone.png" alt={"The non-matching phone survey path omits the conditional outdoor-spaces follow-up."} width={390} />
 
+## Use TEST in a condition
+
+Use **Response context** → **TEST** to show content or choose a page action based on whether the response is a Test session. For example, to show a question only during a test:
+
+1. On the question card, select **Add Visibility Rule**.
+2. Under **Target**, choose **TEST** in **Response context**. Set **Operator** to **is** and **Value** to **True**.
+3. Select **Save**, then **Save Draft**. When the changes are ready, publish a version and [open a Test session](../fieldwork/activate-distribution#test-a-published-distribution) on an eligible distribution. Check that the question appears.
+4. Check the saved draft in full **Preview**. The question should be hidden there.
+
+**TEST** is **True** for a response started from a Survey test link (`test=1`), including a resumed test response. It is **False** for ordinary responses, including those started with `test=0`, and for ordinary Preview. The value follows the saved response classification. A Test session uses the published version, while full Preview uses the saved draft.
+
 ## Route after a page
 
 <img src="/images/review/survey-routing-action-en-desktop.png" alt={"Screened out Page Action showing its message destination and condition on the fictional early-finish choice."} width={760} />

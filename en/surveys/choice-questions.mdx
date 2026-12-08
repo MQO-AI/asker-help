@@ -71,16 +71,41 @@ Review the list, save the question, select **Save Draft**, and preview the updat
 
 ## Layout and selection limits
 
+In a Survey **Single select** question, open **Choices → Layout** and choose **Buttons**, **Dropdown**, or **Card format**.
+
 ### Single-select dropdown
 
-In a **Single select** question, open **Layout** and choose **Dropdown**. In this example, the respondent chooses one space from the list.
+Use **Dropdown** when a list of buttons would take up too much space. Turn on **Allow respondents to search choices** if respondents need to find a choice in a long list. This setting starts off.
+
+<img src="/images/review/choice-release-dropdown-editor-en.png" alt={"The Choices editor shows Dropdown selected and Allow respondents to search choices checked."} width={500} />
+
+Search matches the visible labels in the respondent’s language, including wording carried forward from another question. Accents are optional when typing. For example, `bibliotheque` can find a choice containing `bibliothèques`.
+
+Save the question and select **Save Draft**. In Preview, open the list, type part of a label, and select a match. In this example, entering “library” leaves one match.
 
 <Tabs sync={false}>
   <Tab title="Desktop" id="survey-choice-dropdown-runtime-pair-en-desktop">
-    <img src="/images/review/survey-choice-dropdown-runtime-pair-en-desktop.png" alt={"The single-select dropdown shows Park or trail as the selected answer. Desktop view."} width={760} />
+    <img src="/images/review/choice-release-dropdown-desktop-en.png" alt={"The desktop dropdown shows Library as the only match for library."} width={520} />
   </Tab>
   <Tab title="Mobile" id="survey-choice-dropdown-runtime-pair-en-phone">
-    <img src="/images/review/survey-choice-dropdown-runtime-pair-en-phone.png" alt={"The single-select dropdown shows Park or trail as the selected answer. Phone view."} width={390} />
+    <img src="/images/review/choice-release-dropdown-phone-en.png" alt={"The phone dropdown shows Library as the only match for library."} width={370} />
+  </Tab>
+</Tabs>
+
+### Single-select cards
+
+Use **Card format** to give each answer more space. Choose it under **Choices → Layout**, save the question, then select **Save Draft**.
+
+<img src="/images/review/choice-release-cards-editor-en.png" alt={"The Choices editor shows Card format selected under Layout."} width={230} />
+
+Cards show up to three choices side by side when space allows and stack on a narrow screen. Respondents still select one answer and enter text if they choose **Other**. Preview on both devices to check how your labels fit. This example has **Library** selected on both.
+
+<Tabs sync={false}>
+  <Tab title="Desktop" id="survey-choice-cards-desktop">
+    <img src="/images/review/choice-release-cards-desktop-en.png" alt={"Three cards appear in a row, with Library selected."} width={760} />
+  </Tab>
+  <Tab title="Mobile" id="survey-choice-cards-phone">
+    <img src="/images/review/choice-release-cards-phone-en.png" alt={"Three cards stack in one column on a phone, with Library selected."} width={370} />
   </Tab>
 </Tabs>
 
