@@ -20,31 +20,55 @@ A slug is the editable last part of a link's URL. It uses lowercase letters and 
 
 1. Open **Surveys** and select the survey.
 2. Open **Distributions**.
-3. Under **Live survey URLs**, select an existing link, or choose **Add link**. Asker creates a new link immediately with a generated label and slug. A full survey preview creates a link labelled **Default** if the survey had no link.
-4. Select the link row to expand its settings.
-5. If the label and slug are editable, enter a **Link label** and a **Slug**.
-6. Expand **Link settings** and choose **Online** or **CATI** under **Interview mode**. If useful, enter a **Recruitment stream**, such as `telephone`.
-7. Select **Save link**. New responses record the mode and stream. Existing responses keep the context recorded when they started.
-8. Confirm that the survey has a published version and **Survey status** is **Live**. If the link is closed, expand its row and select **Reopen link**.
-9. Use **Open** on the row to open the respondent link or **Copy link** to copy it. The featured link also offers **Copy respondent link**. Check which URL you copied before sharing it.
+3. Under **Direct links**, select an existing link, or choose **Add link**. Asker creates a new link immediately with a generated label and slug. A full survey preview creates a link labelled **Default** if the survey had no link.
+4. Select the link row to expand its settings. If the label and slug are editable, enter a **Link label** and a **Slug**.
+5. Expand **Link settings**. Choose **Online** or **CATI** under **Interview channel**, and optionally enter a **Recruitment stream**, such as `telephone`. These identify the channel and source of new responses. Select **Save link** to save them.
+6. Check the effective **Interviewer Mode** shown in the same settings. It normally follows the saved channel: on for CATI and off for Online. To change it for this link, use the checkbox. That override saves immediately and applies to new interviews. Select **Use default** to clear a custom override. If you change the channel, save the link before checking the new channel default. Existing responses keep their recorded context.
 
-For an eligible open direct link, [open a Test session or copy the test link](./activate-distribution#test-a-published-distribution) to practise with the published survey.
+   In this example the link follows the saved CATI default.
 
-To override the interviewer setting for a link, see [Enable Interviewer Mode for a link](./run-an-interviewer-led-survey#enable-interviewer-mode-for-a-link).
+   <Tabs sync={false}>
+     <Tab title="Desktop" id="distribution-direct-settings-desktop">
+
+       <img src="/images/review/distributions-release-link-settings-en-desktop.png" alt={"Expanded Direct links shows the CATI interview channel, Phone outreach recruitment stream, and Interviewer Mode following the CATI default."} width={750} />
+
+     </Tab>
+     <Tab title="Phone" id="distribution-direct-settings-phone">
+
+       <img src="/images/review/distributions-release-link-settings-en-phone.png" alt={"On a phone the saved channel, recruitment stream, and Interviewer Mode appear together in Link settings."} width={340} />
+
+     </Tab>
+   </Tabs>
+
+7. Confirm that the survey has a published version and **Survey status** is **Live**. If the link is closed, expand its row and select **Reopen link**.
+8. Use **Open** on the row to open the respondent link or **Copy link** to copy it. The featured link also offers **Copy respondent link**. Check which URL you copied before sharing it.
+
+For an eligible open direct link, [open a Test session or copy the test link](./activate-distribution#test-a-published-distribution) to practise with the published survey. To prepare survey-wide interviewer instructions and an ID, see [Run an interviewer-led survey](./run-an-interviewer-led-survey#prepare-the-survey).
+
+Campaign and supplier links have their own controls. See [Create a Campaign](./create-a-campaign) or [Connect a third-party supplier](./connect-a-third-party-supplier).
 
 ## Control a link
 
 To stop new entries through this link, expand the row and choose **Close link**.
 
-<img src="/images/review/survey-direct-link-open-en.png" alt="The expanded Community Spaces link shows Link open, Copy link, and Close link." width={760} />
+<Tabs sync={false}>
+  <Tab title="Desktop" id="distribution-close-direct-link-desktop">
 
-*Editor view of an open link and its Close link control.*
+    <img src="/images/review/distributions-release-direct-link-open-en-desktop.png" alt={"An expanded Direct links row shows Link open, Showing closed message, and the Close link button."} width={750} />
+
+  </Tab>
+  <Tab title="Phone" id="distribution-close-direct-link-phone">
+
+    <img src="/images/review/distributions-release-direct-link-open-en-phone.png" alt={"On a phone, Close link appears beneath Link settings in the expanded link."} width={310} />
+
+  </Tab>
+</Tabs>
 
 A closed link shows **Link closed**. Expand its row and choose **Reopen link** to open it again. The survey must also be live for respondents to enter.
 
-<img src="/images/review/survey-direct-link-closed-en.png" alt="The expanded Community Spaces link shows Link closed and the Reopen link button." width={760} />
+<img src="/images/review/survey-direct-link-closed-en.png" alt={"The expanded link displays Link closed and the Reopen link button."} width={760} />
 
-*Editor view of a closed link and its Reopen link button.*
+**Showing closed message** means the link itself is open but the survey is inactive. Make the survey live as well before sharing the link for fieldwork.
 
 A closed link can also prevent someone from reopening a saved continuation link. Closing one link and making the whole survey inactive are separate controls. Do not rely on closure alone to interrupt a session already open in a respondent's browser.
 

@@ -5,22 +5,66 @@ sidebarTitle: "Schedule and send"
 keywords: ["send", "schedule", "quiet hours", "test batch", "cancel campaign"]
 ---
 
-The campaign **Send** tab schedules invitations and shows the automatic email sequence. Before sending, publish and activate the survey, add the intended sample, and review the invitation, links, branding, and follow-ups. If SMS is available in your organization, follow [Send a campaign invitation by SMS](./send-an-sms-invitation).
+Use the campaign's **Send** tab to review and queue an invitation. Some campaigns also offer an automatic email schedule. Before sending, publish and activate the survey, add the intended sample, and review the invitation, links, branding, and follow-ups. If SMS is available in your organization, follow [Send a campaign invitation by SMS](./send-an-sms-invitation).
 
 {/* Available with */}
 {/* Let Q-bit do it */}
 
+## Review a batch before sending
+
+In **Sample / recipients**, choose a **Delivery channel** for each intended recipient. To change several at once, select their rows, choose a channel in the selection control, and select **Apply to selected**. For a reviewed batch, recipients marked **Skip** or left untagged are excluded. SMS also requires the appropriate permission and a configured sending number.
+
+1. Open **Send** and choose **Prepare invitation**.
+
+   <img src="/images/review/distributions-release-campaign-send-en-desktop.png" alt={"The Campaign Send tab shows Prepare invitation beside Prepare reminder and the Send history below."} width={750} />
+
+2. Check the tagged audience and choose the available email, SMS, or both. Select the message and, for SMS, check the sending number, language, and message.
+3. Choose **Review batch**. Check **Reviewed audience**, the ready counts, and any **Excluded deliveries**. Use **Edit batch** if you need to make changes.
+
+   <Tabs sync={false}>
+     <Tab title="Desktop" id="distribution-campaign-review-desktop">
+
+       <img src="/images/review/distributions-release-campaign-review-en-desktop.png" alt={"Review invitation shows the ready and skipped counts, with Edit batch and Queue reviewed batch beneath the audience summary."} width={750} />
+
+     </Tab>
+     <Tab title="Phone" id="distribution-campaign-review-phone">
+
+       <img src="/images/review/distributions-release-campaign-review-en-phone.png" alt={"On a phone the Reviewed audience summary appears above Edit batch and Queue reviewed batch."} width={340} />
+
+     </Tab>
+   </Tabs>
+
+4. When the review is correct and you are ready to queue real messages, choose **Queue reviewed batch**. Check the receipt and **Send history** for the result. Quiet hours can delay delivery.
+
+If **Review batch** is unavailable because the campaign has no recipients, go to **Sample / recipients** and add the intended sample.
+
+If the organization requires sending approval, you can prepare recipients and messages, but the sending controls are unavailable until approval is granted. A suggested **Review sending options** action opens **Send**; it does not send messages or establish that the campaign is ready.
+
 ## Schedule an invitation
+
+If **Email invitation schedule** is available, you can set an email send time for the recipients waiting for that invitation. A reviewed batch queues for delivery now, subject to quiet hours.
 
 1. Open the campaign and select **Send**. If no invitation exists, add one under **Templates** → **Email** first.
 2. Review the send plan and its **Pending** count. These contacts are waiting for an invitation.
-3. Under **Invitation schedule**, enter **Send invite at** in your local time.
+3. Under **Email invitation schedule**, enter **Send invite at** in your local time.
+
+   This example has a time entered and still shows **Not scheduled**.
+
+   <Tabs sync={false}>
+     <Tab title="Desktop" id="distribution-invitation-schedule-desktop">
+
+       <img src="/images/review/distributions-release-invitation-schedule-en-desktop.png" alt={"Email invitation schedule shows a date and time in Send invite at, the Schedule button, and Not scheduled."} width={750} />
+
+     </Tab>
+     <Tab title="Phone" id="distribution-invitation-schedule-phone">
+
+       <img src="/images/review/distributions-release-invitation-schedule-en-phone.png" alt={"The phone view shows Schedule below the entered date and time. The invitation is not scheduled yet."} width={336} />
+
+     </Tab>
+   </Tabs>
+
 4. Choose **Schedule**. Check the displayed **Currently** time and the scheduled invitation in the send plan.
 5. Open **Overview** to monitor **Sent**, **Queued**, **Failed**, and **Cancelled**. A scheduled or queued invitation is not yet recorded as sent. Quiet hours can delay delivery.
-
-The **Invitation schedule** shows when an invitation will be sent. This example is not yet scheduled.
-
-<img src="/images/review/campaign-send-controls-en-desktop.png" alt={"Invitation schedule with an empty local date and time, Clear and Send invite now controls, and Not scheduled status."} width={760} />
 
 To queue the invitation immediately instead, choose **Send invite now**. A message's separate **Send now** action queues it for its currently pending contacts and advances them in the sequence. These are real campaign invitations. Check **Overview** for the resulting delivery status. If a send is uncertain, check the send plan and delivery totals before retrying.
 
@@ -28,7 +72,7 @@ A campaign marked **Sending complete** has finished its configured sequence. It 
 
 ## Test with a small batch
 
-**Send test batch** sends real invitations to the selected contacts. They continue through the automatic follow-ups. Quiet hours can delay delivery.
+If **Test batch** is available, **Send test batch** sends real invitations to the selected contacts. They continue through the automatic follow-ups. Quiet hours can delay delivery.
 
 Under **Test batch**, choose a number and either the first contacts by order added or a random selection. Choose **Send test batch** to open the confirmation. Review the number and the follow-up consequence before confirming.
 

@@ -9,26 +9,57 @@ Le mode intervieweur permet de lire les questions à une personne et de consigne
 
 ## Préparer le sondage
 
-1. Dans **Survey settings → General**, utilisez **Survey Notes** sous **Interviewer settings** pour ajouter des consignes valables pendant toute l’entrevue.
-2. Sous **Respondent ID source**, choisissez **Respondent #** ou une question dont la réponse servira d’identifiant. Pour un identifiant de liste d’appels, ajoutez une question à réponse courte au début. L’identifiant s’affiche après sa saisie et conserve les zéros initiaux.
-3. Pour ajouter des consignes propres à une page, ouvrez-la dans **Survey Builder**, choisissez **Edit page**, puis **Page settings → Page instructions**. Cochez **Interviewer Notes**, saisissez les consignes, puis choisissez **Save** et **Save Draft**. Une nouvelle page commence avec **Interviewer Notes** décoché. Une page qui contient déjà des notes s’ouvre avec la case cochée. Pour masquer temporairement les notes, décochez la case et enregistrez. Le texte est conservé pour une réactivation ultérieure. Les personnes qui répondent seules ne voient pas ces notes.
+1. Ouvrez le sondage, puis choisissez **Distributions → Configure Interviewer Mode**. Cette fenêtre s’applique à tous les liens d’entrevue du sondage.
+2. Dans **Survey Notes**, ajoutez les consignes valables pendant toute l’entrevue. Sous **Respondent ID source**, choisissez **Respondent #** ou une question textuelle admissible. Pour un identifiant de liste d’appels, ajoutez une question à réponse courte au début. L’identifiant s’affiche après sa saisie et conserve les zéros initiaux.
+
+   *Interface d’administration en anglais.*
+
+   <Tabs sync={false}>
+     <Tab title="Ordinateur" id="distribution-interviewer-configuration-fr-desktop">
+
+       <img src="/images/review/distributions-release-interviewer-configuration-en-desktop.png" alt={"La fenêtre Configure Interviewer Mode affiche Survey Notes, le choix Respondent # et le bouton Apply to draft."} width={750} />
+
+     </Tab>
+     <Tab title="Téléphone" id="distribution-interviewer-configuration-fr-phone">
+
+       <img src="/images/review/distributions-release-interviewer-configuration-en-phone.png" alt={"Sur un téléphone, les notes sont au-dessus du choix de l’identifiant et du bouton Apply to draft."} width={340} />
+
+     </Tab>
+   </Tabs>
+
+3. Choisissez **Apply to draft**, puis enregistrez le brouillon du sondage. Publiez la version lorsque vous êtes prêt. Les notes et le choix d’identifiant s’appliquent aux nouvelles entrevues après la publication.
+4. Pour ajouter des consignes propres à une page, ouvrez-la dans **Survey Builder**, choisissez **Edit page**, puis **Page settings → Page instructions**. Cochez **Interviewer Notes**, saisissez les consignes, puis choisissez **Save** et **Save Draft**. Une nouvelle page commence avec **Interviewer Notes** décoché. Une page qui contient déjà des notes s’ouvre avec la case cochée. Pour masquer temporairement les notes, décochez la case et enregistrez. Le texte est conservé pour une réactivation ultérieure. Les personnes qui répondent seules ne voient pas ces notes.
 
    **Consignes d’entrevue pour une page**
 
    <img src="/images/review/test-sessions-page-notes-on-fr-desktop.png" alt={"Dans Page instructions, Interviewer Notes est coché et les consignes rédigées en français sont visibles."} width={760} />
 
-4. Dans une question à choix, cochez **VOL** pour chaque réponse à consigner seulement si la personne la mentionne spontanément. Un ensemble de suivi est une liste de choix réutilisable. Dans cet ensemble, la sélection d’un choix et son réglage **VOL** sont distincts. **Select all** et **Select none** modifient la sélection sans effacer les réglages VOL.
-5. Choisissez **Apply settings** pour enregistrer les paramètres du sondage, puis enregistrez le brouillon. Dans **Preview**, vérifiez les vues **Interviewer** et **Self-completion**, les consignes, l’identifiant et les choix. Publiez la version lorsqu’elle est prête.
+5. Dans une question à choix, cochez **VOL** pour chaque réponse à consigner seulement si la personne la mentionne spontanément. Un ensemble de suivi est une liste de choix réutilisable. Dans cet ensemble, la sélection d’un choix et son réglage **VOL** sont distincts. **Select all** et **Select none** modifient la sélection sans effacer les réglages VOL.
+6. Enregistrez les modifications aux questions et aux pages, puis le brouillon. Dans **Preview**, vérifiez les vues **Interviewer** et **Self-completion**, les consignes, l’identifiant et les choix. Publiez la version lorsqu’elle est prête.
 
 ## Activer le mode intervieweur sur un lien
 
-Dans **Distributions**, ouvrez le lien destiné aux intervieweurs et vérifiez **Interviewer Mode**. Ce réglage est activé par défaut pour un lien CATI (entrevue téléphonique assistée par ordinateur) et désactivé pour les autres liens. Vous pouvez le modifier pour le lien. Pour un fournisseur lié, vérifiez aussi le réglage effectif dans sa connexion.
+1. Dans **Distributions**, ouvrez le lien direct destiné aux intervieweurs. Sous **Link settings**, choisissez un **Interview channel**, puis **Save link**. CATI désigne l’entrevue téléphonique assistée par ordinateur. Le champ facultatif **Recruitment stream** indique la source du recrutement. Il n’active pas le mode intervieweur.
+2. Vérifiez la valeur effective de **Interviewer Mode**. Par défaut, le mode est activé pour le canal CATI enregistré et désactivé pour Online. Cochez ou décochez la case pour définir une exception sur ce lien. L’exception est enregistrée immédiatement et s’applique aux nouvelles entrevues. Pour l’enlever, choisissez **Use default**. Une entrevue reprise conserve son mode initial.
 
-**Réglage du mode intervieweur sur un lien CATI**
+   L’exemple montre un lien CATI dont le mode intervieweur a été désactivé au moyen d’une exception. **Use default** rétablit le réglage du canal. *Interface d’administration en anglais.*
 
-<img src="/images/review/interviewer-mode-link-default-en-desktop.png" alt={"Le mode Interviewer Mode est coché par défaut pour un lien CATI."} width={720} />
+   <Tabs sync={false}>
+     <Tab title="Ordinateur" id="distribution-interviewer-override-fr-desktop">
 
-La modification s’applique aux nouvelles entrevues. Une entrevue reprise conserve son mode initial. Ouvrez la distribution et transmettez le lien aux intervieweurs. Utilisez un lien ordinaire distinct pour les réponses autoadministrées. Consultez [Create and manage direct respondent links](/en/fieldwork/manage-direct-links) (en anglais).
+       <img src="/images/review/distributions-release-interviewer-override-en-desktop.png" alt={"Le lien CATI affiche Interviewer Mode désactivé, la mention Custom override et le lien Use default."} width={750} />
+
+     </Tab>
+     <Tab title="Téléphone" id="distribution-interviewer-override-fr-phone">
+
+       <img src="/images/review/distributions-release-interviewer-override-en-phone.png" alt={"Sur un téléphone, le lien Use default apparaît à côté de l’exception pour le canal CATI."} width={304} />
+
+     </Tab>
+   </Tabs>
+
+3. Ouvrez la distribution et transmettez le lien aux intervieweurs. Utilisez un lien ordinaire distinct pour les réponses autoadministrées.
+
+Les liens de campagne ont leur propre réglage **Interviewer Mode** sous **Campaigns**. Pour un fournisseur, modifiez le réglage dans la connexion, puis choisissez **Save connection**. Ces réglages par lien sont distincts des notes et de l’identifiant du sondage dans **Configure Interviewer Mode**. Consultez [Create and manage direct respondent links](/en/fieldwork/manage-direct-links) (en anglais).
 
 Avant de saisir des réponses, vérifiez le titre du panneau. Une entrevue réelle enregistre des réponses de collecte qui peuvent remplir des quotas. Les séances de test et d’aperçu servent à pratiquer. Les réponses de test ne remplissent pas les quotas.
 
