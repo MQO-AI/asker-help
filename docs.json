@@ -293,6 +293,9 @@
           {
             "group": "Administration",
             "pages": [
+                "en/administration/find-project-access-in-accounts",
+                "en/administration/manage-project-access",
+                "en/administration/give-a-team-project-access",
               "en/administration/manage-tracking-sets",
               "en/administration/manage-translation-preferences",
               "en/administration/open-end-quality-thresholds",
@@ -388,6 +391,7 @@
           {
             "group": "Administration",
             "pages": [
+                "fr/administration/find-project-access-in-accounts",
               "fr/administration/plan-your-asker-subscription",
               "fr/get-started/hub-admin-dashboard"
             ]
