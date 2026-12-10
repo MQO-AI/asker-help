@@ -21,22 +21,33 @@ In this example, a follow-up appears only for someone who uses the library. Put 
 1. Add a **Single select** question: “Do you use the library?” Add **Yes** and **No** choices, then save the question.
 2. Add an **Open end** question after it: “How could library services improve?” Save the question.
 3. On the follow-up question card, select **Add Visibility Rule**. If a rule already exists, select **Visibility Rules**.
-4. Set **Target** to the library-use question, **Operator** to **is**, and **Value** to **Yes**. The target is the question or value the condition checks. Select **Save** for the rule, then **Save Draft**.
+4. Under **Question or variable**, choose the library-use question. Set **Operator** to **is** and **Value** to **Yes**. Select **Save** for the rule, then **Save Draft**.
 5. Preview the page. Select **Yes** and check that the follow-up appears. Enter an answer, then change the source answer to **No**. The follow-up disappears and its answer is removed.
 
-If the source question is unavailable in **Target**, check that it comes before the follow-up and has been saved. If the follow-up does not appear, reopen its rule and check the target, operator, and value.
+If the source question is missing from the selector, check that it comes before the follow-up and has been saved. If the follow-up does not appear, reopen its rule and check the target, operator, and value.
 
 ## Show a page, question, row, or option conditionally
 
 1. Open the page settings and select **Edit visibility logic**. For a question, select **Add Visibility Rule**, or **Visibility Rules** if a rule already exists. For a row or option, select **Edit display rules**.
-2. Select a **Target**, an **Operator**, and a **Value**. Use **+ Condition** to add a condition.
+2. Under **Question or variable**, select what the condition checks. Then set an **Operator** and a **Value**. Use **+ Condition** to add a condition.
 3. Use **AND** when all conditions in a group must match, or **OR** when any can match. Use **+ Group** for a nested combination. When the first group is added around existing root conditions, their operator is kept and the new group is joined with **AND**. Review the complete rule.
 
-   This separate example shows an outdoor-spaces follow-up with a nested rule:
+   This example shows the Library facilities page when the venue is `library` and at least one of the two grouped variable conditions matches.
 
-   <img src="/images/review/logic-editor-en-desktop.png" alt={"Nested question visibility rule: show the outdoor follow-up when Outdoor spaces is chosen and visit frequency matches either monthly option."} width={760} />
+   <Tabs sync={false}>
+     <Tab title="Desktop" id="distribution-nested-visibility-desktop">
 
-4. For page visibility, select **Save Logic**. For question, row, or option visibility, select **Save**. Save the page or question settings where applicable, then select **Save Draft**.
+       <img src="/images/review/distributions-release-nested-rule-en-desktop.png" alt={"A page condition requires distribution.venue to be library. An AND joins it to a group that checks query.region or static.study."} width={750} />
+
+     </Tab>
+     <Tab title="Phone" id="distribution-nested-visibility-phone">
+
+       <img src="/images/review/distributions-release-nested-rule-en-phone.png" alt={"The same rule on a phone shows all three conditions, the AND and OR grouping, and Save."} width={262} />
+
+     </Tab>
+   </Tabs>
+
+4. In **Page settings**, select **Save Logic**. If you opened the inline visibility editor from a page, question, row, or option, select **Save**. Save the page or question settings where applicable, then select **Save Draft**.
 
 Page visibility uses answers from earlier pages. Question, row, and option visibility can also use eligible respondent-entered answers from earlier questions on the same page. The follow-up can appear as the respondent changes that answer, without submitting the page. If it becomes hidden, its answer is removed. Hidden rows and options are also removed from the answer.
 
@@ -50,12 +61,14 @@ In the separate outdoor-spaces example, the follow-up appears on the matching pa
 
 <img src="/images/review/logic-respondent-nonmatch-en-phone.png" alt={"The non-matching phone survey path omits the conditional outdoor-spaces follow-up."} width={390} />
 
+To build a condition from a URL parameter, a per-link value, or a fixed value, [configure a distribution variable](../fieldwork/configure-distribution-variables#use-the-value-in-a-builder-condition).
+
 ## Use TEST in a condition
 
 Use **Response context** → **TEST** to show content or choose a page action based on whether the response is a Test session. For example, to show a question only during a test:
 
 1. On the question card, select **Add Visibility Rule**.
-2. Under **Target**, choose **TEST** in **Response context**. Set **Operator** to **is** and **Value** to **True**.
+2. Under **Question or variable**, choose **TEST** in **Response context**. Set **Operator** to **is** and **Value** to **True**.
 3. Select **Save**, then **Save Draft**. When the changes are ready, publish a version and [open a Test session](../fieldwork/activate-distribution#test-a-published-distribution) on an eligible distribution. Check that the question appears.
 4. Check the saved draft in full **Preview**. The question should be hidden there.
 
@@ -63,11 +76,24 @@ Use **Response context** → **TEST** to show content or choose a page action ba
 
 ## Route after a page
 
-<img src="/images/review/survey-routing-action-en-desktop.png" alt={"Screened out Page Action showing its message destination and condition on the fictional early-finish choice."} width={760} />
-
 1. In **Page actions**, select **Add page action** and choose an **Action type**.
 2. For **Jump to page**, choose a **Target page**. Other outcomes include **Complete**, **Screened out**, **Cleaned out**, and **Over quota**. For example, select **Complete**, choose **Show a message** under **Destination**, and enter a thank-you message.
-3. Add the conditions, select **Save action**, and select **Save Draft**.
+3. Add the conditions. This separate example uses **Screened out** with **Normal survey handling** when `distribution.venue` is `outside-area`.
+
+   <Tabs sync={false}>
+     <Tab title="Desktop" id="distribution-screened-out-action-desktop">
+
+       <img src="/images/review/distributions-release-screened-out-action-en-desktop.png" alt={"The Screened out action shows Normal survey handling, the distribution.venue condition, and Save action."} width={750} />
+
+     </Tab>
+     <Tab title="Phone" id="distribution-screened-out-action-phone">
+
+       <img src="/images/review/distributions-release-screened-out-action-en-phone.png" alt={"On a phone the destination and outside-area condition are stacked above Save action."} width={262} />
+
+     </Tab>
+   </Tabs>
+
+4. Select **Save action**, then select **Save Draft**.
 
 Page actions run after submission and can use eligible answers and computed values from the current page or earlier pages. An action on a quota assignment's trigger page can use its assignment after submission. An author-defined **Over quota** action records that outcome. Automatic capacity enforcement is configured through quotas.
 

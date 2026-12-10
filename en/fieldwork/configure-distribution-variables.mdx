@@ -1,0 +1,92 @@
+---
+title: "Set up variables for survey distribution"
+description: "Read a value from a survey URL, set it per link, or use a fixed value across the survey."
+sidebarTitle: "Distribution variables"
+keywords: ["distribution variables", "URL parameters", "per-link values", "fixed values", "logic", "piping"]
+---
+
+Distribution variables give survey logic and piping information about how a response started. Use them to route people recruited at different venues, read a supplier's URL parameter, or reuse a study label.
+
+{/* Available with */}
+{/* Let Q-bit do it */}
+
+## Choose where the value comes from
+
+1. In your survey, open **Distributions**. Under **Direct links**, select **Manage variables** to open **Variables**.
+2. Choose the group that fits the value you need.
+
+   | Group | Use it when | Example reference |
+   | --- | --- | --- |
+   | **From the URL** | The respondent's link supplies a parameter such as `?region=north`. Use **Add URL variable**, then enter the **URL parameter**. Parameter names are matched without regard to case. | `query.region` |
+   | **Set per link** | Each link needs a value that you control, such as a recruitment venue. Use **Add per-link variable** and enter a **Name**. | `distribution.venue` |
+   | **Fixed for this survey** | Every new response should use the same published value. Use **Add fixed value**, enter a **Name**, and enter the **Value**. | `static.study` |
+
+   <Tabs sync={false}>
+     <Tab title="Desktop" id="distribution-variable-definitions-desktop">
+
+       <img src="/images/review/distributions-release-variable-definitions-en-desktop.png" alt={"The Variables dialog groups URL, per-link, and fixed definitions and shows type and default fields."} width={750} />
+
+     </Tab>
+     <Tab title="Phone" id="distribution-variable-definitions-phone">
+
+       <img src="/images/review/distributions-release-variable-definitions-en-phone.png" alt={"On a phone the URL variable’s parameter and reference sit above its Type and Default fields."} width={340} />
+
+     </Tab>
+   </Tabs>
+
+3. Select a **Type** and, for URL and per-link values, enter a **Default** if you need one. To restrict the value to a list, select **One of a list** in **Type**, open **Allowed values** or **Settings**, and enter comma-separated values such as `hall, library, park`. Then choose a default or fixed value from the list as applicable.
+
+   This separate list example uses `site` and offers three venues.
+
+   <img src="/images/review/distributions-release-variable-allowed-values-en-phone.png" alt={"A per-link variable named site uses One of a list, with hall, library, and park entered in Allowed values."} width={340} />
+
+4. If a URL parameter needs a different name in Builder, open **Internal name** or **Settings**, then enter an **Internal name (optional)**. For example, a link with `?PANEL_REGION=north` can use the reference `query.region`. Use the reference shown beneath the variable when building a rule.
+5. Select **Save** in **Variables**. If auto-save is off, select **Save Draft**. Publish a version when your setup is ready for live responses. Definition changes such as the source, type, default, or allowed list take effect for new live responses after publication.
+
+Avoid putting names or other sensitive information in a survey URL. Use non-identifying values such as a site or recruitment code.
+
+## Save a value for one link
+
+1. In **Distributions**, expand the direct link and open **Link settings**, then find **Values for this link**. A campaign that has an eligible link can also show **Values for this link** when you expand its row under **Campaigns**.
+2. For a declared per-link variable, enter the value for this link. For example, enter `library` for `distribution.venue` on your library recruitment link.
+3. Select **Save values**. For a published variable definition, the saved override applies to new responses on that link. People who already started keep the value recorded for their response.
+
+   <Tabs sync={false}>
+     <Tab title="Desktop" id="distribution-link-values-desktop">
+
+       <img src="/images/review/distributions-release-link-values-en-desktop.png" alt={"Values for this link shows a saved library override for distribution.venue, a draft default for wave, and Reset to default."} width={750} />
+
+     </Tab>
+     <Tab title="Phone" id="distribution-link-values-phone">
+
+       <img src="/images/review/distributions-release-link-values-en-phone.png" alt={"On a phone the saved library override and Reset to default appear above the next field's draft default."} width={340} />
+
+     </Tab>
+   </Tabs>
+
+To remove the override, choose **Reset to default** or **Clear value**, then select **Save values**. A blank override or a value outside the published type or list uses the published default. If there is no published default, the value stays blank. The **Draft default** shown in the editor can differ from the default in the published version.
+
+## Use the value in a Builder condition
+
+For example, show a **Library facilities** page to people who enter through the link with the `library` override. Add that override and prepare a second link with a different venue so you can check both paths.
+
+1. Open the page in **Survey Builder**. In **Page settings**, select **Edit visibility logic** and add a condition.
+2. Open the **Question or variable** selector. Select **Set per link**, then choose `distribution.venue`. For the other types, use **From the URL** or **Fixed for this survey**.
+3. Set the operator to **is** and the value to `library`. Save the logic and the draft. Publish the changes when the survey is ready.
+
+   <Tabs sync={false}>
+     <Tab title="Desktop" id="distribution-builder-variable-picker-desktop">
+
+       <img src="/images/review/distributions-release-variable-picker-en-desktop.png" alt={"The Select Target dialog has Set per link selected and lists distribution.venue and distribution.wave."} width={520} />
+
+     </Tab>
+     <Tab title="Phone" id="distribution-builder-variable-picker-phone">
+
+       <img src="/images/review/distributions-release-variable-picker-en-phone.png" alt={"On a phone the source buttons sit above the per-link variables in Select Target."} width={340} />
+
+     </Tab>
+   </Tabs>
+
+4. Open a [Test session](./activate-distribution#test-a-published-distribution) from each eligible published link. Start a fresh response on each link. Check that **Library facilities** appears only for the library value. If the variable has a default, also check a fresh response without the override where applicable.
+
+You can also [pipe a declared variable into text](../surveys/pipe-answers-and-choices). For more on visibility and routing, see [Build display logic and page actions](../surveys/display-logic-and-page-actions).

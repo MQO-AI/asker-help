@@ -88,10 +88,6 @@ For a non-default link, save the label and slug before choosing **Freeze URL**. 
 
 ## Set link variables
 
-<img src="/images/review/distribution-variables-current.png" alt={"Variables dialog with controls for query parameters, distribution variables, and static values."} width={760} />
-
-Use **Manage variables** to declare a distribution variable, then publish the survey after adding or changing that declaration. Enter a value in the expanded link's **Distribution variables** and choose **Save**. The saved link value applies to new responses; responses already started keep the value recorded when they entered.
-
-For example, set a declared `channel` variable to `telephone` on one link and `online` on another. Survey logic can then use the link's recorded value. Test both paths before fielding.
+To pass a different value through each link, define a per-link variable in the survey draft, publish the definition, and save the value on the link. See [Configure distribution variables](./configure-distribution-variables) for the steps and examples.
 
 If a link does not open, check the survey's distribution status, the **Link closed** badge, and whether the survey is archived. If a variable does not affect a live response as expected, check that its declaration was published and its value was saved on the intended link.

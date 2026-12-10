@@ -22,6 +22,8 @@ Use a hidden variable to capture a value supplied in a survey URL. Use a compute
 
 To copy a text or numeric answer, use a computed variable with **Reference** and a compatible result type. To turn a selected answer into a result option, use **Map answers**.
 
+To use the same URL parameter across Builder rules or to use a value set on a distribution link, [declare a distribution variable](../fieldwork/configure-distribution-variables).
+
 ## Calculate a value
 
 1. Add a **Computed variable** item. Under **How is the result calculated?**, select a calculation.
@@ -63,7 +65,7 @@ Suppose an earlier **Single select** question called **Library use** has **Yes**
 5. Select **No** and check that the result is **Other** and no rule matched. Select **No sample value** to check the fallback for a missing answer.
 6. Select **Save question**, then **Save Draft**.
 7. On a page after the computed variable, add an **Open end** question: “How could library services improve?” Save the question.
-8. On that question card, select **Add Visibility Rule**. Set **Target** to **Library category**, **Operator** to **is**, and **Value** to `Library user`. Select **Save**, then **Save Draft**.
+8. On that question card, select **Add Visibility Rule**. Under **Question or variable**, choose **Library category**. Set **Operator** to **is** and **Value** to `Library user`. Select **Save**, then **Save Draft**.
 9. Run a [full survey preview](./preview-and-test). Answer **Yes** to Library use and check that the follow-up appears. Start a fresh preview, answer **No**, and check that it does not appear.
 
 The variable itself is not shown to respondents. If the follow-up does not behave as expected, check its visibility rule. Then reopen the variable and check the source, rule order, and **OTHERWISE** value.
