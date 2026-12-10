@@ -12,24 +12,69 @@ An email campaign invites a sample, the people selected to receive a survey invi
 
 ## Create the campaign
 
-1. Open **Campaigns**. You can also start from the survey's **Distributions** tab.
-2. Choose **New campaign**.
-3. Under **Start from**, choose **Blank campaign** or a saved template.
-4. Enter a **Campaign name**.
-5. For a blank campaign, enter a **Sender name**, or leave it blank to use the organization name.
-6. Select the **Survey** if it is not already shown.
+1. Open the survey and choose **Distributions**. In **Campaigns**, choose **New campaign**.
 
-   The **New campaign** form is ready to create once you have entered a name and selected a survey.
+   <Tabs sync={false}>
+     <Tab title="Desktop" id="distribution-campaign-list-desktop">
 
-   <img src="/images/review/campaign-new-campaign-en.png" alt={"New campaign dialog with Blank campaign selected, Community Spaces invitations as the campaign name, and Community Spaces Survey selected."} width={520} />
+       <img src="/images/review/distributions-release-campaign-list-en-desktop.png" alt={"The expanded Campaigns section lists two campaigns with suggested next actions and a New campaign button."} width={750} />
 
-7. Choose **Create campaign**. The campaign opens on **Overview**.
+     </Tab>
+     <Tab title="Phone" id="distribution-campaign-list-phone">
 
-If **Create campaign** is unavailable, check that a name and survey are selected. If creation reports an error, read the message and resolve it before retrying.
+       <img src="/images/review/distributions-release-campaign-list-en-phone.png" alt={"On a phone the Campaigns list shows the New campaign button and separate next actions on each campaign card."} width={340} />
+
+     </Tab>
+   </Tabs>
+
+2. Under **Start from**, choose **Blank campaign** or a saved template when available.
+3. Enter a **Campaign name**.
+4. For a blank campaign, enter a **Sender name**, or leave it blank to use the organization name.
+5. Check the **Survey** shown in the form. When starting from a survey, it is fixed to that survey.
+
+   <Tabs sync={false}>
+     <Tab title="Desktop" id="distribution-fixed-campaign-form-desktop">
+
+       <img src="/images/review/distributions-release-campaign-new-en-desktop.png" alt={"The New campaign form shows Community spaces 2026 as the fixed survey, with Create campaign below."} width={550} />
+
+     </Tab>
+     <Tab title="Phone" id="distribution-fixed-campaign-form-phone">
+
+       <img src="/images/review/distributions-release-campaign-new-en-phone.png" alt={"On a phone the read-only survey name appears above Create campaign."} width={340} />
+
+     </Tab>
+   </Tabs>
+
+6. Choose **Create campaign**. The campaign opens on **Sample / recipients**. Nothing has been sent.
+
+   The survey name and **Back to Distributions** stay above the recipient list.
+
+   <Tabs sync={false}>
+     <Tab title="Desktop" id="distribution-campaign-recipients-desktop">
+
+       <img src="/images/review/distributions-release-campaign-recipients-en-desktop.png" alt={"The new campaign opens on Sample / recipients with no recipients and the survey name beside Back to Distributions."} width={750} />
+
+     </Tab>
+     <Tab title="Phone" id="distribution-campaign-recipients-phone">
+
+       <img src="/images/review/distributions-release-campaign-recipients-en-phone.png" alt={"On a phone the survey name and Back to Distributions appear above the Sample / recipients controls."} width={340} />
+
+     </Tab>
+   </Tabs>
+
+You can also open **Campaigns** from the main navigation and choose **New campaign**. There, select the survey in the form. A campaign started from the main navigation opens on **Overview**.
+
+The **New campaign** form below was opened from the main **Campaigns** page, where the survey is selected in the form.
+
+<img src="/images/review/campaign-new-campaign-en.png" alt={"New campaign dialog opened from Campaigns, with Blank campaign selected, Community Spaces invitations as the campaign name, and Community Spaces Survey selected."} width={520} />
+
+If **Create campaign** is unavailable, check that a name and survey are present. If creation reports an error, read the message and resolve it before retrying.
+
+For a campaign opened from **Distributions**, the survey name remains at the top as you work. Choose **Back to Distributions** to return to the survey with its **Campaigns** list expanded.
 
 ## Choose the respondent link mode
 
-On **Overview**, choose the **Respondent link** mode before adding recipients. It cannot be changed once recipients have been added.
+Open **Overview** and choose the **Respondent link** mode before adding recipients. It cannot be changed once recipients have been added.
 
 - **Unique link per respondent** gives each recipient a tracked link and connects their response to their contact.
 - **Shared link** gives everyone the same link. Responses are counted but are not tied to individual contacts.
@@ -50,6 +95,8 @@ When the survey is published, live, and has an eligible open campaign distributi
 
 To save a reusable configuration, open an existing campaign and choose **Save as template**. Save any pending edits first. A template copies saved messages, design, sender and footer settings, follow-up timing, and quiet hours. It does not copy recipients, responses, sending history, or launch dates. Review wording, images, fixed links, sample fields, and translations for the new survey.
 
-Continue with [contacts and sample](./prepare-contacts-and-sample), then [design the emails](./design-campaign-emails). Publishing the survey, making distribution **Live**, and creating a campaign do not send invitations. When the survey is published, distribution is **Live**, and the sample and messages are ready, set **Send invite at** and choose **Schedule**, or choose **Send invite now** on the campaign’s **Send** tab. Follow [schedule and send](./schedule-and-send-a-campaign) to review the send plan.
+After choosing the link mode, use **Sample / recipients** to [add the sample](./prepare-contacts-and-sample), **Templates** to prepare messages, and **Send** to review sending options. Use **Design** for email branding and **Overview** to monitor the campaign. The suggested next action can help you return to the next step, but review the recipients, messages, and sending approval yourself.
+
+Publishing the survey, making distribution **Live**, and creating a campaign do not send invitations. When the survey and campaign are ready, follow [schedule and send](./schedule-and-send-a-campaign) to review and send an invitation. For text messages, see [send an SMS invitation](./send-an-sms-invitation).
 
 Once respondents begin, [monitor starts and completions](../reports-analysis/monitor-fieldwork).
