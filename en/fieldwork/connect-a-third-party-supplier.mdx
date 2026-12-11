@@ -53,3 +53,30 @@ If the supplier sends no IDs, leave the incoming ID parameter blank. For every c
 A Page Action, normal completion, or quota-full exit can use the originating supplier's return. The effective common and outcome-specific parameters are included in the return URL. Respondents who have already entered keep the routing settings saved with their response. If no return URL is configured for an outcome, the respondent sees a default exit message. See [Screen and route survey respondents](./screen-and-route-respondents) and [Share selected quota progress](./share-quota-progress).
 
 Before fielding, [test supplier entry and return destinations](./test-supplier-returns).
+
+## Set a value for this supplier link
+
+Set a per-link value when responses from this supplier should start with a specific value. For example, give a regional panel the value **west** so you can use it in survey logic or quotas.
+
+1. In **Distributions**, open **Manage variables** and [define the variable under Set per link](./configure-distribution-variables#choose-where-the-value-comes-from). Publish the survey version if you added or changed the variable definition.
+2. Under **Supplier connections**, select **Edit** on the connection, or **Add connection** if you are setting up a new one.
+3. Under **Values for this link**, enter **west** for the **region** variable. Only variables defined under **Set per link** appear here.
+
+   <Tabs sync={false}>
+     <Tab title="Desktop" id="supplier-link-values-desktop">
+
+       <img src="/images/review/supplier-link-values-en-desktop.png" alt="The supplier connection editor shows west as an unsaved region override, with Reset to default and Save connection visible." width={686} />
+
+     </Tab>
+     <Tab title="Phone" id="supplier-link-values-phone">
+
+       <img src="/images/review/supplier-link-values-en-phone.png" alt="On a phone, west is entered under Values for this link, just above Save connection." width={350} />
+
+     </Tab>
+   </Tabs>
+
+4. Select **Save connection**. Reopen **Edit** and check that the field shows **Saved override**.
+
+The saved value applies to new responses that start on this link as soon as you save the connection, if the variable definition is already published. Respondents who resume an existing response keep the value from when they started.
+
+To remove the override, choose **Reset to default**, or **Clear value** if there is no default, then select **Save connection**. A blank or invalid value uses the published default, if there is one. The editor may show a draft default that differs from the published value.
