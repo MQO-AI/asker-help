@@ -33,7 +33,7 @@ Choose whether the target counts **Completed respondents only** or **In-progress
 *A quota target and its membership conditions.*
 
 1. Select **Add quota**. Enter a **Label** and select **Target type**: **Number of responses** or **Percentage of total target**. A new quota starts at 100 responses and inherits the survey defaults.
-2. Under **Who belongs in this quota?**, build the conditions for the group. For example, a regional quota can match a specific region answer. Conditions are checked after each submitted page as soon as they can be decided.
+2. Under **Who belongs in this quota?**, build the conditions for the group. For example, a regional quota can match a specific region answer. Conditions are checked after each submitted page as soon as they can be decided. A quota can also use a [distribution variable](./configure-distribution-variables#choose-values-for-a-condition). Choose a single value for equality or select multiple values for a membership condition.
 3. If needed, override **When the target is reached** and **Responses counted toward this target**. A quota that stops respondents needs a positive target. A percentage also needs **Total target responses**.
 4. For a stopping quota, optionally choose **Use a different exit for this quota** and configure its message or destination. Otherwise, the **Default full-quota exit** applies. Tracking-only quotas continue collecting.
 5. Select **Save quota**. An ordinary quota is ready at this step and counts qualifying responses according to its own rules. Repeat for other independent quotas, and test the rules and exits with synthetic responses.
