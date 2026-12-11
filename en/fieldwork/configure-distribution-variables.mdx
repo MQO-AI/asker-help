@@ -72,7 +72,6 @@ For example, show a **Library facilities** page to people who enter through the 
 
 1. Open the page in **Survey Builder**. In **Page settings**, select **Edit visibility logic** and add a condition.
 2. Open the **Question or variable** selector. Select **Set per link**, then choose `distribution.venue`. For the other types, use **From the URL** or **Fixed for this survey**.
-3. Set the operator to **is** and the value to `library`. Save the logic and the draft. Publish the changes when the survey is ready.
 
    <Tabs sync={false}>
      <Tab title="Desktop" id="distribution-builder-variable-picker-desktop">
@@ -87,6 +86,30 @@ For example, show a **Library facilities** page to people who enter through the 
      </Tab>
    </Tabs>
 
+3. Set the operator to **is** and choose or enter `library` as the value. Save the logic and the draft. Publish the changes when the survey is ready.
+
 4. Open a [Test session](./activate-distribution#test-a-published-distribution) from each eligible published link. Start a fresh response on each link. Check that **Library facilities** appears only for the library value. If the variable has a default, also check a fresh response without the override where applicable.
+
+## Choose values for a condition
+
+- **One of a list** offers the exact values saved in the variable definition. Choose one for **is**, or select several for **is one of** or **is not one of**. For example, set the venue to **is one of** and select `library` and `park` to match either venue.
+- Open text, number, and date variables can suggest the draft default or fixed value. A **Set per link** variable can also suggest valid overrides from saved links you can access in this survey. For a single value, choose **Custom value…** to enter a different one. For several values, use **Enter other values** and separate them with commas. If no suggestions appear, enter the value directly.
+- A rule can still show a saved value that was removed from the variable definition. Review the rule if the survey should now use a different value. For a Builder rule matching a value that contains a comma, use **is** and select or enter that full value.
+
+
+The first condition enters `community-centre` for the venue. The second opens **Values** for **is one of** and selects `urban` and `rural` for the district.
+
+<Tabs sync={false}>
+  <Tab title="Desktop" id="distribution-condition-values-desktop">
+
+    <img src="/images/review/distributions-release-condition-values-en-desktop.png" alt={"The desktop rule has a custom venue value and an open district list with urban and rural checked."} width={740} />
+
+  </Tab>
+  <Tab title="Phone" id="distribution-condition-values-phone">
+
+    <img src="/images/review/distributions-release-condition-values-en-phone.png" alt={"On a phone, the custom venue condition is above the district condition and its open list of checked values."} width={267} />
+
+  </Tab>
+</Tabs>
 
 You can also [pipe a declared variable into text](../surveys/pipe-answers-and-choices). For more on visibility and routing, see [Build display logic and page actions](../surveys/display-logic-and-page-actions).
