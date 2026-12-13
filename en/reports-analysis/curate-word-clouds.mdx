@@ -1,20 +1,71 @@
 ---
-title: "Curate a written-answer word cloud"
+title: "Review top phrases and word clouds"
 description: "Review phrase lengths and spelling groups without changing original answers."
 sidebarTitle: "Word clouds"
 keywords: ["word cloud", "phrases", "spelling", "AI cleanup", "written answers"]
 ---
 
-A word cloud summarizes frequently used words or phrases in written answers for a report.
+**Top phrases** ranks recurring phrases in written survey answers. **Word cloud** shows the same phrases with larger text for more frequent phrases.
 
 {/* Available with */}
 {/* Let Q-bit do it */}
 
-Report authors can adjust one in the chart settings of a standard report. A phrase group combines spelling variants under one chosen display label. For example, group “community centre” and “community center” under “community centre”, then check the result against the written answers and its base.
+## Read Top phrases and Word cloud
 
-1. Choose **Phrase length**: **Single words**, **Up to two words**, or **Up to three words**. The initial choice is up to three words.
-2. Optionally enter phrases under **Exclude phrases, one per line**, or limit the view with **Only show these phrases, one per line**.
-3. Under **Spelling and phrase groups**, add groups manually or choose **AI cleanup** for suggestions. Review each suggested display label and variant before accepting or editing it. AI cleanup uses the chart's filters and needs at least 20 written answers.
-4. Choose **Use chart settings**, then **Apply changes** and **Save** the report. Each phrase or combined term counts once per respondent using the selected weights, even if that person mentions it more than once. The count is not the total number of mentions.
+Open the written-answer chart in a standard report and select **Top phrases** or **Word cloud**. Use Top phrases to check the exact share and count. A phrase counts once per respondent, even if that person uses it several times. Different phrases can appear in the same answer, so their percentages can overlap.
 
-The original answers remain unchanged. Phrase grouping helps make a cloud readable. It does not replace a thematic coding review. **Include these words in the published report** starts off. If selected, public results remain subject to the report's minimum-base rules. Check the shared view before sending a link.
+<Tabs sync={false}>
+  <Tab title="Desktop" id="reports-walk-ranked-desktop">
+
+    <img src="/images/review/reports-walk-ranked-desktop-en.png" alt="A ranked list shows phrases about sidewalks, crossings, and snow with counts and shares of 100 written answers." width={710} />
+
+  </Tab>
+  <Tab title="Phone" id="reports-walk-ranked-phone">
+
+    <img src="/images/review/reports-walk-ranked-phone-en.png" alt="A ranked list shows phrases about sidewalks, crossings, and snow with counts and shares of 100 written answers." width={350} />
+
+  </Tab>
+</Tabs>
+
+Check the valid written-answer base. In the unweighted example, 19 of 100 respondents (19%) used “repair cracked sidewalks.” In the weighted example, its weighted share is 16.67%, while **Respondents (n)** still shows the 19 actual respondents.
+
+<img src="/images/review/reports-walk-weighted-share-desktop-en.png" alt="Ranked phrases show frequency-adjusted percentages beside the actual number of respondents." width={750} />
+
+## Review and refine phrases
+
+1. Open the chart’s **Settings**. Choose **Single words**, **Up to two words**, or **Up to three words** under **Phrase length**. Use the exclusion and inclusion fields to adjust which phrases appear.
+2. Under **Spelling and phrase groups**, add a group manually or select **AI cleanup** for suggested groups. Review the current chart population before requesting suggestions. AI cleanup needs at least 20 written answers.
+
+   <Tabs sync={false}>
+     <Tab title="Desktop" id="reports-walk-phrase-settings-desktop">
+
+       <img src="/images/review/reports-walk-phrase-settings-desktop-en.png" alt="The written-answer chart settings show the Spelling and phrase groups controls and the AI cleanup button." width={740} />
+
+     </Tab>
+     <Tab title="Phone" id="reports-walk-phrase-settings-phone">
+
+       <img src="/images/review/reports-walk-phrase-settings-phone-en.png" alt="The written-answer chart settings show the Spelling and phrase groups controls and the AI cleanup button." width={350} />
+
+     </Tab>
+   </Tabs>
+
+3. Review each suggested display label and the variants it combines. Select the groups you want and choose **Use selected groups**. For example, combine “repair cracked sidewalks” and “broken sidewalks” if the label represents both. Keep phrases separate when a difference in wording changes the meaning.
+
+   <Tabs sync={false}>
+     <Tab title="Desktop" id="reports-walk-cleanup-review-desktop">
+
+       <img src="/images/review/reports-walk-cleanup-review-desktop-en.png" alt="The cleanup review shows a suggested Sidewalk repairs phrase group awaiting the researcher’s choice." width={740} />
+
+     </Tab>
+     <Tab title="Phone" id="reports-walk-cleanup-review-phone">
+
+       <img src="/images/review/reports-walk-cleanup-review-phone-en.png" alt="The cleanup review shows a suggested Sidewalk repairs phrase group awaiting the researcher’s choice." width={350} />
+
+     </Tab>
+   </Tabs>
+
+4. Select **Use chart settings**, then **Apply changes** and **Save** as applicable. Check the result and its base. Phrase edits change what appears in the report. The original written answers stay as submitted.
+
+## Include phrases in a shared report
+
+**Include these words in the published report** starts off. Enable it only after reviewing the terms intended for recipients. Minimum public bases and phrase thresholds still apply. Choose **Save**, then [update the shared report](./share-standard-report) to verify what recipients can see.

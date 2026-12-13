@@ -18,7 +18,8 @@ The chart chooser offers visualizations suited to the selected survey question a
 
 | Question or data | Examples of report views |
 | --- | --- |
-| Written answer | Word cloud and response-length distribution. |
+| Written answer | [Top phrases and Word cloud](./curate-word-clouds), plus response-length distribution. |
+| Computed number, category, or text | Summary charts for eligible computed values. For text, use length or a named grouping rule where offered. |
 | Numeric or derived age | Numeric KPIs, histogram, mean by segment, and trend. |
 | Single choice | Donut, horizontal bar, histogram, and stacked results by segment. |
 | Multi-choice | Selection rate, selection histogram, stacked results by segment, and segment heatmap. |
@@ -28,6 +29,29 @@ The chart chooser offers visualizations suited to the selected survey question a
 | Slider, slider list, continuous sum, or semantic differential | Spectra, distributions, KPIs, or trends as supported by the question. |
 | Rank | Summary, distribution, and heatmap. |
 | MaxDiff or conjoint | Experiment summaries and model results. See [experiment results](./interpret-experiment-results). |
+
+## Report on a computed variable
+
+Use a computed variable when you want to report on a derived result, such as walking frequency calculated from a survey answer. Reports use the stored values associated with published survey versions.
+
+1. In the report, select **Add questions or variables**. Under **Computed variables**, choose the variable, such as **Walking frequency**.
+
+   <Tabs sync={false}>
+     <Tab title="Desktop" id="reports-walk-computed-chooser-desktop">
+
+       <img src="/images/review/reports-walk-computed-chooser-desktop-en.png" alt="The report chart picker offers the computed Walking frequency variable." width={740} />
+
+     </Tab>
+     <Tab title="Phone" id="reports-walk-computed-chooser-phone">
+
+       <img src="/images/review/reports-walk-computed-chooser-phone-en.png" alt="The report chart picker offers the computed Walking frequency variable." width={350} />
+
+     </Tab>
+   </Tabs>
+
+2. Select a chart type offered for that output. Apply the changes and open **View chart data** to check the counts and base. In the example, 60 of 100 responses (60%) are **Frequent** and 40 of 100 (40%) are **Occasional**. Eligible computed values can also [define comparison groups](./filter-compare-and-weight#compare-using-a-computed-variable).
+
+   <img src="/images/review/reports-walk-computed-result-desktop-en.png" alt="The Walking frequency data table lists 60 frequent walkers and 40 occasional walkers." width={640} />
 
 ## Read rating-grid and ranking charts
 

@@ -12,11 +12,11 @@ A standard report is a saved definition of survey questions, charts, population,
 
 Analysts can create one from a survey's **Reports** tab. A report is separate from a response-data export and from a shared snapshot.
 
-The completed response count shows completed responses before the report population filter. **In report population** is the number included after that filter. A chart's base is the number of responses included in that chart, which can be smaller if some people did not answer the question or if the chart has its own filter.
+The completed response count shows completed Live responses before the report population filter. It excludes responses still in progress and responses from Test sessions or Preview. **In report population** is the number included after that filter. A chart's base is the number of responses included in that chart, which can be smaller if some people did not answer the question or if the chart has its own filter.
 
 ## Create a first report
 
-For example, use the fictional community spaces survey from [Start a survey](../surveys/start-a-survey), after an eligible completed fieldwork response has been recorded. Use a synthetic survey and follow your organization's process for keeping test results separate from customer data. Responses from Test sessions do not fill live quotas and can be treated differently from fieldwork responses.
+For example, use the fictional community spaces survey from [Start a survey](../surveys/start-a-survey), after an eligible completed fieldwork response has been recorded. Use a synthetic survey and follow your organization's process for keeping test results separate from customer data. Use a completed Live response for this report example. Test and Preview responses stay outside the report population.
 
 1. Open the survey.
 2. Select **Reports**.
@@ -37,11 +37,13 @@ For example, use the fictional community spaces survey from [Start a survey](../
 
 8. If results are still being prepared, wait or use **Refresh**. Check the displayed error if calculation fails.
 
-If the only included completed response answered Library, the example result is 1 of 1 responses (100%) for Library. A single synthetic response checks that the path works. It does not describe a wider population. If the expected response is missing, check its status in [Responses](./review-survey-responses), the report population, and the chart base. Preview responses and fieldwork responses can be treated differently.
+If the only included completed response answered Library, the example result is 1 of 1 responses (100%) for Library. A single synthetic response checks that the path works. It does not describe a wider population. If the expected response is missing, check its status in [Responses](./review-survey-responses), the report population, and the chart base. Check that the response was completed through a Live link.
 
 ## Change the report
 
-1. Add, repeat, reorder, or remove chart blocks, and use sections to organize the results. A block can inherit its title from the question or use a custom title.
+1. Add, repeat, reorder, or remove chart blocks. Under **Controls**, use **Layout and presentation** to add a section. Name it to tell readers what the charts cover. In a chart’s **Settings**, choose its section or give it a shorter title.
+   <img src="/images/review/reports-walk-section-desktop-en.png" alt="A section called Walking priorities introduces the chart with an observation about the tied top choices." width={760} />
+
 2. Set the report population and, when needed, a comparison or weighting scheme. See [filter, compare, and weight results](./filter-compare-and-weight).
 3. If **Apply changes** is shown, select it to calculate the working definition. While calculation runs, charts show the last applied results.
 4. Check the updated result and its bases.
@@ -51,3 +53,23 @@ If the only included completed response answered Library, the example result is 
 The report list also offers actions to duplicate, set a default, or delete a report. Check the selected report before deletion. If results are still calculating, the last applied results remain visible. If a save conflict or error occurs, choose **Keep working copy** to download the working JSON, then choose **Reload saved report** and reconcile them before saving again.
 
 Saving the definition does not update a shared snapshot. For recipients, follow [publish and share a report](./share-standard-report).
+
+
+## Show question identifiers
+
+In **Controls → Layout and presentation**, select **Show Question IDs** to show the survey key alongside each chart title. New reports start with this setting selected. An existing or duplicated report keeps its saved behaviour. A chart that follows the report updates when you change the setting. A chart explicitly set to **Show** or **Hide** keeps its own setting.
+
+<img src="/images/review/reports-walk-report-default-desktop-en.png" alt="The report controls show the checked Show Question IDs setting." width={760} />
+
+Use [Question identifier in chart settings](./choose-and-download-report-charts#choose-what-a-chart-shows) to set an exception for a single chart.
+
+## Edit several charts at once
+
+1. In **Controls**, open **Find and edit charts**. Search by title or question identifier. Select the charts to change, then check the selected count. It includes selections outside the current search.
+2. Under **Change**, choose a setting such as **Width** or **Question ID**. Choose the new value and select **Preview change**. Check which charts can use the setting and why any will be skipped.
+
+   <img src="/images/review/reports-walk-selected-preview-desktop-en.png" alt="The bulk edit preview shows one eligible chart and one skipped phrase chart." width={277} />
+
+3. Select **Apply change**. Use **Undo last bulk edit** while the action is available if you need to reverse it. Review the result. If the report asks you to **Apply changes** to recalculate it, do that before you **Save**.
+
+**Save** keeps the report definition. To refresh the version recipients see, use [Update shared report](./share-standard-report).
