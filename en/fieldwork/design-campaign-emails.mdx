@@ -12,7 +12,7 @@ Campaign emails provide the invitation and follow-up messages recipients see in 
 
 ## Set the sender and design
 
-1. Open the campaign and select **Design**.
+1. Open the campaign and select **Messages**.
 2. Enter a **Sender name** and, if needed, a **Reply-To email**. Replies go to that address. The sending address is managed centrally.
 3. Upload a logo, choose its placement, and set the email and button colours. If an existing logo offers **Prepare current logo for email**, use it to prepare the email-compatible image.
 4. Set the **Survey button** label. In an email body, insert the survey button variable to place the button.
@@ -21,21 +21,25 @@ Campaign emails provide the invitation and follow-up messages recipients see in 
 
 ## Prepare the messages
 
-1. Open **Templates**, then **Email**.
+1. In **Messages**, choose **Email**.
 2. Choose **Add invitation email**. The invitation editor opens.
 3. Review and edit the **Subject** and **Body (Markdown)**. A variable is a placeholder that is replaced with a contact or survey value. Use the editor's variables to include the survey link or button and, if needed, personalize the message with a contact name or imported sample field.
 4. Review the preview with sample values. Check that the survey link and footer are present.
 
-   The invitation editor shows how the message looks with example values in the preview.
-
-   <img src="/images/review/campaign-email-editor-en-desktop.png" alt={"Campaign invitation editor with subject, visual formatting and variable controls, and a preview using sample values."} width={760} />
-
-5. If you changed the message, select **Save**. If you kept the default message unchanged, close the editor with **Cancel**. The invitation appears on **Templates**.
+5. If you changed the message, select **Save**. If you kept the default message unchanged, close the editor with **Cancel**. The invitation remains with the campaign’s saved messages.
 6. A test sends an actual email to the addresses you enter. It does not send the campaign invitation to the sample. When ready, select the paper-plane test control on the invitation row to open **Send test email**.
 7. Enter approved test addresses in **Send tests to**. You can enter up to 10 addresses separated by commas, semicolons, or new lines.
 8. Select **Send test**. Check the confirmation and the result in the recipient's email client.
 
 Add **Automatic follow-ups** as needed. Each is sent once after the preceding email, unless the recipient completes first. A new follow-up starts with a three-day delay. Edit the delay to suit the campaign. Add an optional **Thank-you** email for completed responses. Add **On-demand reminder templates** if you plan to choose a separate audience later. These templates do not send automatically.
+
+## Use channel defaults and individual reminder overrides
+
+Keep the saved Email and SMS templates as the defaults for their channels. When a one-time reminder is reviewed for selected recipients, you can assign a channel-specific message override to an individual recipient. That override applies only to that recipient and channel; it does not change the saved default for anyone else.
+
+Review the updated assignment and rendered message preview before confirming the reminder. SMS templates come from the authorised organization library.
+
+See [Reminders and opt-outs](./send-targeted-reminders) for recipient scope and confirmation steps.
 
 For example, preview an invitation with a synthetic contact name, then send a test to an approved test address and check the button, footer, and Reply-To in the received email.
 
