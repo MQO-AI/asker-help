@@ -32,32 +32,26 @@ Each email address appears once. The file shows the earliest retained campaign o
 
 ## Add the campaign sample
 
-Choose the campaign's respondent link mode before adding anyone. The mode cannot be changed after recipients are added. For a first practice campaign, use an approved test address that you are authorised to contact.
+Choose the campaign’s respondent link mode before adding anyone. The mode cannot be changed after recipients are added. For a first practice campaign, use an approved test address that you are authorised to contact.
 
-1. Open the campaign.
-2. Select **Sample / recipients**.
+Open the campaign and select **Recipients**. Choose **Add recipients**, then select **Add one**, **From list**, or **Upload CSV**. **From list** appears only when saved-list access is available.
 
-   The sample controls include **Add one**, **From list**, and **Upload CSV**.
+For **Add one**, enter the recipient’s **Email** and, if useful, **Name**, then select **Add recipient**. Check that the recipient appears in the sample. In a tracked campaign, a new recipient who has not opened the survey shows **Not started**. Adding a recipient does not send an invitation. If adding fails, check that the email is valid and the recipient is not already enrolled before retrying.
 
-   <img src="/images/review/campaign-sample-controls-en.png" alt={"Sample / recipients toolbar showing Add one, From list, Upload CSV, and sample filters."} width={760} />
+For a larger sample, choose **From list** or **Upload CSV**. When using a list, choose all contacts or **Only contacts matching attribute conditions**. **ALL** matches contacts who meet every condition. **ANY** matches contacts who meet at least one. Review the match count before adding recipients.
 
-3. Choose **Add one**.
-4. Enter the recipient's **Email** and, if useful, **Name**.
-5. Select **Add recipient**.
-6. Check that the recipient appears in the sample. In a tracked campaign, a new recipient who has not opened the survey shows **Not started**.
+For a campaign CSV, include an `email` column. `name` and `account` are optional. Other columns become custom sample fields, such as a `region` field for filtering the campaign sample. Review the import result and correct any errors. If an import fails, check the required email column and review the reported rows before retrying. Already enrolled recipients are skipped.
 
-Adding a recipient does not send an invitation. If adding fails, check that the email is valid and the recipient is not already enrolled, then retry.
+After a list or CSV intake, wait until the intake receipt contains the complete set of successful recipient IDs. To review the first invitation for only that new cohort, use those IDs to define its audience. Do not use every submitted row: skipped, duplicate, and already-enrolled people are not part of the successful-ID cohort. Adding recipients does not pause an active automatic Email schedule, which may include eligible new recipients. Check the schedule before continuing.
 
-To add a larger sample, choose **From list** or **Upload CSV**. For a list, choose all contacts or **Only contacts matching attribute conditions**. **ALL** matches contacts who meet every condition. **ANY** matches contacts who meet at least one. Review the match count before adding the recipients.
+Search by email, sample ID, or field, and use **Filter sample fields** to inspect the imported sample. In tracked campaigns, **Response status** can narrow the table. Use **Columns** to choose which optional recipient fields appear.
 
-For a campaign CSV, include an `email` column. `name` and `account` are optional. Other columns become custom sample fields, such as a `region` field for filtering the campaign sample. Review the import result and correct any errors. Already enrolled recipients are skipped.
+For example, add a list of synthetic contacts and use an attribute condition to select one region. Check the match count before adding recipients. The sample appears immediately. A response is created when a recipient starts the survey. The sample ID can connect sample records with response exports. Removing a recipient stops further campaign emails to that person.
 
-Search by email, sample ID, or field, and use **Filter sample fields** to inspect the imported sample. In tracked campaigns, **Response status** can narrow the table.
+Choose **Export** to open the available sample and opt-out exports. To download the current filtered view, choose **Download matching sample**.
 
-For example, add a list of synthetic contacts and use an attribute condition to select one region. Check the match count before adding the recipients. The sample appears immediately. A response is created when a recipient starts the survey. The sample ID can connect sample records with response exports. Removing a recipient stops further campaign emails to that person.
-
-To download the current filtered view, choose **Download matching sample**. If an import fails, check the required email column and review the reported rows before retrying.
+See [Campaign emails](./design-campaign-emails) to prepare messages, [Schedule and send](./schedule-and-send-a-campaign) for sending guidance, and [Reminders and opt-outs](./send-targeted-reminders) for a one-time reminder.
 
 ## Download a campaign's email opt-outs
 
-Open the campaign, go to **Sample / recipients**, and choose **Download unsubscribed**. The CSV includes the email opt-outs recorded through that campaign. It includes all of those opt-outs regardless of your search, filters, or selected rows. Share either export only with people authorized to receive the contact information.
+Open the campaign, select **Recipients**, and choose **Export**, then **Download unsubscribed**. The CSV includes the email opt-outs recorded through that campaign, regardless of your search, filters, selected rows, or current page. Share either export only with people authorised to receive the contact information.
