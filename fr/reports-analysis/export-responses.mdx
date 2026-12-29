@@ -39,6 +39,46 @@ L’option **Include test responses** est offerte dans les exportations CSV, SPS
 
 Pour exporter une seule réponse de test, ouvrez sa ligne dans **Responses**, puis choisissez **Export this response** et CSV ou Excel (.xlsx). Cette exportation individuelle n’est pas pondérée. Utilisez l’exportation groupée pour inclure les aperçus. L’option d’aperçu utilise la structure du brouillon.
 
+## Lire les comptes QA exportés
+
+Dans les exportations ordinaires des réponses au sondage, les exportations CSV groupées, XLSX individuelles et SPSS comprennent sept nombres pour chaque réponse. Dans un ZIP Record Collection, **responses.csv** contient les nombres et **response_dictionary.csv** décrit les champs. Les tableaux d’enregistrements répétés ne contiennent pas ces nombres. Les exportations CSV et SAV destinées aux clients de Benchmark excluent ces sept nombres.
+
+Les nombres comprennent les indicateurs déjà examinés. Zéro signifie qu’aucun indicateur enregistré de ce type n’est associé à la réponse. Les champs dont le nom contient blur comptent les pertes de focus du sondage, par exemple lorsque la personne passe à un autre onglet. Les nombres sont distincts de la note et de la bande de risque. Ils aident à choisir quoi examiner; un indicateur ne prouve pas une faute.
+
+| Champ d’exportation | Nombre d’événements |
+| --- | --- |
+| <code>qa_flag_open_end_blur_multiple_count</code> | Le sondage a perdu le focus plusieurs fois pendant une réponse ouverte |
+| <code>qa_flag_open_end_blur_once_count</code> | Le sondage a perdu le focus une fois pendant une réponse ouverte |
+| <code>qa_flag_open_end_copy_paste_count</code> | Copie ou collage dans une réponse ouverte |
+| <code>qa_flag_open_end_paste_heavy_count</code> | Contenu surtout collé dans une réponse ouverte |
+| <code>qa_flag_open_end_blur_then_paste_count</code> | Perte de focus du sondage suivie d’une activité de collage |
+| <code>qa_flag_open_end_fast_long_count</code> | Réponse ouverte longue saisie rapidement |
+| <code>qa_flag_open_end_low_editing_count</code> | Peu de modifications dans une réponse ouverte |
+
+## Régler les propriétés des variables SPSS
+
+Dans **Survey Builder → Responses → Export**, choisissez **SPSS (.sav)**, puis ouvrez **Variable settings**. La fenêtre affiche les variables du dictionnaire SAV actuel.
+
+- Choisissez **Number** pour une variable numérique et réglez **Width** et **Decimals**.
+- Choisissez **Text** pour une valeur textuelle. **Storage width (bytes)** règle l’espace de stockage de la variable SAV. **Data View display width** règle seulement la largeur de la colonne affichée.
+- Vérifiez **Name**, **Label**, **Measure** et **Value labels and missing values**. Pour enregistrer un réglage personnalisé, choisissez **Save settings**. **Reset variable** rétablit les réglages par défaut de la variable sélectionnée; si vous voulez conserver cette réinitialisation, choisissez ensuite **Save settings**.
+
+Gardez un code comme 001 en **Text** si le zéro initial est important.
+
+*Les captures montrent l’interface en anglais.*
+
+**Exemple de variable texte**
+
+<img src="/images/help-followup/spss-variable-settings-text-phone-en.png" alt="La fenêtre SPSS variable settings montre Type réglé à Text, Storage width (bytes) à 128 et Data View display width à 24." width={390} />
+
+**Exemple de variable numérique**
+
+<img src="/images/help-followup/spss-variable-settings-numeric-phone-en.png" alt="La fenêtre SPSS variable settings montre la variable synthétique SATISFACTION_SCORE de type Number, avec Width 12, Decimals 2 et Measure Scale. Le bouton Save settings est activé." width={390} />
+
+Les réglages enregistrés s’appliquent aux dispositions SPSS normales et Binary. Pour une même définition de sondage, les mêmes réglages et la même disposition, les exportations vides, filtrées et complètes utilisent un dictionnaire de variables cohérent. Des dispositions différentes ou une définition modifiée peuvent produire des colonnes différentes.
+
+Si le sondage ou le dictionnaire SAV change pendant que **Variable settings** est ouvert, son éditeur devient périmé et bloque la modification et l’enregistrement. Avant de recharger, notez les changements prévus. Choisissez **Reload settings** pour charger le dictionnaire actuel. Si les modifications en attente bloquent encore la modification, choisissez **Discard pending edits** seulement après les avoir consignées. Appliquez de nouveau les changements compatibles aux variables actuelles, puis choisissez **Save settings**. Rouvrez **Variable settings** pour vérifier les réglages personnalisés enregistrés. Le rechargement ne fusionne pas automatiquement les modifications en attente. Les autres formats d’exportation gardent leurs propres réglages.
+
 ## Lire un ensemble Record Collection
 
 Le fichier `record_collections.csv` du ZIP comprend l’état des collections, y compris les collections vides confirmées. Une collection sans enregistrement actif n’a aucune ligne de données dans son tableau. Utilisez `responses.csv` pour compter les personnes répondantes afin que plusieurs enregistrements d’une même réponse ne multiplient pas la base.

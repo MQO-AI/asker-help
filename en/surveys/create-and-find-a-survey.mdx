@@ -21,29 +21,36 @@ You need access to Asker and your organization, and to the project if the survey
 1. Open **Surveys**.
 2. Select **Create survey**.
 
-   <img src="/images/review/survey-create-create-en-desktop.png" alt={"Create standard survey dialog with fictional title, reference ID, and optional Project choice."} width={512} />
-
-   The creation dialog lets you name the survey and enter its reference.
+   <img src="/images/review/survey-create-standard-383-en.png" alt="Create standard survey dialog with a fictional survey title, an existing optional project selected, and the Create survey button." width={512} />
 
 3. Enter a **Survey title**. A blank title uses “New standard survey.”
-4. If useful, enter a **Reference ID (optional)** as an internal identifier for the survey. It appears in the survey list.
-5. Under **Project (optional)**, choose **No project** or **Select existing**. If you select an existing project, choose it from the list. If offered, **Create new** creates a project when you save. A project selected in your current scope may already be chosen.
-6. Select **Create survey**.
-7. Open **Survey Builder** in the new survey to add pages and questions. Save the draft as you work.
+4. Under **Project (optional)**, choose **No project** or **Select existing**. If offered, **Create new** creates a project when you save. A project selected in your current scope may already be chosen.
+5. Select **Create survey**.
+6. Open **Survey Builder** in the new survey to add pages and questions. Save the draft as you work.
+
+The everyday Survey list and **Create standard survey** dialog no longer show **Reference**. The value remains in portable setup files, and the separate [Registration workflow](../registration/create-and-find-a-registration) keeps its own Reference field. See [export and import a setup](./reuse-survey-setups) to transfer a setup.
 
 Creating a survey gives you a draft to edit. If creation fails, read the displayed message, check your access, and retry. [Publishing a version](./publish-a-version) and [opening distribution](../fieldwork/activate-distribution) are separate actions. Neither creating nor publishing a survey sends invitations.
 
-## Find, copy, or archive
+## Find, sort, copy, or archive
 
-Use **Search surveys** to search by name. Open **Filters** to choose **Survey type**, **Show surveys**, or **Distribution status**. If you cannot find a survey, check the project scope, filters, and your access.
+Use **Search by survey or project** to find a survey by its title or associated project name. The search does not use **Reference**. On a desktop, choose **Survey type**, **Show surveys**, or **Distribution status** above the table. On a phone, open **Filters** for these controls. If you cannot find a survey, check the project scope, filters, and your access.
+
+The default order is **Updated, newest first**. On a desktop, select **Title**, **Distribution**, **Latest Response**, or **Updated** to sort by that column. On a phone, choose an option under **Sort surveys**. Sorting applies to all matching surveys before the list is divided into pages.
+
+**Latest Response** shows the date and time of the newest response marked **Complete**. **Test** and **Preview** responses do not count. Surveys with no eligible Complete response sort last in either direction and show **No completes** when summary data is available. If the required summary data is unavailable, the column shows **Unavailable**.
+
+The fielding summary shows **7-day completes**, **Median LOI**, and **Completion rate**, using the same measures as the survey’s **Overview**. On a phone, open **Fielding details** to see these measures.
+
+<img src="/images/review/survey-list-fielding-details-383-phone-en.png" alt="On a phone, Fielding details is expanded to show 7-day completes, Median LOI, and Completion rate, along with Distribution, Latest Response, and Updated." width={390} />
 
 To copy a standard survey:
 
 1. Open **More** in its row, then choose **Clone**.
 
-   <img src="/images/review/survey-list-more-actions-en.png" alt={"The survey row's More menu is open, with Clone among its actions."} width={740} />
+   <img src="/images/review/survey-list-latest-page-2-383-en.png" alt="The Survey list is on page 2 of 2, sorted by Latest Response, newest first, with the More menu open to show Clone and Archive beside the fielding summary columns." width={760} />
 
-   Open the row's More menu to find Clone.
+   The **More** menu shows actions for that survey.
 
 2. Review **New survey name**, then choose **Create clone**.
 

@@ -372,7 +372,8 @@
             "group": "Collecte",
             "pages": [
               "fr/fieldwork/run-an-interviewer-led-survey",
-              "fr/fieldwork/test-a-published-distribution"
+              "fr/fieldwork/test-a-published-distribution",
+              "fr/fieldwork/flux-de-recrutement-campagne"
             ]
           },
           {
@@ -388,7 +389,8 @@
             "pages": [
               "fr/sessions/focus-groups/assign-people",
               "fr/sessions/focus-groups/set-shared-defaults",
-              "fr/sessions/focus-groups/find-clips-with-q-bit"
+              "fr/sessions/focus-groups/find-clips-with-q-bit",
+              "fr/sessions/focus-groups/modifier-les-ressources-d-un-partage"
             ]
           },
           {

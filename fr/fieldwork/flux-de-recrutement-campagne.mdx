@@ -1,0 +1,20 @@
+---
+title: "Attribuer un flux de recrutement à une campagne"
+description: "Enregistrez la source d’une campagne et utilisez-la dans les règles."
+sidebarTitle: "Flux de recrutement"
+keywords: ["campagne", "recrutement", "source", "quota", "filtrage"]
+---
+
+Le champ natif **Recruitment stream** attribue une source aux nouvelles réponses d’un lien de campagne. Il fonctionne même si le sondage ne déclare aucune variable par lien.
+
+1. Dans **Survey Builder → Distributions → Campaigns**, ouvrez la campagne.
+2. Sous **Values for this link**, entrez la valeur dans **Recruitment stream**, puis choisissez **Save values**.
+3. Pour une règle de filtrage ou de quota, choisissez **Source → Recruitment stream**.
+
+La valeur s’applique aux nouvelles réponses de ce lien. Les réponses existantes gardent leur attribution initiale.
+
+Ce champ natif est distinct d’une variable personnalisée. Une règle utilisant **distribution.source** lit toujours cette variable séparée. Pour conserver une telle règle, déclarez **source** sous **Manage variables → Set per link**, laissez sa valeur par défaut du sondage vide, définissez la valeur seulement sur le lien de campagne visé, puis publiez la définition modifiée. Il n’est pas nécessaire de créer cette variable pour utiliser le champ natif **Recruitment stream**.
+
+*Interface d’administration en anglais.*
+
+<img src="/images/help-followup/campaign-recruitment-stream-native-phone-en.png" alt="La capture en anglais montre la valeur fictive Recruitment stream ccref, qui s’applique aux nouvelles réponses et peut servir de source dans les règles." width={306} />
