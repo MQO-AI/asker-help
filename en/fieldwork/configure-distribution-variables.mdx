@@ -45,9 +45,22 @@ Distribution variables give survey logic and piping information about how a resp
 
 Avoid putting names or other sensitive information in a survey URL. Use non-identifying values such as a site or recruitment code.
 
+## Campaign recruitment stream
+
+Use a Campaign’s native **Recruitment stream** field to record the source for new responses.
+
+1. In **Survey Builder → Distributions → Campaigns**, open the Campaign, set **Values for this link → Recruitment stream**, then choose **Save values**. This field works even when the survey has no declared per-link variable.
+2. In a screen-out or quota rule, choose **Source → Recruitment stream**.
+
+The saved value applies to new responses on that Campaign link. Existing responses keep their original attribution.
+
+The native field is separate from a custom per-link variable. A rule using **distribution.source** still reads that custom variable. To keep using an existing **distribution.source** rule, declare **source** under **Manage variables → Set per link**, leave its survey-level default blank, save the value only on the intended Campaign link, and publish the updated survey definition. Do not set both fields to make the native value work.
+
+<img src="/images/help-followup/campaign-recruitment-stream-native-phone-en.png" alt="Values for this link shows a synthetic Recruitment stream value and the note that it applies to new responses and is selected as a rule source." width={306} />
+
 ## Save a value for one link
 
-1. In **Distributions**, expand the direct link and open **Link settings**, then find **Values for this link**. A campaign that has an eligible link can also show **Values for this link** when you expand its row under **Campaigns**.
+1. In **Distributions**, expand the direct link and open **Link settings**, then find **Values for this link**. For a Campaign, expand its row under **Campaigns** to find values for a declared per-link variable. For the native **Recruitment stream** field, use the section above.
 2. For a declared per-link variable, enter the value for this link. For example, enter `library` for `distribution.venue` on your library recruitment link.
 3. Select **Save values**. For a published variable definition, the saved override applies to new responses on that link. People who already started keep the value recorded for their response.
 

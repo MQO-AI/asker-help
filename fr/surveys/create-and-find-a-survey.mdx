@@ -12,14 +12,16 @@ Utilisez cette méthode pour commencer un sondage standard ou retrouver un sonda
 
 ## Créer un sondage standard
 
-1. Ouvrez **Surveys** et choisissez **Create survey**.
-2. Saisissez un titre dans **Survey title** et, au besoin, un identifiant interne dans **Reference ID (optional)**. Cet identifiant apparaît dans la liste des sondages. Si le titre est vide, le nom « New standard survey » est utilisé.
+1. Ouvrez **Surveys**, puis choisissez **Create survey**.
 
-   <img src="/images/review/survey-create-create-en-desktop.png" alt={"La fenêtre de création en anglais contient le titre, la référence et le projet facultatif."} width={512} />
+   <img src="/images/review/survey-create-standard-383-en.png" alt="En anglais, la fenêtre Create standard survey affiche un titre fictif, un projet facultatif sélectionné et le bouton Create survey." width={512} />
 
-   La fenêtre permet de nommer le sondage et de saisir sa référence.
-3. Choisissez l'association au projet, au besoin, puis sélectionnez **Create survey**.
-4. Dans **Survey Builder**, ajoutez une page, puis sélectionnez **+ Add item to page**. Les types de questions et les autres éléments sont regroupés par catégorie. Par exemple, choisissez **Single Select** sous **Standard Questions** pour poser une question à choix unique. Dans l’éditeur, le champ **Question text** est vide et affiche une indication. Saisissez le texte de votre question : l’indication ne constitue pas le libellé enregistré. Sélectionnez **Save** pour ajouter la question ou **Cancel** pour la retirer avant de l’enregistrer. Enregistrez le brouillon au fur et à mesure.
+2. Saisissez un titre dans **Survey title**. Si le titre est vide, Asker utilise « New standard survey ».
+3. Sous **Project (optional)**, choisissez **No project** ou **Select existing**. Si l’option est proposée, **Create new** crée un projet lors de l’enregistrement. Un projet sélectionné dans votre espace peut déjà apparaître.
+4. Choisissez **Create survey**.
+5. Dans **Survey Builder**, ajoutez une page, puis sélectionnez **+ Add item to page**. Les types de questions et les autres éléments sont regroupés par catégorie. Par exemple, choisissez **Single Select** sous **Standard Questions** pour poser une question à choix unique. Dans l’éditeur, le champ **Question text** est vide et affiche une indication. Saisissez le texte de votre question : l’indication ne constitue pas le libellé enregistré. Sélectionnez **Save** pour ajouter la question ou **Cancel** pour la retirer avant de l’enregistrer. Enregistrez le brouillon au fur et à mesure.
+
+La page **Surveys** et la fenêtre **Create standard survey** n’affichent plus **Reference**. Cette valeur est conservée dans les fichiers de configuration portable, et le processus distinct [Registration](../../en/registration/create-and-find-a-registration) garde son propre champ Reference (en anglais). Consultez [Réutiliser une configuration de sondage](./reuse-survey-setups) pour transférer une configuration.
 
 La création produit un brouillon modifiable. La publication d'une version et l'ouverture de la diffusion sont des étapes distinctes.
 
@@ -53,17 +55,27 @@ Dans une conversation de programmation Q-bit, décrivez le sondage et ajoutez de
 
 Pour modifier un sondage existant, enregistrez d’abord le brouillon. Demandez la modification à Q-bit, puis ouvrez **Review Survey draft changes**. Examinez les changements et utilisez **Accept selected to Draft** pour appliquer ceux que vous approuvez. La publication demeure une étape distincte. Consultez [Draft a survey with Q-bit](../../en/surveys/draft-a-survey-with-q-bit) et [Review Q-bit changes to a survey](../../en/surveys/review-q-bit-survey-changes) (en anglais).
 
-## Trouver, copier ou archiver
+## Trouver, trier, copier ou archiver
 
-Utilisez **Search surveys** pour chercher par nom. Ouvrez les filtres pour choisir le type de sondage, les éléments courants ou archivés, ou l'état de diffusion. Si vous ne trouvez pas un sondage, vérifiez le projet et les filtres sélectionnés.
+Utilisez **Search by survey or project** pour trouver un sondage par son titre ou le nom du projet associé. La recherche n’utilise pas **Reference**. Sur ordinateur, utilisez **Survey type**, **Show surveys** ou **Distribution status** au-dessus de la liste. Sur téléphone, ouvrez **Filters** pour afficher ces contrôles. Si le sondage n’apparaît pas, vérifiez le projet, les filtres et votre accès.
+
+Le tri par défaut est **Updated, newest first**. Sur ordinateur, sélectionnez **Title**, **Distribution**, **Latest Response** ou **Updated** pour trier selon cette colonne. Sur téléphone, choisissez un ordre sous **Sort surveys**. Le tri s’applique à tous les résultats correspondants avant leur répartition en pages.
+
+**Latest Response** affiche la date et l’heure de la réponse la plus récente marquée **Complete**. Les réponses **Test** et **Preview** ne comptent pas. Les sondages sans réponse Complete admissible sont triés à la fin dans les deux sens et affichent **No completes** lorsque les données de synthèse sont disponibles. Si ces données sont indisponibles, la colonne affiche **Unavailable**.
+
+La liste présente **7-day completes**, **Median LOI** et **Completion rate**, selon les mêmes mesures que l’**Overview** du sondage. Sur téléphone, ouvrez **Fielding details** pour voir ces mesures.
+
+*Les captures montrent l’interface en anglais.*
+
+<img src="/images/review/survey-list-fielding-details-383-phone-en.png" alt="La liste sur téléphone affiche Fielding details ouvert avec 7-day completes, Median LOI et Completion rate, ainsi que les champs Distribution, Latest Response et Updated." width={390} />
 
 Pour copier un sondage standard :
 
 1. Ouvrez **More** dans sa ligne, puis choisissez **Clone**.
 
-   <img src="/images/review/survey-list-more-actions-en.png" alt={"Le menu More de la ligne du sondage est ouvert et propose Clone."} width={740} />
+   <img src="/images/review/survey-list-latest-page-2-383-en.png" alt="La liste Survey en anglais est à la page 2 de 2, triée par Latest Response, newest first, avec More ouvert sur Clone et Archive." width={760} />
 
-   Ouvrez More pour trouver Clone.
+   Le menu **More** présente les actions offertes pour le sondage.
 
 2. Vérifiez **New survey name**, puis choisissez **Create clone**.
 

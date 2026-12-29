@@ -42,6 +42,44 @@ Analysts with export access can download data from a survey's **Responses** tab.
 
 To export one Test record, open its row in **Responses**, select **Export this response**, and choose CSV or Excel (.xlsx). The individual Test export is unweighted. Use the bulk export to include Preview responses.
 
+### Read exported QA flag counts
+
+For ordinary survey response exports, bulk CSV, individual XLSX, and SPSS exports include seven numeric counts for each response. In a Record Collection ZIP, **responses.csv** contains the counts and **response_dictionary.csv** describes the fields. Repeated-record tables omit the counts. Benchmark client CSV and SAV downloads exclude these seven counts.
+
+The counts include flags that reviewers have already reviewed. Zero means no recorded flag of that type. Columns with blur in their name count when the survey loses focus, for example when someone switches to another tab. The counts are separate from the existing score and risk band. Use them to decide what to inspect; a flag is not proof of misconduct.
+
+| Export field | Count describes |
+| --- | --- |
+| <code>qa_flag_open_end_blur_multiple_count</code> | The survey lost focus multiple times during an open-end answer |
+| <code>qa_flag_open_end_blur_once_count</code> | The survey lost focus once during an open-end answer |
+| <code>qa_flag_open_end_copy_paste_count</code> | Copy-and-paste activity in an open-end answer |
+| <code>qa_flag_open_end_paste_heavy_count</code> | Heavy-paste activity in an open-end answer |
+| <code>qa_flag_open_end_blur_then_paste_count</code> | The survey lost focus, then paste activity occurred |
+| <code>qa_flag_open_end_fast_long_count</code> | A long open-end answer submitted quickly |
+| <code>qa_flag_open_end_low_editing_count</code> | Low text-editing activity in an open-end answer |
+
+### Customize SPSS variable settings
+
+In **Survey Builder → Responses → Export**, choose **SPSS (.sav)**, then open **Variable settings**. The editor shows fields in the current SAV dictionary.
+
+- Choose **Number** for numeric variables and set **Width** and **Decimals**.
+- Choose **Text** for text values. **Storage width (bytes)** controls how much text the SAV variable can store. **Data View display width** controls only the column’s display width.
+- Review **Name**, **Label**, **Measure**, and **Value labels and missing values**. To save a variable override, choose **Save settings**. **Reset variable** restores the selected variable’s defaults; if you want to keep that reset, choose **Save settings** afterward.
+
+For example, keep a code such as 001 as **Text** when the leading zero matters.
+
+**Text variable example**
+
+<img src="/images/help-followup/spss-variable-settings-text-phone-en.png" alt="SPSS variable settings shows Type set to Text, Storage width (bytes) set to 128, and Data View display width set to 24." width={390} />
+
+**Numeric variable example**
+
+<img src="/images/help-followup/spss-variable-settings-numeric-phone-en.png" alt="SPSS variable settings shows the synthetic SATISFACTION_SCORE variable set to Number, Width 12, Decimals 2, and Scale, with Save settings enabled." width={390} />
+
+Saved settings apply to normal and Binary SPSS layouts. For the same survey definition, saved settings, and layout, empty, filtered, and complete exports use a consistent variable dictionary. Different layouts or a changed survey definition can have different columns.
+
+If the survey or SAV dictionary changes while **Variable settings** is open, its editor becomes stale and locks editing and saving. Before reloading, record the changes you intend to make. Choose **Reload settings** to load the current dictionary. If pending edits still block editing, choose **Discard pending edits** only after recording them. Reapply compatible changes to the current variables, then choose **Save settings**. Reopen **Variable settings** to check the saved overrides. Reloading does not merge pending edits automatically. Other export formats keep their own settings.
+
 ### Read a Record Collection package
 
 The ZIP's `record_collections.csv` includes collection states, including confirmed empty collections. A collection with no active records has no data rows in its collection table. Use `responses.csv` for respondent counts so that multiple records from one response do not multiply the respondent base. If a download fails, review the error and retry. The export choices are made in the export dialog, so check the selected statuses and privacy options before every download.
